@@ -1,0 +1,29 @@
+{
+  "name": "psychological-case-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-network case management, psychometric assessment and QEEG reporting portal for clinicians.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "pin": "node --disable-warning=ExperimentalWarning scripts/pin.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/multipart": "^9.4.0",
+    "@fastify/static": "^8.3.0",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "bcryptjs": "^2.4.3",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "fastify": "^5.12.8",
+    "pdf-lib": "^1.17.1",
+    "selfsigned": "^2.4.1"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "version": "2026.12-1",
+  "wordingNote": "English wording translated from the Georgian forms supplied in the drive-download and 'Tests and scales in georgian' folders, except DASS-21, whose supplied form is in English. Edit item text here; item numbers and option values must stay as they are because scoring depends on them.",
+  "optionSets": {
+    "freq4": [
+      { "value": 0, "label": "Not at all" },
+      { "value": 1, "label": "Several days" },
+      { "value": 2, "label": "More than half the days" },
+      { "value": 3, "label": "Nearly every day" }
+    ],
+    "freq4Gad": [
+      { "value": 0, "label": "Not at all" },
+      { "value": 1, "label": "Several days" },
+      { "value": 2, "label": "More than half the days" },
+      { "value": 3, "label": "Nearly every day" }
+    ],
+    "yesNo": [
+      { "value": 0, "label": "No" },
+      { "value": 1, "label": "Yes" }
+    ],
+    "bother3": [
+      { "value": 0, "label": "Not bothered" },
+      { "value": 1, "label": "Bothered a little" },
+      { "value": 2, "label": "Bothered a lot" }
+    ],
+    "often5": [
+      { "value": 0, "label": "Never" },
+      { "value": 1, "label": "Rarely" },
+      { "value": 2, "label": "Sometimes" },
+      { "value": 3, "label": "Often" },
+      { "value": 4, "label": "Very often" }
+    ],
+    "ocir5": [
+      { "value": 0, "label": "Not at all" },
+      { "value": 1, "label": "A little" },
+      { "value": 2, "label": "Moderately" },
+      { "value": 3, "label": "A lot" },
+      { "value": 4, "label": "Extremely" }
+    ],
+    "ed7": [
+      { "value": 0, "label": "Never" },
+      { "value": 1, "label": "Rarely" },
+      { "value": 2, "label": "Sometimes" },
+      { "value": 3, "label": "Periodically" },
+      { "value": 4, "label": "Often" },
+      { "value": 5, "label": "Mostly" },
+      { "value": 6, "label": "Always" }
+    ],
+    "itq5": [
+      { "value": 0, "label": "Not at all" },
+      { "value": 1, "label": "A little" },
+      { "value": 2, "label": "Moderately" },
+      { "value": 3, "label": "Quite a bit" },
+      { "value": 4, "label": "Extremely" }
+    ],
+    "risFreq": [
+      { "value": 0, "label": "Never" },
+      { "value": 1, "label": "Rarely" },
+      { "value": 2, "label": "Sometimes" },
+      { "value": 3, "label": "Often" },
+      { "value": 4, "label": "Always" }
+    ],
+    "risFreqReversed": [
+      { "value": 0, "label": "Always" },
+      { "value": 1, "label": "Often" },
+      { "value": 2, "label": "Sometimes" },
+      { "value": 3, "label": "Rarely" },
+      { "value": 4, "label": "Never" }
+    ],
+    "risLatency": [
+      { "value": 0, "label": "0-20 min" },
+      { "value": 1, "label": "21-40 min" },
+      { "value": 2, "label": "41-60 min" },
+      { "value": 3, "label": "61-90 min" },
+      { "value": 4, "label": "91+ min" }
+    ],
+    "risDuration": [
+      { "value": 0, "label": "7+ hours" },
+      { "value": 1, "label": "6-7 hours" },
+      { "value": 2, "label": "4-5 hours" },
+      { "value": 3, "label": "2-3 hours" },
+      { "value": 4, "label": "0-1 hours" }
+    ],
+    "agree4": [
+      { "value": "DA", "label": "Definitely agree" },
+      { "value": "SA", "label": "Slightly agree" },
+      { "value": "SD", "label": "Slightly disagree" },
+      { "value": "DD", "label": "Definitely disagree" }
+    ],
+    "rate10": [
+      { "value": 1, "label": "1" }, { "value": 2, "label": "2" }, { "value": 3, "label": "3" }, { "value": 4, "label": "4" }, { "value": 5, "label": "5" },
+      { "value": 6, "label": "6" }, { "value": 7, "label": "7" }, { "value": 8, "label": "8" }, { "value": 9, "label": "9" }, { "value": 10, "label": "10" }
+    ],
+    "dass4": [
+      { "value": 0, "label": "Did not apply to me at all" },
+      { "value": 1, "label": "Applied to me to some degree, or some of the time" },
+      { "value": 2, "label": "Applied to me to a considerable degree or a good part of time" },
+      { "value": 3, "label": "Applied to me very much or most of the time" }
+    ],
+    "olbi4": [
+      { "value": 1, "label": "Strongly disagree" },
+      { "value": 2, "label": "Disagree" },
+      { "value": 3, "label": "Agree" },
+      { "value": 4, "label": "Strongly agree" }
+    ],
+    "olbi4Reversed": [
+      { "value": 4, "label": "Strongly disagree" },
+      { "value": 3, "label": "Disagree" },
+      { "value": 2, "label": "Agree" },
+      { "value": 1, "label": "Strongly agree" }
+    ],
+    "rses4": [
+      { "value": 3, "label": "Strongly agree" },
+      { "value": 2, "label": "Agree" },
+      { "value": 1, "label": "Disagree" },
+      { "value": 0, "label": "Strongly disagree" }
+    ],
+    "rses4Reversed": [
+      { "value": 0, "label": "Strongly agree" },
+      { "value": 1, "label": "Agree" },
+      { "value": 2, "label": "Disagree" },
+      { "value": 3, "label": "Strongly disagree" }
+    ],
+    "sas4": [
+      { "value": 1, "label": "Almost never or rarely" },
+      { "value": 2, "label": "Sometimes" },
+      { "value": 3, "label": "Often" },
+      { "value": 4, "label": "Almost always" }
+    ],
+    "sms7": [
+      { "value": 1, "label": "1 · Does not correspond at all" },
+      { "value": 2, "label": "2 · Corresponds slightly" },
+      { "value": 3, "label": "3 · Corresponds slightly" },
+      { "value": 4, "label": "4 · Corresponds moderately" },
+      { "value": 5, "label": "5 · Corresponds a lot" },
+      { "value": 6, "label": "6 · Corresponds a lot" },
+      { "value": 7, "label": "7 · Corresponds exactly" }
+    ],
+    "nsi5": [
+      { "value": 0, "label": "None" },
+      { "value": 1, "label": "Mild" },
+      { "value": 2, "label": "Moderate" },
+      { "value": 3, "label": "Severe" },
+      { "value": 4, "label": "Very severe" }
+    ],
+    "mocaPoint": [
+      { "value": 0, "label": "0 points" },
+      { "value": 1, "label": "1 point" }
+    ],
+    "mocaSerial7": [
+      { "value": 0, "label": "0 correct: 0 points" },
+      { "value": 1, "label": "1 correct: 1 point" },
+      { "value": 2, "label": "2-3 correct: 2 points" },
+      { "value": 3, "label": "4-5 correct: 3 points" }
+    ],
+    "mocaWords": [
+      { "value": 1, "label": "Face" },
+      { "value": 2, "label": "Velvet" },
+      { "value": 3, "label": "Church" },
+      { "value": 4, "label": "Daisy" },
+      { "value": 5, "label": "Red" }
+    ]
+  },
+  "instruments": [
+    {
+      "id": "pmq9-phq9", "code": "PMQ-9 & PHQ-9", "name": "Mania and depression paired screen",
+      "description": "Paired screening of manic and depressive symptoms.", "cutoffLabel": "Cut-off: 10 on each scale",
+      "instructions": "For the PMQ-9 section, answer from your experience over the past 1 week. For the PHQ-9 section, indicate how often you have been bothered by each problem over the past 2 weeks.",
+      "sections": [
+        {
+          "title": "PMQ-9 manic symptoms (past 1 week)", "optionSet": "freq4",
+          "items": [
+            { "id": 1, "text": "Did you sleep little or not at all and still feel energetic?" },
+            { "id": 2, "text": "Did you feel easily irritated?" },
+            { "id": 3, "text": "Did you feel overly active?" },
+            { "id": 4, "text": "Did you act impulsively or do things without thinking about the consequences?" },
+            { "id": 5, "text": "Did you have a feeling of being sped up or of inner restlessness?" },
+            { "id": 6, "text": "Were you easily distracted?" },
+            { "id": 7, "text": "Did you feel pressure to keep talking, or were you told you talked too much?" },
+            { "id": 8, "text": "Were you in an argumentative mood?" },
+            { "id": 9, "text": "Did you have racing or sped-up thoughts?" }
+          ]
+        },
+        {
+          "title": "PHQ-9 depressive symptoms (past 2 weeks)", "optionSet": "freq4",
+          "items": [
+            { "id": 10, "text": "Little interest or pleasure in doing things" },
+            { "id": 11, "text": "Feeling down, depressed, or hopeless" },
+            { "id": 12, "text": "Trouble falling or staying asleep, or sleeping too much" },
+            { "id": 13, "text": "Feeling tired or having little energy" },
+            { "id": 14, "text": "Poor appetite or overeating" },
+            { "id": 15, "text": "Feeling bad about yourself, as if you are a failure or have let your family down" },
+            { "id": 16, "text": "Trouble concentrating on things, such as reading the newspaper or watching television" },
+            { "id": 17, "text": "Moving or speaking slowly, or the opposite: being overly fidgety and restless" },
+            { "id": 18, "text": "Thoughts that you would be better off dead, or of hurting yourself" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gad7", "code": "GAD-7", "name": "Generalized Anxiety Disorder scale",
+      "description": "Severity of generalized anxiety symptoms.", "cutoffLabel": "Cut-off: 10",
+      "instructions": "Please read each statement and indicate how often you have had these problems over the past 2 weeks.",
+      "sections": [
+        {
+          "optionSet": "freq4Gad",
+          "items": [
+            { "id": 1, "text": "Feeling nervous, anxious, or on edge" },
+            { "id": 2, "text": "Not being able to stop or control worrying" },
+            { "id": 3, "text": "Worrying too much about different things" },
+            { "id": 4, "text": "Trouble relaxing" },
+            { "id": 5, "text": "Being so restless that it is hard to sit still" },
+            { "id": 6, "text": "Becoming easily annoyed or irritable" },
+            { "id": 7, "text": "Feeling afraid, as if something awful might happen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asq", "code": "asQ", "name": "Ask Suicide-Screening Questions",
+      "description": "Rapid clinical suicide risk screen, clinician-administered.", "cutoffLabel": "Acute / non-acute risk", "ageNote": "Ages 8+",
+      "clinicianAdministered": true,
+      "instructions": "Clinician: ask the client the following 4 core questions. If any answer is Yes, ask question 5 (acute).",
+      "sections": [
+        {
+          "optionSet": "yesNo",
+          "items": [
+            { "id": 1, "text": "In the past few weeks, have you wished you were dead?" },
+            { "id": 2, "text": "In the past few weeks, have you felt that you or your family would be better off if you were dead?" },
+            { "id": 3, "text": "In the past week, have you had thoughts about killing yourself?" },
+            { "id": 4, "text": "Have you ever tried to kill yourself (suicide attempt)?" },
+            { "id": 5, "text": "[Acute question] Are you having thoughts of killing yourself right now?", "appliesWhen": { "anyOf": [1, 2, 3, 4], "equals": 1 } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phq15", "code": "PHQ-15", "name": "Somatic symptom severity scale",
+      "description": "Severity of somatic physical symptoms over the past 4 weeks.", "cutoffLabel": "Cut-off: 10",
+      "instructions": "Indicate how much you have been bothered by each of the following physical problems over the past 4 weeks.",
+      "sections": [
+        {
+          "optionSet": "bother3",
+          "items": [
+            { "id": 1, "text": "Stomach pain" },
+            { "id": 2, "text": "Back pain" },
+            { "id": 3, "text": "Pain in your arms, legs, or joints" },
+            { "id": 4, "text": "Menstrual pain or problems (women)", "appliesWhen": { "sexNot": "Male" } },
+            { "id": 5, "text": "Headaches" },
+            { "id": 6, "text": "Chest pain" },
+            { "id": 7, "text": "Dizziness" },
+            { "id": 8, "text": "Fainting spells" },
+            { "id": 9, "text": "Feeling your heart pound or race" },
+            { "id": 10, "text": "Shortness of breath" },
+            { "id": 11, "text": "Pain or problems during sexual intercourse" },
+            { "id": 12, "text": "Constipation, diarrhea, or bowel problems" },
+            { "id": 13, "text": "Nausea, gas, or indigestion" },
+            { "id": 14, "text": "Feeling tired or having low energy" },
+            { "id": 15, "text": "Trouble sleeping" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asrs", "code": "ASRS v1.1", "name": "Adult ADHD Self-Report Scale",
+      "description": "Adult ADHD symptoms, Parts A and B.", "cutoffLabel": "Part A cut-off: 14", "ageNote": "Ages 18+",
+      "instructions": "Please answer the questions below based on your behavior and experience over the past 6 months.",
+      "sections": [
+        {
+          "title": "Part A", "optionSet": "often5",
+          "items": [
+            { "id": 1, "text": "How often do you have trouble finishing the final details of a project once the difficult parts have been done?" },
+            { "id": 2, "text": "How often do you have difficulty organizing tasks or putting them in order?" },
+            { "id": 3, "text": "How often do you forget appointments or obligations?" },
+            { "id": 4, "text": "When you have a task that requires a lot of thought, how often do you avoid or delay starting it?" },
+            { "id": 5, "text": "How often do you fidget with your hands or feet when you have to sit for a long time?" },
+            { "id": 6, "text": "How often do you feel overly active, as if driven by a motor?" }
+          ]
+        },
+        {
+          "title": "Part B", "optionSet": "often5",
+          "items": [
+            { "id": 7, "text": "How often do you make careless mistakes when working on a boring or difficult project?" },
+            { "id": 8, "text": "How often do you have difficulty keeping your attention on boring or repetitive work?" },
+            { "id": 9, "text": "How often do you have difficulty concentrating on what people are saying to you, even when they are speaking to you directly?" },
+            { "id": 10, "text": "How often do you lose things or have difficulty finding them at home or at work?" },
+            { "id": 11, "text": "How often are you distracted by activity or noise around you?" },
+            { "id": 12, "text": "How often do you leave your seat in meetings where you are expected to stay seated?" },
+            { "id": 13, "text": "How often do you feel inner restlessness or fidgetiness?" },
+            { "id": 14, "text": "How often do you have difficulty unwinding and relaxing in your free time?" },
+            { "id": 15, "text": "How often do you notice that you talk too much in social situations?" },
+            { "id": 16, "text": "In a conversation, how often do you finish other people's sentences before they can finish them themselves?" },
+            { "id": 17, "text": "How often do you have difficulty waiting your turn when taking turns is required?" },
+            { "id": 18, "text": "How often do you interrupt others when they are busy?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "msi-bpd", "code": "MSI-BPD", "name": "McLean Screening Instrument for BPD",
+      "description": "Borderline personality disorder screen.", "cutoffLabel": "Cut-off: 7", "ageNote": "Ages 15+",
+      "instructions": "Please answer each of the following questions with Yes or No.",
+      "sections": [
+        {
+          "optionSet": "yesNo",
+          "items": [
+            { "id": 1, "text": "Have your close relationships been strained by many arguments or repeated breakups?" },
+            { "id": 2, "text": "Have you deliberately hurt yourself physically, or have you made a suicide attempt?" },
+            { "id": 3, "text": "Have you had at least 2 other problems with impulsivity (overeating, reckless spending, excessive use of alcohol or substances, explosive temper or aggression)?" },
+            { "id": 4, "text": "Are you extremely moody?" },
+            { "id": 5, "text": "Have you felt very angry most of the time, or often acted in an angry or sarcastic way?" },
+            { "id": 6, "text": "Have you often been suspicious or distrustful of other people?" },
+            { "id": 7, "text": "Have you often felt that you are unreal, or that the world around you is unreal?" },
+            { "id": 8, "text": "Have you chronically felt empty?" },
+            { "id": 9, "text": "Have you often felt that you have no idea who you are, or that you have no identity?" },
+            { "id": 10, "text": "Have you made desperate efforts to avoid being abandoned?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oci-r", "code": "OCI-R", "name": "Obsessive-Compulsive Inventory, Revised",
+      "description": "Obsessive-compulsive symptoms and hoarding.", "cutoffLabel": "OCD subscale cut-off: 12",
+      "instructions": "Indicate how much each of the following experiences has bothered or distressed you over the past 1 month.",
+      "sections": [
+        {
+          "optionSet": "ocir5",
+          "items": [
+            { "id": 1, "text": "I have accumulated so many things that they get in my way." },
+            { "id": 2, "text": "I check things more often than necessary." },
+            { "id": 3, "text": "I get upset if things are not arranged properly." },
+            { "id": 4, "text": "I feel compelled to count while doing things." },
+            { "id": 5, "text": "I find it difficult to touch an object if strangers have touched it." },
+            { "id": 6, "text": "I find it difficult to control my own thoughts." },
+            { "id": 7, "text": "I collect things I do not need." },
+            { "id": 8, "text": "I repeatedly check doors, windows, and drawers." },
+            { "id": 9, "text": "I get upset if others change the way I have arranged things." },
+            { "id": 10, "text": "I feel that I have to repeat certain numbers." },
+            { "id": 11, "text": "I have to wash or clean myself because I feel contaminated." },
+            { "id": 12, "text": "I am upset by unpleasant thoughts that come to mind against my will." },
+            { "id": 13, "text": "I avoid throwing things away because I am afraid to." },
+            { "id": 14, "text": "I repeatedly check gas, taps, and switches." },
+            { "id": 15, "text": "I need things to be arranged in a particular way." },
+            { "id": 16, "text": "I feel that there are \"good\" and \"bad\" numbers." },
+            { "id": 17, "text": "I wash my hands more often or for longer than necessary." },
+            { "id": 18, "text": "I often get bad thoughts and find it difficult to get rid of them." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed15", "code": "ED-15", "name": "Eating Disorder scale",
+      "description": "Session monitoring of eating behaviors and attitudes to shape and weight.", "cutoffLabel": "Attitudinal mean cut-off: 2.1",
+      "instructions": "Please rate your attitudes and eating behaviors over the past 1 week.",
+      "sections": [
+        {
+          "title": "In the past week, how often did you...", "optionSet": "ed7",
+          "items": [
+            { "id": 1, "text": "Feel nervous about losing control over your eating?" },
+            { "id": 2, "text": "Avoid activities or people because of your appearance?" },
+            { "id": 3, "text": "Feel preoccupied with thoughts of food and eating?" },
+            { "id": 4, "text": "Compare your body unfavorably with others?" },
+            { "id": 5, "text": "Avoid looking at your body (e.g. in the mirror, by wearing baggy clothing)?" },
+            { "id": 6, "text": "Feel distressed about your weight?" },
+            { "id": 7, "text": "Check your body to reassure yourself about your appearance (weighing, mirror)?" },
+            { "id": 8, "text": "Follow strict rules about eating?" },
+            { "id": 9, "text": "Feel distressed about your body shape?" },
+            { "id": 10, "text": "Worry that others would judge you as a person because of your weight?" }
+          ]
+        },
+        {
+          "title": "Behaviors (past 1 week)",
+          "items": [
+            { "id": 11, "type": "number", "min": 0, "max": 500, "text": "Number of binge-eating episodes" },
+            { "id": 12, "type": "number", "min": 0, "max": 500, "text": "Number of self-induced vomiting episodes for weight control" },
+            { "id": 13, "type": "number", "min": 0, "max": 7, "text": "Days of laxative use (0-7)" },
+            { "id": 14, "type": "number", "min": 0, "max": 7, "text": "Days of food restriction or dieting (0-7)" },
+            { "id": 15, "type": "number", "min": 0, "max": 7, "text": "Days of intense exercise for weight control (0-7)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itq", "code": "ITQ", "name": "International Trauma Questionnaire",
+      "description": "ICD-11 PTSD and Complex PTSD.", "cutoffLabel": "ICD-11 PTSD / CPTSD algorithm",
+      "instructions": "Please think about the traumatic experience that troubles you most, and rate how much you have been bothered by each problem over the past 1 month.",
+      "sections": [
+        {
+          "title": "PTSD symptoms", "optionSet": "itq5",
+          "items": [
+            { "id": 1, "text": "Recurring, distressing dreams connected to the traumatic experience" },
+            { "id": 2, "text": "Powerful images or memories, as if the traumatic event were happening now in the present" },
+            { "id": 3, "text": "Avoiding internal reminders of the trauma (thoughts, emotions, sensations)" },
+            { "id": 4, "text": "Avoiding external reminders of the trauma (places, people, conversations)" },
+            { "id": 5, "text": "Being overly alert, watchful, or on guard" },
+            { "id": 6, "text": "Shock-like reactions, being easily frightened or startled" }
+          ]
+        },
+        {
+          "title": "Over the past month, have the problems above...", "optionSet": "itq5",
+          "items": [
+            { "id": 7, "text": "Affected your relationships or social life?" },
+            { "id": 8, "text": "Affected your ability to work?" },
+            { "id": 9, "text": "Affected any other important part of your life?" }
+          ]
+        },
+        {
+          "title": "Disturbances in self-organization (DSO)", "optionSet": "itq5",
+          "items": [
+            { "id": 10, "text": "When I am upset, it takes me a long time to calm down." },
+            { "id": 11, "text": "I feel emotionally numb or shut down." },
+            { "id": 12, "text": "I feel like a failure." },
+            { "id": 13, "text": "I feel worthless." },
+            { "id": 14, "text": "I feel distant or cut off from people." },
+            { "id": 15, "text": "I find it hard to stay emotionally close to people." }
+          ]
+        },
+        {
+          "title": "Over the past month, have the problems above...", "optionSet": "itq5",
+          "items": [
+            { "id": 16, "text": "Affected your relationships or social life?" },
+            { "id": 17, "text": "Affected your ability to work?" },
+            { "id": 18, "text": "Affected any other important part of your life?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ris", "code": "RIS", "name": "Regensburg Insomnia Scale",
+      "description": "Psychophysiological insomnia and sleep disturbance.", "cutoffLabel": "Cut-off: 13",
+      "instructions": "Please rate your sleep quality and related experiences over the past 4 weeks.",
+      "sections": [
+        {
+          "items": [
+            { "id": 1, "optionSet": "risLatency", "text": "How many minutes do you need to fall asleep?" },
+            { "id": 2, "optionSet": "risDuration", "text": "How many hours do you sleep at night?" },
+            { "id": 3, "optionSet": "risFreq", "text": "My sleep is disturbed or fragmented." },
+            { "id": 4, "optionSet": "risFreq", "text": "I wake up too early." },
+            { "id": 5, "optionSet": "risFreq", "text": "I wake up even at slight noise." },
+            { "id": 6, "optionSet": "risFreq", "text": "I feel as though I have not slept all night." },
+            { "id": 7, "optionSet": "risFreq", "text": "I think a lot about my sleep." },
+            { "id": 8, "optionSet": "risFreq", "text": "I am afraid to go to bed because of my disturbed sleep." },
+            { "id": 9, "optionSet": "risFreqReversed", "text": "I feel energetic during the day." },
+            { "id": 10, "optionSet": "risFreq", "text": "I take sleep medication to fall asleep." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aq10", "code": "AQ-10", "name": "Autism Spectrum Quotient, 10-item",
+      "description": "Rapid screen for autism spectrum traits in adults.", "cutoffLabel": "Cut-off: 6",
+      "instructions": "Please respond to each statement according to your personal view.",
+      "sections": [
+        {
+          "optionSet": "agree4",
+          "items": [
+            { "id": 1, "text": "I often notice faint sounds that others do not." },
+            { "id": 2, "text": "I usually concentrate more on the whole picture than on small details." },
+            { "id": 3, "text": "I find it easy to do several things at once." },
+            { "id": 4, "text": "If something interrupts me, I can get back to what I was doing very quickly." },
+            { "id": 5, "text": "I find it easy to \"read between the lines\" when someone is talking to me." },
+            { "id": 6, "text": "I know how to tell when someone listening to me is getting bored." },
+            { "id": 7, "text": "When reading a story, I find it difficult to understand the characters' intentions." },
+            { "id": 8, "text": "I like to collect information about categories of things (cars, birds, plants)." },
+            { "id": 9, "text": "I find it easy to work out what others are thinking just by looking at their face." },
+            { "id": 10, "text": "I find it difficult to work out people's intentions." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bns", "code": "Basic Needs Scale", "name": "Basic Psychological Needs Scale",
+      "description": "Survival, love and belonging, power, freedom, and fun. Each domain scored as a 1-10 mean.", "cutoffLabel": "1-10 scale per domain",
+      "instructions": "Rate each statement from 1 to 10 (1 = do not agree at all, 10 = fully agree).",
+      "sections": [
+        {
+          "title": "1. Survival", "optionSet": "rate10",
+          "items": [
+            { "id": 1, "text": "I feel protected and safe." },
+            { "id": 2, "text": "I have access to adequate food, housing, and health care services." },
+            { "id": 3, "text": "I feel healthy and able to manage my daily activities." }
+          ]
+        },
+        {
+          "title": "2. Love and belonging", "optionSet": "rate10",
+          "items": [
+            { "id": 4, "text": "I have close, supportive relationships with family members and friends." },
+            { "id": 5, "text": "I feel like a member of a group (work / school / other)." },
+            { "id": 6, "text": "I have a sense of acceptance and belonging from others." }
+          ]
+        },
+        {
+          "title": "3. Power and competence", "optionSet": "rate10",
+          "items": [
+            { "id": 7, "text": "I feel competent in my own activities." },
+            { "id": 8, "text": "I have control over the important aspects of my life." },
+            { "id": 9, "text": "I have a sense of achievement and recognition." }
+          ]
+        },
+        {
+          "title": "4. Freedom", "optionSet": "rate10",
+          "items": [
+            { "id": 10, "text": "I can make decisions and choices independently." },
+            { "id": 11, "text": "I can freely express my emotions and share my opinion." },
+            { "id": 12, "text": "I have opportunities to reach my goals." }
+          ]
+        },
+        {
+          "title": "5. Fun and enjoyment", "optionSet": "rate10",
+          "items": [
+            { "id": 13, "text": "I regularly take part in activities I enjoy." },
+            { "id": 14, "text": "I have the opportunity to rest and enjoy life." },
+            { "id": 15, "text": "I find pleasant or fun moments in everyday life." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dass21", "code": "DASS-21", "name": "Depression Anxiety Stress Scales, 21-item",
+      "description": "Severity of depression, anxiety, and stress over the past week.", "cutoffLabel": "Severity bands for each scale",
+      "instructions": "Please read each statement and choose the answer which indicates how much the statement applied to you over the past week. There are no right or wrong answers. Do not spend too much time on any statement.",
+      "sections": [
+        {
+          "optionSet": "dass4",
+          "items": [
+            { "id": 1, "text": "I found it hard to wind down" },
+            { "id": 2, "text": "I was aware of dryness of my mouth" },
+            { "id": 3, "text": "I couldn't seem to experience any positive feeling at all" },
+            { "id": 4, "text": "I experienced breathing difficulty (e.g. excessively rapid breathing, breathlessness in the absence of physical exertion)" },
+            { "id": 5, "text": "I found it difficult to work up the initiative to do things" },
+            { "id": 6, "text": "I tended to over-react to situations" },
+            { "id": 7, "text": "I experienced trembling (e.g. in the hands)" },
+            { "id": 8, "text": "I felt that I was using a lot of nervous energy" },
+            { "id": 9, "text": "I was worried about situations in which I might panic and make a fool of myself" },
+            { "id": 10, "text": "I felt that I had nothing to look forward to" },
+            { "id": 11, "text": "I found myself getting agitated" },
+            { "id": 12, "text": "I found it difficult to relax" },
+            { "id": 13, "text": "I felt down-hearted and blue" },
+            { "id": 14, "text": "I was intolerant of anything that kept me from getting on with what I was doing" },
+            { "id": 15, "text": "I felt I was close to panic" },
+            { "id": 16, "text": "I was unable to become enthusiastic about anything" },
+            { "id": 17, "text": "I felt I wasn't worth much as a person" },
+            { "id": 18, "text": "I felt that I was rather touchy" },
+            { "id": 19, "text": "I was aware of the action of my heart in the absence of physical exertion (e.g. sense of heart rate increase, heart missing a beat)" },
+            { "id": 20, "text": "I felt scared without any good reason" },
+            { "id": 21, "text": "I felt that life was meaningless" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "olbi", "code": "OLBI", "name": "Oldenburg Burnout Inventory",
+      "description": "Work burnout: exhaustion and disengagement from work.", "cutoffLabel": "Guide thresholds: 18 and 17",
+      "instructions": "Below is a series of statements with which you may agree or disagree. Using the scale, please indicate the degree of your agreement by choosing the answer that corresponds to each statement.",
+      "sections": [
+        {
+          "items": [
+            { "id": 1, "optionSet": "olbi4Reversed", "text": "I always find new and interesting aspects in my work." },
+            { "id": 2, "optionSet": "olbi4", "text": "There are days when I feel tired before I even arrive at work." },
+            { "id": 3, "optionSet": "olbi4", "text": "It happens more and more often that I talk about my work in a negative way." },
+            { "id": 4, "optionSet": "olbi4", "text": "After work, I need more time than in the past to relax and feel better." },
+            { "id": 5, "optionSet": "olbi4Reversed", "text": "I can tolerate the pressure of my work very well." },
+            { "id": 6, "optionSet": "olbi4", "text": "Lately, I think less at work and do my job almost mechanically." },
+            { "id": 7, "optionSet": "olbi4Reversed", "text": "I see my work as a positive challenge." },
+            { "id": 8, "optionSet": "olbi4", "text": "During my work, I often feel emotionally drained." },
+            { "id": 9, "optionSet": "olbi4", "text": "Over time, one can become disconnected from this type of work." },
+            { "id": 10, "optionSet": "olbi4Reversed", "text": "After work, I have enough energy left for my leisure activities." },
+            { "id": 11, "optionSet": "olbi4", "text": "Sometimes I feel sickened by my work tasks." },
+            { "id": 12, "optionSet": "olbi4", "text": "After work, I usually feel worn out and weary." },
+            { "id": 13, "optionSet": "olbi4Reversed", "text": "This is the only type of work that I can imagine myself doing." },
+            { "id": 14, "optionSet": "olbi4Reversed", "text": "Usually, I can manage the amount of my work well." },
+            { "id": 15, "optionSet": "olbi4Reversed", "text": "I feel more and more engaged in my work." },
+            { "id": 16, "optionSet": "olbi4Reversed", "text": "When I work, I usually feel full of energy." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rses", "code": "RSES", "name": "Rosenberg Self-Esteem Scale",
+      "description": "Global self-esteem, with self-competence and self-liking subscales.", "cutoffLabel": "Low self-esteem: below 15",
+      "instructions": "Below is a list of statements dealing with your general feelings about yourself. For each of these 10 statements there are four possible answers, from \"strongly agree\" to \"strongly disagree\". Mark the one that shows how much you agree or disagree with each statement.",
+      "sections": [
+        {
+          "items": [
+            { "id": 1, "optionSet": "rses4", "text": "On the whole, I am satisfied with myself." },
+            { "id": 2, "optionSet": "rses4Reversed", "text": "At times I think I am no good at all." },
+            { "id": 3, "optionSet": "rses4", "text": "I feel that I have a number of good qualities." },
+            { "id": 4, "optionSet": "rses4", "text": "I am able to do things as well as most other people." },
+            { "id": 5, "optionSet": "rses4Reversed", "text": "I feel I do not have much to be proud of." },
+            { "id": 6, "optionSet": "rses4Reversed", "text": "I certainly feel useless at times." },
+            { "id": 7, "optionSet": "rses4", "text": "I feel that I am a person of worth, at least on an equal level with others." },
+            { "id": 8, "optionSet": "rses4Reversed", "text": "I wish I could have more respect for myself." },
+            { "id": 9, "optionSet": "rses4Reversed", "text": "All in all, I am inclined to feel that I am a failure." },
+            { "id": 10, "optionSet": "rses4", "text": "I take a positive attitude toward myself." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sas2", "code": "SAS-2", "name": "Sport Anxiety Scale-2",
+      "description": "Performance anxiety in athletes before or during competition.", "cutoffLabel": "Bands: 31 moderate, 46 high",
+      "instructions": "Please answer the 15 statements with no time limit. Indicate how often you experience each one before or during competition.",
+      "sections": [
+        {
+          "optionSet": "sas4",
+          "items": [
+            { "id": 1, "text": "It is hard for me to concentrate on the competition" },
+            { "id": 2, "text": "I feel that my body is tense and stiff" },
+            { "id": 3, "text": "I am afraid that my performance will not be good" },
+            { "id": 4, "text": "It is hard for me to concentrate on what I have to do" },
+            { "id": 5, "text": "I am afraid that I will let others down" },
+            { "id": 6, "text": "I feel tension in my stomach" },
+            { "id": 7, "text": "I lose concentration during the competition" },
+            { "id": 8, "text": "I worry that I will not show my best potential in competition" },
+            { "id": 9, "text": "I worry that I will perform badly" },
+            { "id": 10, "text": "I feel my muscles trembling" },
+            { "id": 11, "text": "I am afraid that I will make mistakes during the competition" },
+            { "id": 12, "text": "I feel that my stomach is upset" },
+            { "id": 13, "text": "I cannot think clearly during the competition" },
+            { "id": 14, "text": "I feel my muscles tighten because of nervousness" },
+            { "id": 15, "text": "I find it hard to concentrate on what my coach asks me to do" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sms28", "code": "SMS-28", "name": "Sport Motivation Scale",
+      "description": "Seven types of motivation for taking part in sport. Descriptive, with no cut-off.", "cutoffLabel": "Seven subscales, 4-28 each",
+      "instructions": "Why do you practice your sport? Using the scale below, please indicate how much each statement corresponds to the reasons why you currently practice your sport.",
+      "sections": [
+        {
+          "title": "Why do you practice your sport?", "optionSet": "sms7",
+          "items": [
+            { "id": 1, "text": "For the pleasure I feel when living exciting experiences." },
+            { "id": 2, "text": "For the pleasure that knowing more about my sport gives me." },
+            { "id": 3, "text": "I used to have good reasons for doing sport, but now I ask myself whether it is worth continuing." },
+            { "id": 4, "text": "For the pleasure of discovering new training techniques." },
+            { "id": 5, "text": "I no longer know; I have the feeling that I cannot succeed in this sport." },
+            { "id": 6, "text": "Because it allows the people I know to think well of me." },
+            { "id": 7, "text": "Because, in my opinion, it is one of the best ways to meet people." },
+            { "id": 8, "text": "Because I feel great personal satisfaction when mastering certain difficult training techniques." },
+            { "id": 9, "text": "Because doing sport is absolutely necessary if a person wants to be in shape." },
+            { "id": 10, "text": "For the prestige of being an athlete." },
+            { "id": 11, "text": "Because it is one of the best ways I have chosen to develop other sides of myself." },
+            { "id": 12, "text": "For the pleasure I feel when improving some of my weak points." },
+            { "id": 13, "text": "For the excitement I feel when I am really involved in the activity." },
+            { "id": 14, "text": "Because I have to do sport in order to feel good about myself." },
+            { "id": 15, "text": "For the satisfaction I experience when perfecting my abilities." },
+            { "id": 16, "text": "Because the people around me think it is important to be in shape." },
+            { "id": 17, "text": "Because it is a good way to learn many things that could be useful to me in other areas of my life." },
+            { "id": 18, "text": "For the intense emotions I feel when doing a sport that I love." },
+            { "id": 19, "text": "It is no longer clear to me; I do not think my place is in sport." },
+            { "id": 20, "text": "For the pleasure I feel when performing certain difficult movements." },
+            { "id": 21, "text": "Because I would feel bad if I did not make time for it." },
+            { "id": 22, "text": "To show others how good I am at my sport." },
+            { "id": 23, "text": "For the pleasure I feel when learning training techniques that I have never tried before." },
+            { "id": 24, "text": "Because it is one of the best ways to maintain good relationships with my friends." },
+            { "id": 25, "text": "Because I like the feeling of being totally immersed in the activity." },
+            { "id": 26, "text": "Because I must train regularly." },
+            { "id": 27, "text": "For the pleasure of discovering new performance strategies." },
+            { "id": 28, "text": "I often ask myself; it seems that I cannot achieve the goals that I set for myself." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nsi", "code": "NSI", "name": "Neurobehavioral Symptom Inventory",
+      "description": "Symptom burden after a head injury or concussion. For tracking change, with no cut-off.", "cutoffLabel": "0-88, no cut-off",
+      "instructions": "Please rate the following symptoms by how much they have bothered you over the past 2 weeks. The purpose of this inventory is to track symptoms over time.\nNone: rarely if ever present; not a problem at all.\nMild: occasionally present, but it does not disrupt my activities; I can usually continue what I was doing; it does not really concern me.\nModerate: often present and sometimes disrupts my activities; I can usually continue what I was doing with some effort; I am somewhat concerned.\nSevere: frequently present and disrupts my activities; I can only do things that are fairly simple or take little effort; I feel that I need help.\nVery severe: almost always present, and because of this problem I have been unable to work, study, or do household tasks; I probably cannot function without help.",
+      "sections": [
+        {
+          "optionSet": "nsi5",
+          "items": [
+            { "id": 1, "text": "Dizziness" },
+            { "id": 2, "text": "Loss of balance" },
+            { "id": 3, "text": "Poor coordination, clumsiness" },
+            { "id": 4, "text": "Headache" },
+            { "id": 5, "text": "Nausea" },
+            { "id": 6, "text": "Vision problems, blurred vision, trouble seeing" },
+            { "id": 7, "text": "Sensitivity to light" },
+            { "id": 8, "text": "Hearing difficulty" },
+            { "id": 9, "text": "Sensitivity to noise" },
+            { "id": 10, "text": "Numbness or tingling in parts of the body" },
+            { "id": 11, "text": "Change in taste and/or smell" },
+            { "id": 12, "text": "Loss of appetite or increased appetite" },
+            { "id": 13, "text": "Poor concentration, inability to keep attention, easily distracted" },
+            { "id": 14, "text": "Forgetfulness, difficulty recalling information" },
+            { "id": 15, "text": "Difficulty making decisions" },
+            { "id": 16, "text": "Slowed thinking, difficulty getting organized, inability to finish things" },
+            { "id": 17, "text": "Fatigue, loss of energy, getting tired easily" },
+            { "id": 18, "text": "Difficulty falling or staying asleep" },
+            { "id": 19, "text": "Feeling anxious or tense" },
+            { "id": 20, "text": "Feeling depressed or sad" },
+            { "id": 21, "text": "Irritability, getting angry easily" },
+            { "id": 22, "text": "Poor frustration tolerance, feeling easily overwhelmed by everything" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moca", "code": "MoCA", "name": "Montreal Cognitive Assessment",
+      "description": "Screen of memory, attention, language, and executive function, clinician-administered.", "cutoffLabel": "Normal: 26 or above",
+      "clinicianAdministered": true,
+      "instructions": "Clinician: administer the printed MoCA form (version 7.1) and record the points for each task here. The drawing and naming tasks need the printed form. Words, letters, and sentences are given in Georgian, as on the form.",
+      "sections": [
+        {
+          "title": "Visuospatial / executive", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 1, "text": "Connects the numbers and letters in order: 1 - ა - 2 - ბ - 3 - გ - 4 - დ - 5 - ე" },
+            { "id": 2, "text": "Copies the cube" },
+            { "id": 3, "text": "Draws a clock (ten past eleven): contour" },
+            { "id": 4, "text": "Draws a clock (ten past eleven): numbers" },
+            { "id": 5, "text": "Draws a clock (ten past eleven): hands" }
+          ]
+        },
+        {
+          "title": "Naming", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 6, "text": "Names the first animal (lion)" },
+            { "id": 7, "text": "Names the second animal (rhinoceros)" },
+            { "id": 8, "text": "Names the third animal (camel)" }
+          ]
+        },
+        {
+          "title": "Memory (no points)", "optionSet": "mocaWords",
+          "items": [
+            { "id": 9, "type": "multi", "optional": true, "text": "Trial 1: read the words (სახე, ხავერდი, ეკლესია, გვირილა, წითელი). The client must repeat them. Mark the words repeated." },
+            { "id": 10, "type": "multi", "optional": true, "text": "Trial 2: do the same a second time, even if the first trial was successful. Ask the client to repeat the words after 5 minutes." }
+          ]
+        },
+        {
+          "title": "Attention", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 11, "text": "Read the digits (1 per second). The client repeats them in forward order: 2 1 8 5 4" },
+            { "id": 12, "text": "Read the digits (1 per second). The client repeats them backward: 7 4 2" },
+            { "id": 13, "text": "Read the letters. The client must tap at each 'ა' (2 or more errors: 0 points): ებაგმნააბჯკბაფაკდეაააჯბამოფააბ" },
+            { "id": 14, "optionSet": "mocaSerial7", "text": "Serial subtraction of 7 from 100: 93, 86, 79, 72, 65" }
+          ]
+        },
+        {
+          "title": "Language", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 15, "text": "Repeats: მე მხოლოდ ის ვიცი, რომ ვანო ერთადერთია, ვინც დღეს დამეხმარება" },
+            { "id": 16, "text": "Repeats: თუ ოთახში ძაღლებია, კატა ყოველთვის ტახტის ქვეშ იმალება" },
+            { "id": 17, "text": "Verbal fluency: names 11 or more words beginning with the letter კ in 1 minute" }
+          ]
+        },
+        {
+          "title": "Abstraction (example: banana - orange = fruit)", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 18, "text": "What is the similarity: train - bicycle" },
+            { "id": 19, "text": "What is the similarity: clock - ruler" }
+          ]
+        },
+        {
+          "title": "Delayed recall (points only for recall without a cue)", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 20, "text": "Recalls without a cue: სახე (face)" },
+            { "id": 21, "text": "Recalls without a cue: ხავერდი (velvet)" },
+            { "id": 22, "text": "Recalls without a cue: ეკლესია (church)" },
+            { "id": 23, "text": "Recalls without a cue: გვირილა (daisy)" },
+            { "id": 24, "text": "Recalls without a cue: წითელი (red)" },
+            { "id": 25, "type": "multi", "optional": true, "optionSet": "mocaWords", "text": "Recalled with a category cue (no points)" },
+            { "id": 26, "type": "multi", "optional": true, "optionSet": "mocaWords", "text": "Recalled with a multiple choice cue (no points)" }
+          ]
+        },
+        {
+          "title": "Orientation", "optionSet": "mocaPoint",
+          "items": [
+            { "id": 27, "text": "Date" },
+            { "id": 28, "text": "Month" },
+            { "id": 29, "text": "Year" },
+            { "id": 30, "text": "Day" },
+            { "id": 31, "text": "Place" },
+            { "id": 32, "text": "City" }
+          ]
+        },
+        {
+          "title": "Education", "optionSet": "yesNo",
+          "items": [
+            { "id": 33, "text": "Education of 12 years or fewer? (Yes adds 1 point, up to a total of 30.)" }
+          ]
+        }
+      ]
+    }
+  ]
+}

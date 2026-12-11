@@ -1,0 +1,472 @@
+{
+  "version": "2026.12-1",
+  "source": "drive-download folder: 'Interpretation and Keys' PDF plus the color scales printed on each instrument form. 'Tests and scales in georgian' folder: the key printed with each form, and the assessment guideline PDF for MoCA",
+  "zones": {
+    "green": { "label": "Green" },
+    "yellow": { "label": "Yellow" },
+    "red": { "label": "Red" },
+    "severe": { "label": "Dark red" },
+    "neutral": { "label": "Descriptive" }
+  },
+  "instruments": {
+    "pmq9-phq9": {
+      "algorithm": "measures",
+      "summary": "moodQuadrant",
+      "measures": [
+        {
+          "key": "pmq9", "label": "PMQ-9 (manic symptoms)", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+          "min": 0, "max": 27, "cutoff": 10, "primary": true,
+          "bands": [
+            { "from": 0, "to": 9, "zone": "green", "label": "Subthreshold" },
+            { "from": 10, "to": 27, "zone": "red", "label": "Elevated" }
+          ]
+        },
+        {
+          "key": "phq9", "label": "PHQ-9 (depressive symptoms)", "method": "sum", "items": [10, 11, 12, 13, 14, 15, 16, 17, 18],
+          "min": 0, "max": 27, "cutoff": 10, "primary": true,
+          "bands": [
+            { "from": 0, "to": 4, "zone": "green", "label": "Minimal" },
+            { "from": 5, "to": 9, "zone": "yellow", "label": "Mild" },
+            { "from": 10, "to": 14, "zone": "red", "label": "Moderate" },
+            { "from": 15, "to": 19, "zone": "red", "label": "Moderately severe" },
+            { "from": 20, "to": 27, "zone": "severe", "label": "Severe" }
+          ]
+        }
+      ],
+      "moodQuadrant": {
+        "maniaMeasure": "pmq9",
+        "depressionMeasure": "phq9",
+        "neither": "Subthreshold depression and mania.",
+        "depressionOnly": "High depression / subthreshold mania.",
+        "maniaOnly": "Subthreshold depression / high mania.",
+        "both": "High depression and high mania (mixed). Requires differentiation of bipolar disorder."
+      },
+      "itemAlerts": [
+        {
+          "item": 18, "atLeast": 1, "level": "high",
+          "message": "PHQ-9 item 9 endorsed (thoughts of being better off dead or of self-harm). Clinical review required."
+        }
+      ]
+    },
+    "gad7": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "GAD-7 total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7],
+          "min": 0, "max": 21, "cutoff": 10, "primary": true,
+          "bands": [
+            { "from": 0, "to": 4, "zone": "green", "label": "Minimal" },
+            { "from": 5, "to": 9, "zone": "yellow", "label": "Mild" },
+            { "from": 10, "to": 14, "zone": "red", "label": "Moderate" },
+            { "from": 15, "to": 21, "zone": "severe", "label": "Severe" }
+          ]
+        }
+      ]
+    },
+    "asq": {
+      "algorithm": "asq",
+      "coreItems": [1, 2, 3, 4],
+      "acuteItem": 5,
+      "yesValue": 1,
+      "outcomes": {
+        "negative": { "zone": "green", "label": "Negative screen", "note": "All four core questions answered No. No elevated risk recorded." },
+        "nonAcute": { "zone": "yellow", "label": "Non-acute positive screen", "note": "At least one core question answered Yes and the acute question answered No. Requires further clinical assessment and a safety plan." },
+        "acute": { "zone": "severe", "label": "Acute positive screen", "note": "A core question and the acute question answered Yes. Indicates imminent risk and requires the emergency safety protocol and clinical supervision." }
+      },
+      "alerts": {
+        "nonAcute": { "level": "high", "message": "Non-acute positive asQ. Further clinical assessment and a safety plan are required." },
+        "acute": { "level": "critical", "message": "ACUTE positive asQ: imminent risk. Activate the safety protocol and clinical supervision immediately." }
+      }
+    },
+    "phq15": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "PHQ-15 total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+          "min": 0, "max": 30, "cutoff": 10, "primary": true,
+          "bands": [
+            { "from": 0, "to": 4, "zone": "green", "label": "Minimal somatization" },
+            { "from": 5, "to": 9, "zone": "yellow", "label": "Low somatic symptoms" },
+            { "from": 10, "to": 14, "zone": "red", "label": "Moderate somatization" },
+            { "from": 15, "to": 30, "zone": "severe", "label": "High / severe somatic distress" }
+          ]
+        }
+      ]
+    },
+    "asrs": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "partA", "label": "ASRS Part A", "method": "sum", "items": [1, 2, 3, 4, 5, 6],
+          "min": 0, "max": 24, "cutoff": 14, "primary": true,
+          "bands": [
+            { "from": 0, "to": 9, "zone": "green", "label": "Low" },
+            { "from": 10, "to": 13, "zone": "yellow", "label": "Mild / moderate" },
+            { "from": 14, "to": 17, "zone": "red", "label": "High (clinical)" },
+            { "from": 18, "to": 24, "zone": "severe", "label": "Very high" }
+          ]
+        },
+        {
+          "key": "partB", "label": "ASRS Part B", "method": "sum", "items": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+          "min": 0, "max": 48, "cutoff": 27,
+          "bands": [
+            { "from": 0, "to": 19, "zone": "green", "label": "Low" },
+            { "from": 20, "to": 26, "zone": "yellow", "label": "Mild / moderate" },
+            { "from": 27, "to": 32, "zone": "red", "label": "High" },
+            { "from": 33, "to": 48, "zone": "severe", "label": "Very high" }
+          ]
+        },
+        {
+          "key": "total", "label": "ASRS total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+          "min": 0, "max": 72, "cutoff": 40,
+          "bands": [
+            { "from": 0, "to": 39, "zone": "green", "label": "Below 40" },
+            { "from": 40, "to": 72, "zone": "red", "label": "High likelihood of ADHD (79th percentile or above)" }
+          ]
+        }
+      ]
+    },
+    "msi-bpd": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "MSI-BPD total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "min": 0, "max": 10, "cutoff": 7, "primary": true,
+          "bands": [
+            { "from": 0, "to": 4, "zone": "green", "label": "Not consistent with BPD" },
+            { "from": 5, "to": 6, "zone": "yellow", "label": "BPD cannot be ruled out" },
+            { "from": 7, "to": 10, "zone": "red", "label": "High likelihood of BPD" }
+          ]
+        }
+      ]
+    },
+    "oci-r": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "ocd", "label": "OCD subscale (15 items)", "method": "sum", "items": [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18],
+          "min": 0, "max": 60, "cutoff": 12, "primary": true,
+          "bands": [
+            { "from": 0, "to": 11, "zone": "green", "label": "Subthreshold" },
+            { "from": 12, "to": 21, "zone": "yellow", "label": "Mildly burdensome (16th-43rd percentile)" },
+            { "from": 22, "to": 36, "zone": "red", "label": "Moderately burdensome (44th-84th percentile)" },
+            { "from": 37, "to": 51, "zone": "severe", "label": "Strongly burdensome (85th-98th percentile)" },
+            { "from": 52, "to": 60, "zone": "severe", "label": "Extremely burdensome (99th percentile or above)" }
+          ]
+        },
+        { "key": "hoarding", "label": "Hoarding subscale (items 1, 7, 13)", "method": "sum", "items": [1, 7, 13], "min": 0, "max": 12 }
+      ]
+    },
+    "ed15": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "attitudinal", "label": "Attitudinal mean (items 1-10)", "method": "mean", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "min": 0, "max": 6, "cutoff": 2.1, "primary": true, "decimals": 2,
+          "bands": [
+            { "from": 0, "to": 2.1, "zone": "green", "label": "Below cut-off" },
+            { "from": 2.1, "to": 6, "zone": "red", "label": "Clinically significant" }
+          ]
+        },
+        {
+          "key": "weightShape", "label": "Weight and shape concern (items 2, 4, 5, 6, 9, 10)", "method": "mean", "items": [2, 4, 5, 6, 9, 10],
+          "min": 0, "max": 6, "cutoff": 2.1, "decimals": 2,
+          "bands": [
+            { "from": 0, "to": 2.1, "zone": "green", "label": "Below cut-off" },
+            { "from": 2.1, "to": 6, "zone": "red", "label": "Clinically elevated" }
+          ]
+        },
+        {
+          "key": "eating", "label": "Eating concern (items 1, 3, 7, 8)", "method": "mean", "items": [1, 3, 7, 8],
+          "min": 0, "max": 6, "cutoff": 2.1, "cutoffExclusive": true, "decimals": 2,
+          "bands": [
+            { "from": 0, "to": 2.1, "zone": "green", "label": "At or below cut-off" },
+            { "from": 2.1, "to": 6, "exclusive": true, "zone": "red", "label": "Clinically significant distress" }
+          ]
+        },
+        { "key": "binge", "label": "Binge-eating episodes (past week)", "method": "value", "items": [11], "unit": "episodes" },
+        { "key": "vomit", "label": "Self-induced vomiting episodes (past week)", "method": "value", "items": [12], "unit": "episodes" },
+        { "key": "laxative", "label": "Days of laxative use", "method": "value", "items": [13], "unit": "days" },
+        { "key": "restrict", "label": "Days of food restriction / dieting", "method": "value", "items": [14], "unit": "days" },
+        { "key": "exercise", "label": "Days of intense exercise for weight control", "method": "value", "items": [15], "unit": "days" }
+      ]
+    },
+    "itq": {
+      "algorithm": "itq",
+      "threshold": 2,
+      "ptsd": {
+        "clusters": { "Re-experiencing": [1, 2], "Avoidance": [3, 4], "Sense of threat": [5, 6] },
+        "functional": [7, 8, 9]
+      },
+      "dso": {
+        "clusters": { "Affective dysregulation": [10, 11], "Negative self-concept": [12, 13], "Disturbed relationships": [14, 15] },
+        "functional": [16, 17, 18]
+      },
+      "outcomes": {
+        "none": { "zone": "green", "label": "Neither PTSD nor CPTSD criteria met" },
+        "ptsd": { "zone": "red", "label": "PTSD criteria met" },
+        "cptsd": { "zone": "red", "label": "Complex PTSD (CPTSD) criteria met" }
+      }
+    },
+    "ris": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "RIS total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "min": 0, "max": 40, "cutoff": 13, "primary": true,
+          "bands": [
+            { "from": 0, "to": 12, "zone": "green", "label": "Normal sleep" },
+            { "from": 13, "to": 40, "zone": "red", "label": "Consistent with psychophysiological insomnia" }
+          ]
+        }
+      ]
+    },
+    "aq10": {
+      "algorithm": "measures",
+      "keys": {
+        "agreeItems": [1, 7, 8, 10],
+        "disagreeItems": [2, 3, 4, 5, 6, 9],
+        "agreeValues": ["DA", "SA"],
+        "disagreeValues": ["SD", "DD"]
+      },
+      "measures": [
+        {
+          "key": "total", "label": "AQ-10 total", "method": "aq10", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "min": 0, "max": 10, "cutoff": 6, "primary": true,
+          "bands": [
+            { "from": 0, "to": 5, "zone": "green", "label": "Below threshold" },
+            { "from": 6, "to": 10, "zone": "red", "label": "Full diagnostic assessment recommended (e.g. ADOS-2)" }
+          ]
+        }
+      ]
+    },
+    "bns": {
+      "algorithm": "measures",
+      "measures": [
+        { "key": "survival", "label": "Survival", "method": "mean", "items": [1, 2, 3], "min": 1, "max": 10, "primary": true, "decimals": 2, "bandSet": "needs" },
+        { "key": "love", "label": "Love and belonging", "method": "mean", "items": [4, 5, 6], "min": 1, "max": 10, "primary": true, "decimals": 2, "bandSet": "needs" },
+        { "key": "power", "label": "Power and competence", "method": "mean", "items": [7, 8, 9], "min": 1, "max": 10, "primary": true, "decimals": 2, "bandSet": "needs" },
+        { "key": "freedom", "label": "Freedom", "method": "mean", "items": [10, 11, 12], "min": 1, "max": 10, "primary": true, "decimals": 2, "bandSet": "needs" },
+        { "key": "fun", "label": "Fun and enjoyment", "method": "mean", "items": [13, 14, 15], "min": 1, "max": 10, "primary": true, "decimals": 2, "bandSet": "needs" }
+      ],
+      "bandSets": {
+        "needs": [
+          { "from": 1, "to": 5, "zone": "red", "label": "Low" },
+          { "from": 5, "to": 8, "zone": "yellow", "label": "Moderate" },
+          { "from": 8, "to": 10, "zone": "green", "label": "Satisfied" }
+        ]
+      }
+    },
+    "dass21": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "depression", "label": "DASS-21 Depression", "method": "sum", "multiplier": 2, "items": [3, 5, 10, 13, 16, 17, 21],
+          "min": 0, "max": 42, "primary": true,
+          "bands": [
+            { "from": 0, "to": 9, "zone": "green", "label": "Normal" },
+            { "from": 10, "to": 13, "zone": "yellow", "label": "Mild" },
+            { "from": 14, "to": 20, "zone": "red", "label": "Moderate" },
+            { "from": 21, "to": 27, "zone": "severe", "label": "Severe" },
+            { "from": 28, "to": 42, "zone": "severe", "label": "Extremely severe" }
+          ]
+        },
+        {
+          "key": "anxiety", "label": "DASS-21 Anxiety", "method": "sum", "multiplier": 2, "items": [2, 4, 7, 9, 15, 19, 20],
+          "min": 0, "max": 42, "primary": true,
+          "bands": [
+            { "from": 0, "to": 7, "zone": "green", "label": "Normal" },
+            { "from": 8, "to": 9, "zone": "yellow", "label": "Mild" },
+            { "from": 10, "to": 14, "zone": "red", "label": "Moderate" },
+            { "from": 15, "to": 19, "zone": "severe", "label": "Severe" },
+            { "from": 20, "to": 42, "zone": "severe", "label": "Extremely severe" }
+          ]
+        },
+        {
+          "key": "stress", "label": "DASS-21 Stress", "method": "sum", "multiplier": 2, "items": [1, 6, 8, 11, 12, 14, 18],
+          "min": 0, "max": 42, "primary": true,
+          "bands": [
+            { "from": 0, "to": 14, "zone": "green", "label": "Normal" },
+            { "from": 15, "to": 18, "zone": "yellow", "label": "Mild" },
+            { "from": 19, "to": 25, "zone": "red", "label": "Moderate" },
+            { "from": 26, "to": 33, "zone": "severe", "label": "Severe" },
+            { "from": 34, "to": 42, "zone": "severe", "label": "Extremely severe" }
+          ]
+        }
+      ]
+    },
+    "olbi": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "exhaustion", "label": "OLBI Exhaustion", "method": "sum", "items": [2, 4, 5, 8, 10, 12, 14, 16],
+          "min": 8, "max": 32, "cutoff": 18, "primary": true,
+          "bands": [
+            { "from": 8, "to": 17, "zone": "green", "label": "Below the guide threshold" },
+            { "from": 18, "to": 22, "zone": "yellow", "label": "Guide threshold reached (burnout risk)" },
+            { "from": 23, "to": 24, "zone": "red", "label": "Very high (working sample)" },
+            { "from": 25, "to": 32, "zone": "severe", "label": "High (clinical sample)" }
+          ]
+        },
+        {
+          "key": "disengagement", "label": "OLBI Disengagement", "method": "sum", "items": [1, 3, 6, 7, 9, 11, 13, 15],
+          "min": 8, "max": 32, "cutoff": 17, "primary": true,
+          "bands": [
+            { "from": 8, "to": 16, "zone": "green", "label": "Below the guide threshold" },
+            { "from": 17, "to": 20, "zone": "yellow", "label": "Guide threshold reached (burnout risk)" },
+            { "from": 21, "to": 21, "zone": "red", "label": "Very high (working sample)" },
+            { "from": 22, "to": 32, "zone": "severe", "label": "High (clinical sample)" }
+          ]
+        },
+        {
+          "key": "total", "label": "OLBI total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+          "min": 16, "max": 64, "cutoff": 35,
+          "bands": [
+            { "from": 16, "to": 34, "zone": "green", "label": "Below the guide threshold" },
+            { "from": 35, "to": 64, "zone": "yellow", "label": "Guide threshold reached (burnout risk)" }
+          ]
+        }
+      ]
+    },
+    "rses": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "RSES total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "min": 0, "max": 30, "cutoff": 15, "cutoffBelow": true, "primary": true,
+          "bands": [
+            { "from": 0, "to": 14, "zone": "red", "label": "Low self-esteem" },
+            { "from": 15, "to": 25, "zone": "green", "label": "Within the normal range" },
+            { "from": 26, "to": 30, "zone": "green", "label": "High self-esteem" }
+          ]
+        },
+        { "key": "competence", "label": "Self-competence, 0-15 (items 3, 4, 5, 7, 9)", "method": "sum", "items": [3, 4, 5, 7, 9], "min": 0, "max": 15 },
+        { "key": "liking", "label": "Self-liking, 0-15 (items 1, 2, 6, 8, 10)", "method": "sum", "items": [1, 2, 6, 8, 10], "min": 0, "max": 15 }
+      ]
+    },
+    "sas2": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "SAS-2 total", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+          "min": 15, "max": 60, "primary": true,
+          "bands": [
+            { "from": 15, "to": 30, "zone": "green", "label": "Anxiety within the normal range" },
+            { "from": 31, "to": 45, "zone": "yellow", "label": "Moderate performance anxiety" },
+            { "from": 46, "to": 60, "zone": "red", "label": "High performance anxiety" }
+          ]
+        },
+        { "key": "worry", "label": "Worry, 5-20 (items 3, 5, 8, 9, 11)", "method": "sum", "items": [3, 5, 8, 9, 11], "min": 5, "max": 20 },
+        { "key": "concentration", "label": "Concentration disruption, 5-20 (items 1, 4, 7, 13, 15)", "method": "sum", "items": [1, 4, 7, 13, 15], "min": 5, "max": 20 },
+        { "key": "somatic", "label": "Somatic anxiety, 5-20 (items 2, 6, 10, 12, 14)", "method": "sum", "items": [2, 6, 10, 12, 14], "min": 5, "max": 20 }
+      ]
+    },
+    "sms28": {
+      "algorithm": "measures",
+      "measures": [
+        { "key": "know", "label": "Intrinsic, to know (4-28)", "method": "sum", "items": [2, 4, 23, 27], "min": 4, "max": 28, "primary": true },
+        { "key": "accomplish", "label": "Intrinsic, to accomplish (4-28)", "method": "sum", "items": [8, 12, 15, 20], "min": 4, "max": 28, "primary": true },
+        { "key": "stimulation", "label": "Intrinsic, to experience stimulation (4-28)", "method": "sum", "items": [1, 13, 18, 25], "min": 4, "max": 28, "primary": true },
+        { "key": "identified", "label": "Extrinsic, identified (4-28)", "method": "sum", "items": [7, 11, 17, 24], "min": 4, "max": 28, "primary": true },
+        { "key": "introjected", "label": "Extrinsic, introjected (4-28)", "method": "sum", "items": [9, 14, 21, 26], "min": 4, "max": 28, "primary": true },
+        { "key": "external", "label": "Extrinsic, external regulation (4-28)", "method": "sum", "items": [6, 10, 16, 22], "min": 4, "max": 28, "primary": true },
+        { "key": "amotivation", "label": "Amotivation (4-28)", "method": "sum", "items": [3, 5, 19, 28], "min": 4, "max": 28, "primary": true }
+      ]
+    },
+    "nsi": {
+      "algorithm": "measures",
+      "measures": [
+        { "key": "total", "label": "NSI total (0-88)", "method": "sum", "items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22], "min": 0, "max": 88, "primary": true },
+        { "key": "vestibular", "label": "Vestibular (0-12)", "method": "sum", "items": [1, 2, 3], "min": 0, "max": 12, "primary": true },
+        { "key": "somatosensory", "label": "Somatosensory (0-28)", "method": "sum", "items": [4, 5, 6, 7, 9, 10, 11], "min": 0, "max": 28, "primary": true },
+        { "key": "cognitive", "label": "Cognitive (0-16)", "method": "sum", "items": [13, 14, 15, 16], "min": 0, "max": 16, "primary": true },
+        { "key": "affective", "label": "Affective (0-24)", "method": "sum", "items": [17, 18, 19, 20, 21, 22], "min": 0, "max": 24, "primary": true }
+      ]
+    },
+    "moca": {
+      "algorithm": "measures",
+      "measures": [
+        {
+          "key": "total", "label": "MoCA total", "method": "sum", "cap": 30,
+          "items": [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 27, 28, 29, 30, 31, 32, 33],
+          "min": 0, "max": 30, "cutoff": 26, "cutoffBelow": true, "primary": true,
+          "bands": [
+            { "from": 0, "to": 9, "zone": "severe", "label": "Possible severe impairment" },
+            { "from": 10, "to": 17, "zone": "red", "label": "Possible moderate impairment" },
+            { "from": 18, "to": 25, "zone": "yellow", "label": "Possible mild impairment" },
+            { "from": 26, "to": 30, "zone": "green", "label": "Normal" }
+          ]
+        },
+        { "key": "visuospatial", "label": "Visuospatial / executive (0-5)", "method": "sum", "items": [1, 2, 3, 4, 5], "min": 0, "max": 5 },
+        { "key": "naming", "label": "Naming (0-3)", "method": "sum", "items": [6, 7, 8], "min": 0, "max": 3 },
+        { "key": "attention", "label": "Attention (0-6)", "method": "sum", "items": [11, 12, 13, 14], "min": 0, "max": 6 },
+        { "key": "language", "label": "Language (0-3)", "method": "sum", "items": [15, 16, 17], "min": 0, "max": 3 },
+        { "key": "abstraction", "label": "Abstraction (0-2)", "method": "sum", "items": [18, 19], "min": 0, "max": 2 },
+        { "key": "recall", "label": "Delayed recall (0-5)", "method": "sum", "items": [20, 21, 22, 23, 24], "min": 0, "max": 5 },
+        { "key": "orientation", "label": "Orientation (0-6)", "method": "sum", "items": [27, 28, 29, 30, 31, 32], "min": 0, "max": 6 }
+      ]
+    },
+    "interview-general": {
+      "algorithm": "measures",
+      "measures": [
+        { "key": "suicidal", "label": "Suicidal ideation / intent", "method": "choice", "items": ["riskSuicidal"], "primary": true, "outcomes": {"0": {"zone": "green", "label": "None reported"}, "1": {"zone": "yellow", "label": "Passive ideation"}, "2": {"zone": "severe", "label": "Active intent / plan"}} },
+        { "key": "homicidal", "label": "Homicidal / aggression risk", "method": "choice", "items": ["riskHomicidal"], "primary": true, "outcomes": {"0": {"zone": "green", "label": "Low / none"}, "1": {"zone": "yellow", "label": "Medium"}, "2": {"zone": "red", "label": "High"}} },
+        { "key": "distress", "label": "Subjective distress (0-10)", "method": "sum", "items": ["distress"], "min": 0, "max": 10, "optional": true },
+        { "key": "depressive", "label": "Depressive episode, boxes ticked", "method": "count", "items": ["sym_depressive"] },
+        { "key": "anxiety", "label": "Generalized anxiety, boxes ticked", "method": "count", "items": ["sym_anxiety"] },
+        { "key": "panic", "label": "Panic attacks, boxes ticked", "method": "count", "items": ["sym_panic"] },
+        { "key": "trauma", "label": "Trauma-related symptoms, boxes ticked", "method": "count", "items": ["sym_trauma"] },
+        { "key": "social", "label": "Social anxiety / phobias, boxes ticked", "method": "count", "items": ["sym_social"] },
+        { "key": "obsessions", "label": "Obsessions and compulsions, boxes ticked", "method": "count", "items": ["sym_obsessions"] },
+        { "key": "inattention", "label": "ADHD: inattention, boxes ticked", "method": "count", "items": ["sym_inattention"] },
+        { "key": "hyperactivity", "label": "ADHD: hyperactivity / impulsivity, boxes ticked", "method": "count", "items": ["sym_hyperactivity"] },
+        { "key": "mania", "label": "Manic / hypomanic episode, boxes ticked", "method": "count", "items": ["sym_mania"] },
+        { "key": "substance", "label": "Substance use, boxes ticked", "method": "count", "items": ["sym_substance"] },
+        { "key": "psychotic", "label": "Psychotic spectrum, boxes ticked", "method": "count", "items": ["sym_psychotic"] },
+        { "key": "eating", "label": "Eating behavior, boxes ticked", "method": "count", "items": ["sym_eating"] },
+        { "key": "sleep", "label": "Sleep disturbance, boxes ticked", "method": "count", "items": ["sym_sleep"] },
+        { "key": "neurocognitive", "label": "Neurocognitive changes, boxes ticked", "method": "count", "items": ["sym_neurocognitive"] }
+      ],
+      "itemAlerts": [
+        { "item": "riskSuicidal", "equals": 2, "level": "critical", "message": "Clinical interview: active suicidal intent or plan recorded. Follow the emergency safety protocol now." },
+        { "item": "riskSuicidal", "equals": 1, "level": "high", "message": "Clinical interview: passive suicidal ideation recorded. Clinical review and a safety plan are required." },
+        { "item": "sym_depressive", "includes": 9, "level": "high", "message": "Clinical interview: thoughts of death or suicide ticked in the symptom checklist. Clinical review required." },
+        { "item": "riskHomicidal", "equals": 2, "level": "high", "message": "Clinical interview: high homicidal or aggression risk recorded. Clinical review required." }
+      ]
+    },
+    "interview-sport": {
+      "algorithm": "measures",
+      "measures": [
+        { "key": "suicidal", "label": "Suicidal ideation / intent", "method": "choice", "items": ["riskSuicidal"], "primary": true, "outcomes": {"0": {"zone": "green", "label": "None reported"}, "1": {"zone": "yellow", "label": "Passive ideation"}, "2": {"zone": "severe", "label": "Active intent / plan"}} },
+        { "key": "homicidal", "label": "Homicidal / aggression risk", "method": "choice", "items": ["riskHomicidal"], "primary": true, "outcomes": {"0": {"zone": "green", "label": "Low / none"}, "1": {"zone": "yellow", "label": "Medium"}, "2": {"zone": "red", "label": "High"}} },
+        { "key": "selfHarm", "label": "Self-harm or risky behavior outside sport", "method": "choice", "items": ["riskSelfHarm"], "primary": true, "optional": true, "outcomes": {"0": {"zone": "green", "label": "No"}, "1": {"zone": "red", "label": "Yes"}} },
+        { "key": "distressNow", "label": "Distress now, during the interview (0-10)", "method": "sum", "items": ["distressNow"], "min": 0, "max": 10, "optional": true },
+        { "key": "distressDaily", "label": "Distress in daily life (0-10)", "method": "sum", "items": ["distressDaily"], "min": 0, "max": 10, "optional": true },
+        { "key": "distressTraining", "label": "Distress in training (0-10)", "method": "sum", "items": ["distressTraining"], "min": 0, "max": 10, "optional": true },
+        { "key": "distressBefore", "label": "Distress before competition (0-10)", "method": "sum", "items": ["distressBefore"], "min": 0, "max": 10, "optional": true },
+        { "key": "distressDuring", "label": "Distress during competition (0-10)", "method": "sum", "items": ["distressDuring"], "min": 0, "max": 10, "optional": true },
+        { "key": "distressAfter", "label": "Distress after competition or failure (0-10)", "method": "sum", "items": ["distressAfter"], "min": 0, "max": 10, "optional": true },
+        { "key": "depressive", "label": "Depressive episode, boxes ticked", "method": "count", "items": ["sym_depressive"] },
+        { "key": "anxiety", "label": "Generalized anxiety, boxes ticked", "method": "count", "items": ["sym_anxiety"] },
+        { "key": "panic", "label": "Panic attacks, boxes ticked", "method": "count", "items": ["sym_panic"] },
+        { "key": "trauma", "label": "Trauma-related symptoms, boxes ticked", "method": "count", "items": ["sym_trauma"] },
+        { "key": "social", "label": "Social anxiety / phobias, boxes ticked", "method": "count", "items": ["sym_social"] },
+        { "key": "obsessions", "label": "Obsessions and compulsions, boxes ticked", "method": "count", "items": ["sym_obsessions"] },
+        { "key": "adhd", "label": "ADHD symptoms, boxes ticked", "method": "count", "items": ["sym_adhd"] },
+        { "key": "mania", "label": "Manic / hypomanic episode, boxes ticked", "method": "count", "items": ["sym_mania"] },
+        { "key": "substance", "label": "Substance use, boxes ticked", "method": "count", "items": ["sym_substance"] },
+        { "key": "psychotic", "label": "Psychotic spectrum, boxes ticked", "method": "count", "items": ["sym_psychotic"] },
+        { "key": "eating", "label": "Eating behavior, boxes ticked", "method": "count", "items": ["sym_eating"] },
+        { "key": "sleep", "label": "Sleep disturbance, boxes ticked", "method": "count", "items": ["sym_sleep"] },
+        { "key": "neurocognitive", "label": "Neurocognitive changes, boxes ticked", "method": "count", "items": ["sym_neurocognitive"] }
+      ],
+      "itemAlerts": [
+        { "item": "riskSuicidal", "equals": 2, "level": "critical", "message": "Clinical interview: active suicidal intent or plan recorded. Follow the emergency safety protocol now." },
+        { "item": "riskSuicidal", "equals": 1, "level": "high", "message": "Clinical interview: passive suicidal ideation recorded. Clinical review and a safety plan are required." },
+        { "item": "sym_depressive", "includes": 9, "level": "high", "message": "Clinical interview: thoughts of death or suicide ticked in the symptom checklist. Clinical review required." },
+        { "item": "riskHomicidal", "equals": 2, "level": "high", "message": "Clinical interview: high homicidal or aggression risk recorded. Clinical review required." },
+        { "item": "riskSelfHarm", "equals": 1, "level": "high", "message": "Clinical interview: self-harm or risky behavior outside sport recorded. Make the athlete safe without delay." }
+      ]
+    }
+  }
+}

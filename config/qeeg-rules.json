@@ -1,0 +1,92 @@
+{
+  "version": "2026.11-1",
+  "requiredPhrase": "may be associated with / may manifest as",
+  "basis": "This analysis is based strictly and only on the baseline Absolute Power QEEG PRO brain maps.",
+  "regions": ["Frontal", "Fronto-central", "Central", "Temporal", "Parietal", "Occipital", "Left hemisphere", "Right hemisphere"],
+  "bands": [
+    {
+      "key": "delta", "name": "Delta", "range": "0.5-4 Hz",
+      "function": "Marker of NREM sleep (N3 / slow-wave sleep), relaxation, and glymphatic clearance.",
+      "hyperLabel": "Delta hyperactivity",
+      "hyper": ["learning difficulties", "traumatic brain injury (TBI)", "stroke", "dementia", "space-occupying processes"],
+      "deficitLabel": "Delta deficit",
+      "deficit": ["insomnia", "chronic fatigue", "migraine", "hyperarousal"]
+    },
+    {
+      "key": "theta", "name": "Theta", "range": "4-8 Hz",
+      "function": "Seen during drowsiness and meditation, and with working memory and cognitive load (fronto-central zones).",
+      "hyperLabel": "Theta hyperactivity",
+      "hyper": ["ADHD with an elevated Theta/Beta ratio", "dyslexia", "dementia", "depression"],
+      "deficitLabel": "Theta deficit",
+      "deficit": ["chronic anxiety and hyperarousal", "insomnia"]
+    },
+    {
+      "key": "alpha", "name": "Alpha", "range": "8-12 Hz",
+      "function": "The brain's resting rhythm (occipital and temporal zones).",
+      "hyperLabel": "Alpha hyperactivity",
+      "hyper": ["frontal alpha", "a depressive profile", "asymmetry"],
+      "deficitLabel": "Alpha deficit",
+      "deficit": ["high anxiety", "panic attacks", "PTSD", "pain syndromes"]
+    },
+    {
+      "key": "beta", "name": "Beta", "range": "15-30 Hz",
+      "function": "Active cognitive activity and concentration. Low Beta (15-20 Hz) reflects productive concentration.",
+      "hyperLabel": "High Beta (21-30 Hz) hyperactivity",
+      "hyper": ["anxiety", "stress", "OCD", "rumination", "\"racing thoughts\""],
+      "deficitLabel": "Beta deficit",
+      "deficit": ["ADHD, predominantly inattentive type", "cognitive decline"]
+    }
+  ],
+  "ka": {
+    "requiredPhrase": "შესაძლოა ასოცირდებოდეს / ვლინდებოდეს",
+    "basis": "ეს ანალიზი მკაცრად ეყრდნობა მხოლოდ Absolute Power QEEG PRO საწყის ტვინის რუკებს.",
+    "expected": "{band} აქტივობა მოსალოდნელ ფარგლებშია.",
+    "notRecorded": "{band} ტალღების მონაცემი არ არის დაფიქსირებული.",
+    "areaOne": "ზონა",
+    "areaMany": "ზონები",
+    "regions": {
+      "Frontal": "ფრონტალური",
+      "Fronto-central": "ფრონტო-ცენტრალური",
+      "Central": "ცენტრალური",
+      "Temporal": "საფეთქლის",
+      "Parietal": "თხემის",
+      "Occipital": "კეფის",
+      "Left hemisphere": "მარცხენა ჰემისფერო",
+      "Right hemisphere": "მარჯვენა ჰემისფერო"
+    },
+    "bands": {
+      "delta": {
+        "name": "დელტა ტალღები (Delta)", "short": "დელტა",
+        "function": "NREM ძილის (N3/Slow-Wave Sleep), რელაქსაციისა და გლიმფური წმენდის მარკერი.",
+        "hyperLabel": "დელტა ჰიპერაქტივობა",
+        "hyper": ["სწავლის სირთულეები", "ტრავმული თავის ტვინის დაზიანება/TBI", "ინსულტი", "დემენცია", "მოცულობითი პროცესები"],
+        "deficitLabel": "დელტა დეფიციტი",
+        "deficit": ["ინსომნია", "ქრონიკული დაღლილობა", "მიგრენი", "აგზნება"]
+      },
+      "theta": {
+        "name": "თეტა ტალღები (Theta)", "short": "თეტა",
+        "function": "ძილიანობის, მედიტაციის, მუშა მეხსიერებისა და კოგნიტური დატვირთვის დროს (ფრონტო-ცენტრალურ ზონებში).",
+        "hyperLabel": "თეტა ჰიპერაქტივობა",
+        "hyper": ["ADHD მაღალი Theta/Beta ფარდობით", "დისლექსია", "დემენცია", "დეპრესია"],
+        "deficitLabel": "თეტა დეფიციტი",
+        "deficit": ["ქრონიკული შფოთვა და აგზნება", "ინსომნია"]
+      },
+      "alpha": {
+        "name": "ალფა ტალღები (Alpha)", "short": "ალფა",
+        "function": "ტვინის მოსვენების რიტმი (კეფისა და საფეთქლის ზონებში).",
+        "hyperLabel": "ალფა ჰიპერაქტივობა",
+        "hyper": ["ფრონტალური ალფა", "დეპრესიული პროფილი", "ასიმეტრია"],
+        "deficitLabel": "ალფა დეფიციტი",
+        "deficit": ["მაღალი შფოთვა", "პანიკური შეტევები", "PTSD", "ტკივილის სინდრომები"]
+      },
+      "beta": {
+        "name": "ბეტა ტალღები (Beta)", "short": "ბეტა",
+        "function": "აქტიური კოგნიტური მოღვაწეობა, კონცენტრაცია. Low Beta (15-20 Hz) — პროდუქტიული კონცენტრაცია.",
+        "hyperLabel": "High Beta (21-30 Hz) ჰიპერაქტივობა",
+        "hyper": ["შფოთვა", "სტრესი", "OCD", "რუმინაცია", "\"აზრების რბოლა\""],
+        "deficitLabel": "ბეტა დეფიციტი",
+        "deficit": ["ADHD უპირატესი ყურადღების დეფიციტის ტიპი", "კოგნიტური დაქვეითება"]
+      }
+    }
+  }
+}

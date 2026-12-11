@@ -1,0 +1,17 @@
+{
+  "port": 8443,
+  "idleMinutes": 15,
+  "newClientWindowDays": 30,
+  "deletedRetentionDays": 15,
+  "analyticsMinGroup": 5,
+  "maxUploadMb": 100,
+  "bcryptRounds": 12,
+  "pinLockout": { "freeAttempts": 5, "baseSeconds": 60, "maxSeconds": 3600 },
+  "ipFailureLimit": { "maxFailures": 30, "windowMinutes": 10 },
+  "seedTherapists": [
+    { "name": "Davit Eradze", "title": "" },
+    { "name": "Anano Bubuteishvili", "title": "" },
+    { "name": "Givi Makharadze", "title": "" },
+    { "name": "Keti Vardiashvili", "title": "Psychiatrist" }
+  ]
+}

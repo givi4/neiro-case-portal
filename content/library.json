@@ -1,0 +1,219 @@
+{
+  "note": "How the Assessments list is organized. Groups and situations follow the center's assessment guideline. A situation lists the tests to start with (first) and the ones that clarify (followUp). Keywords are extra words the search understands, in either language. Use the test ids from instruments.json and interviews.json.",
+  "roles": {
+    "form": "Interview form",
+    "core": "Core set",
+    "safety": "Every client, first visit",
+    "headInjury": "If head injury is suspected"
+  },
+  "groups": [
+    {
+      "id": "clinical",
+      "label": "Clinical",
+      "labelKa": "კლინიკური",
+      "hint": "Interview and safety screen first, then the tests that fit the complaint.",
+      "keywords": ["therapy", "diagnosis", "თერაპია", "დიაგნოზი"],
+      "tests": [
+        { "id": "interview-general", "role": "form" },
+        { "id": "asq", "role": "safety" },
+        { "id": "pmq9-phq9" },
+        { "id": "gad7" },
+        { "id": "itq" },
+        { "id": "oci-r" },
+        { "id": "asrs" },
+        { "id": "aq10" },
+        { "id": "msi-bpd" },
+        { "id": "phq15" },
+        { "id": "ed15" },
+        { "id": "moca" }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sports",
+      "labelKa": "სპორტი",
+      "hint": "Athletes: competition anxiety, motivation, burnout, recovery, injury, concussion.",
+      "keywords": ["athlete", "competition", "team", "coach", "სპორტსმენი", "შეჯიბრი", "გუნდი", "მწვრთნელი"],
+      "tests": [
+        { "id": "interview-sport", "role": "form" },
+        { "id": "asq", "role": "safety" },
+        { "id": "sas2", "role": "core" },
+        { "id": "sms28", "role": "core" },
+        { "id": "rses", "role": "core" },
+        { "id": "olbi" },
+        { "id": "nsi", "role": "headInjury" },
+        { "id": "moca", "role": "headInjury" }
+      ]
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate and wellness",
+      "labelKa": "ველნესი და კორპორაციული მიმართულება",
+      "hint": "Employees, managers, and wellness clients: burnout, stress, sleep, engagement, well-being.",
+      "keywords": ["company", "employee", "manager", "work", "job", "office", "HR", "კომპანია", "კორპორაცია", "თანამშრომელი", "ხელმძღვანელი", "სამუშაო"],
+      "tests": [
+        { "id": "interview-general", "role": "form" },
+        { "id": "asq", "role": "safety" },
+        { "id": "dass21", "role": "core" },
+        { "id": "olbi", "role": "core" },
+        { "id": "rses", "role": "core" },
+        { "id": "ris", "role": "core" },
+        { "id": "bns" }
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "first-visit",
+      "label": "First visit",
+      "labelKa": "პირველი ვიზიტი",
+      "keywords": ["intake", "new client", "history", "anamnesis", "interview", "ინტერვიუ", "ანამნეზი", "ჩივილი", "ახალი კლიენტი"],
+      "first": ["interview-general", "interview-sport", "asq"],
+      "followUp": []
+    },
+    {
+      "id": "suicide-risk",
+      "label": "Suicide risk",
+      "labelKa": "სუიციდის რისკი",
+      "keywords": ["safety", "suicidal", "self-harm", "crisis", "უსაფრთხოება", "თვითმკვლელობა", "თვითდაზიანება", "კრიზისი"],
+      "first": ["asq"],
+      "followUp": []
+    },
+    {
+      "id": "anxiety-stress",
+      "label": "Anxiety, stress",
+      "labelKa": "შფოთვა, სტრესი",
+      "keywords": ["worry", "panic", "tension", "nervous", "fear", "ღელვა", "პანიკა", "დაძაბულობა", "შიში", "ნერვიულობა"],
+      "first": ["gad7", "dass21"],
+      "followUp": ["oci-r", "itq"]
+    },
+    {
+      "id": "depression",
+      "label": "Depressive symptoms",
+      "labelKa": "დეპრესიული სიმპტომები",
+      "keywords": ["depression", "low mood", "sadness", "hopelessness", "დეპრესია", "სევდა", "გუნება", "უიმედობა"],
+      "first": ["pmq9-phq9", "dass21"],
+      "followUp": ["asq"]
+    },
+    {
+      "id": "elevated-energy",
+      "label": "Elevated energy, less need for sleep",
+      "labelKa": "აწეული ენერგია, ძილის საჭიროების შემცირება",
+      "keywords": ["mania", "hypomania", "bipolar", "მანია", "ჰიპომანია", "ბიპოლარული"],
+      "first": ["pmq9-phq9"],
+      "followUp": []
+    },
+    {
+      "id": "attention",
+      "label": "Attention and organization",
+      "labelKa": "ყურადღება და ორგანიზება",
+      "keywords": ["ADHD", "ADD", "focus", "concentration", "hyperactivity", "კონცენტრაცია", "ჰიპერაქტიურობა"],
+      "first": ["asrs"],
+      "followUp": ["moca", "dass21"]
+    },
+    {
+      "id": "trauma",
+      "label": "Traumatic experience",
+      "labelKa": "ტრავმული გამოცდილება",
+      "keywords": ["trauma", "PTSD", "CPTSD", "flashbacks", "abuse", "violence", "war", "ტრავმა", "ძალადობა", "ომი"],
+      "first": ["itq"],
+      "followUp": ["dass21", "ris"]
+    },
+    {
+      "id": "obsessions",
+      "label": "Obsessions and compulsions",
+      "labelKa": "აკვიატებები და კომპულსიები",
+      "keywords": ["OCD", "rituals", "intrusive thoughts", "checking", "hoarding", "რიტუალები", "აკვიატებული აზრები"],
+      "first": ["oci-r"],
+      "followUp": ["dass21"]
+    },
+    {
+      "id": "sleep",
+      "label": "Sleep problems",
+      "labelKa": "ძილის დარღვევა",
+      "keywords": ["insomnia", "tired", "ინსომნია", "უძილობა"],
+      "first": ["ris"],
+      "followUp": ["dass21", "pmq9-phq9"]
+    },
+    {
+      "id": "head-injury",
+      "label": "Head injury, concussion, cognitive complaints",
+      "labelKa": "თავის ტრავმა, შერყევა, კოგნიტური ჩივილი",
+      "keywords": ["TBI", "memory", "dementia", "dizziness", "headache", "მეხსიერება", "დემენცია", "თავბრუხვევა", "თავის ტკივილი"],
+      "first": ["nsi", "moca"],
+      "followUp": ["dass21"]
+    },
+    {
+      "id": "eating",
+      "label": "Weight and eating",
+      "labelKa": "წონა, კვება",
+      "keywords": ["anorexia", "bulimia", "binge", "body image", "diet", "ანორექსია", "ბულიმია", "კვებითი აშლილობა", "დიეტა"],
+      "first": ["ed15"],
+      "followUp": ["rses", "pmq9-phq9"]
+    },
+    {
+      "id": "autism",
+      "label": "Possible autism spectrum",
+      "labelKa": "აუტიზმის სპექტრის ეჭვი",
+      "keywords": ["ASD", "Asperger", "social communication", "აუტიზმი", "ასპერგერი"],
+      "first": ["aq10"],
+      "followUp": []
+    },
+    {
+      "id": "instability",
+      "label": "Emotional instability, impulsivity",
+      "labelKa": "ემოციური არასტაბილურობა, იმპულსურობა",
+      "keywords": ["BPD", "borderline", "personality", "mood swings", "relationships", "მოსაზღვრე", "პიროვნული", "ურთიერთობები"],
+      "first": ["msi-bpd"],
+      "followUp": ["itq", "dass21", "asq"]
+    },
+    {
+      "id": "somatic",
+      "label": "Physical complaints",
+      "labelKa": "სომატური ჩივილები",
+      "keywords": ["somatic", "pain", "fatigue", "stomach", "ტკივილი", "დაღლა", "სხეული"],
+      "first": ["phq15"],
+      "followUp": ["dass21"]
+    },
+    {
+      "id": "burnout",
+      "label": "Burnout",
+      "labelKa": "გადაწვა",
+      "keywords": ["exhaustion", "overload", "work stress", "გამოფიტვა", "გადაღლა", "გადატვირთვა"],
+      "first": ["olbi"],
+      "followUp": ["sms28"]
+    },
+    {
+      "id": "self-esteem",
+      "label": "Self-esteem",
+      "labelKa": "თვითშეფასება",
+      "keywords": ["confidence", "self-worth", "თავდაჯერებულობა"],
+      "first": ["rses"],
+      "followUp": []
+    },
+    {
+      "id": "wellbeing",
+      "label": "Well-being and needs",
+      "labelKa": "კეთილდღეობა და მოთხოვნილებები",
+      "keywords": ["wellness", "life satisfaction", "engagement", "ველნესი", "ჩართულობა", "კმაყოფილება"],
+      "first": ["bns"],
+      "followUp": []
+    },
+    {
+      "id": "competition-anxiety",
+      "label": "Competition anxiety",
+      "labelKa": "შეჯიბრებითი შფოთვა",
+      "keywords": ["performance anxiety", "pre-competition", "nerves", "შეჯიბრი"],
+      "first": ["sas2"],
+      "followUp": []
+    },
+    {
+      "id": "motivation",
+      "label": "Sport motivation",
+      "labelKa": "სპორტული მოტივაცია",
+      "keywords": ["drive", "amotivation", "dropout", "ამოტივაცია"],
+      "first": ["sms28"],
+      "followUp": []
+    }
+  ]
+}

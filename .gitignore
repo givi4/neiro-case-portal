@@ -1,0 +1,10 @@
+node_modules/
+# Client records. Never commit this folder.
+data/
+data-*/
+# Anything the portal stores, in case it is ever copied elsewhere in the project.
+*.sqlite
+*.sqlite-*
+*.pem
+# Original test forms (PDF). They are other publishers' documents, so they stay on this computer.
+drive-download-*/

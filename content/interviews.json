@@ -1,0 +1,1038 @@
+{
+  "note": "Clinician-completed interview forms from the 'Tests and scales in georgian' folder, in both languages. The Georgian wording comes from the forms, and the English is a translation. Each form's instructions, the 'mark what applies' lines, 'where it was noticed', and 'disposition' were written for the portal. Edit the wording here, but keep item ids and option values as they are, because scoring and saved answers depend on them.",
+  "optionSets": {
+    "change2": [
+      { "value": 0, "label": "Unchanged", "labelKa": "უცვლელი" },
+      { "value": 1, "label": "Change", "labelKa": "ცვლილება" }
+    ],
+    "yesNoForm": [
+      { "value": 0, "label": "No", "labelKa": "არა" },
+      { "value": 1, "label": "Yes", "labelKa": "კი" }
+    ],
+    "degree3": [
+      { "value": 0, "label": "Not present", "labelKa": "არ აღენიშნება" },
+      { "value": 1, "label": "Partly", "labelKa": "ნაწილობრივ" },
+      { "value": 2, "label": "Pronounced", "labelKa": "გამოხატულია" }
+    ],
+    "scale11": [
+      { "value": 0, "label": "0", "labelKa": "0" },
+      { "value": 1, "label": "1", "labelKa": "1" },
+      { "value": 2, "label": "2", "labelKa": "2" },
+      { "value": 3, "label": "3", "labelKa": "3" },
+      { "value": 4, "label": "4", "labelKa": "4" },
+      { "value": 5, "label": "5", "labelKa": "5" },
+      { "value": 6, "label": "6", "labelKa": "6" },
+      { "value": 7, "label": "7", "labelKa": "7" },
+      { "value": 8, "label": "8", "labelKa": "8" },
+      { "value": 9, "label": "9", "labelKa": "9" },
+      { "value": 10, "label": "10", "labelKa": "10" }
+    ]
+  },
+  "instruments": [
+    {
+      "id": "interview-general",
+      "code": "Clinical Interview",
+      "name": "Psychological Assessment: Clinical Interview, Rapid Administration Form",
+      "nameKa": "ფსიქოლოგიური შეფასება - კლინიკური ინტერვიუს სწრაფი ადმინისტრირების ფორმა",
+      "description": "Structured first interview with history, symptom checklist, mental status, risk, and plan, clinician-completed.",
+      "cutoffLabel": "Interview form with risk ratings",
+      "ageNoteKa": null,
+      "clinicianAdministered": true,
+      "instructions": "Clinician: complete this form during or after the interview. Only the two risk ratings are required. Leave blank what you did not assess. The date, specialist, and client details come from the previous page.",
+      "instructionsKa": "სპეციალისტისთვის: შეავსეთ ეს ფორმა ინტერვიუს დროს ან მის შემდეგ. სავალდებულოა მხოლოდ რისკის ორი შეფასება. რაც არ შეაფასეთ, დატოვეთ ცარიელი. თარიღი, სპეციალისტი და კლიენტის მონაცემები წინა გვერდიდან აიღება.",
+      "sections": [
+        {
+          "title": "1. Identifying information",
+          "titleKa": "1. საიდენტიფიკაციო მონაცემები",
+          "items": [
+            { "id": "occupation", "type": "text", "optional": true, "text": "Occupation", "textKa": "საქმიანობა" }
+          ]
+        },
+        {
+          "title": "2. Main complaint and reason for referral",
+          "titleKa": "2. ძირითადი ჩივილი და მიმართვის მიზეზი",
+          "items": [
+            { "id": "complaint", "type": "text", "long": true, "optional": true, "text": "In the client's words: what is the main problem, and what led to the referral?", "textKa": "კლიენტის სიტყვებით: რა არის ძირითადი პრობლემა და რამ განაპირობა მიმართვა?" }
+          ]
+        },
+        {
+          "title": "3. Difficulties, onset, and course",
+          "titleKa": "3. სირთულეები, დაწყება და დინამიკა",
+          "items": [
+            { "id": "onset", "type": "text", "long": true, "optional": true, "text": "Onset and development of the complaint", "textKa": "ჩივილის დაწყება და განვითარება", "hint": "When it began · in what circumstances / how · first signs · what caused or intensified it · when it worsened", "hintKa": "როდის დაიწყო · რა ვითარებაში / როგორ · პირველი ნიშნები · რა გამოიწვია ან გააძლიერა · როდის გამწვავდა" },
+            { "id": "current", "type": "text", "long": true, "optional": true, "text": "Current difficulties", "textKa": "მიმდინარე სირთულეები", "hint": "What is troubling now, how often and how intensely, and in which situations it shows", "hintKa": "რა აწუხებს ახლა, რა სიხშირით და ინტენსივობით, რა სიტუაციებში ვლინდება" },
+            { "id": "course", "type": "text", "long": true, "optional": true, "text": "Course", "textKa": "დინამიკა", "hint": "Constant / episodic · worsening / improving · total duration", "hintKa": "მუდმივი / ეპიზოდური · გაუარესება / გაუმჯობესება · საერთო ხანგრძლივობა" },
+            { "id": "worse", "type": "text", "long": true, "optional": true, "text": "What makes it worse", "textKa": "რა აუარესებს" },
+            { "id": "better", "type": "text", "long": true, "optional": true, "text": "What eases it", "textKa": "რა ამსუბუქებს" },
+            { "id": "distress", "optional": true, "optionSet": "scale11", "text": "Subjective distress scale", "textKa": "სუბიექტური დისტრესის სკალა", "hint": "0 = no distress; 10 = extreme distress", "hintKa": "0 - დისტრესი არ არის; 10 - უკიდურესი დისტრესი" }
+          ]
+        },
+        {
+          "title": "What specifically it interferes with, and how",
+          "titleKa": "კონკრეტულად რაში/როგორ უშლის ხელს",
+          "items": [
+            { "id": "impactDaily", "type": "text", "long": true, "optional": true, "text": "Daily functioning", "textKa": "ყოველდღიური ფუნქციონირება" },
+            { "id": "impactWork", "type": "text", "long": true, "optional": true, "text": "Work / study", "textKa": "პროფესიული / სასწავლო სფერო" },
+            { "id": "impactSocial", "type": "text", "long": true, "optional": true, "text": "Social functioning", "textKa": "სოციალური ფუნქციონირება" },
+            { "id": "impactPersonal", "type": "text", "long": true, "optional": true, "text": "Personal life", "textKa": "პირადი ცხოვრება" }
+          ]
+        },
+        {
+          "title": "4. Bio-psycho-social factors: biological",
+          "titleKa": "4. ბიო-ფსიქო-სოციალური ფაქტორები: ბიოლოგიური",
+          "intro": "For each factor, mark whether there is a change or a problem, and write the specific detail briefly in the note (what, since when, how much).",
+          "introKa": "თითოეული ფაქტორისთვის მონიშნეთ, არის თუ არა ცვლილება ან პრობლემა, და შენიშვნაში მოკლედ ჩაწერეთ კონკრეტული დეტალი (რა, როდიდან, რამდენად).",
+          "items": [
+            { "id": "bioHealth", "optional": true, "note": true, "optionSet": "change2", "text": "General state of health", "textKa": "ზოგადი ჯანმრთელობის მდგომარეობა" },
+            { "id": "bioSleep", "optional": true, "note": true, "optionSet": "change2", "text": "Sleep", "textKa": "ძილი" },
+            { "id": "bioAppetite", "optional": true, "note": true, "optionSet": "change2", "text": "Appetite / eating", "textKa": "მადა / კვება" },
+            { "id": "bioEnergy", "optional": true, "note": true, "optionSet": "change2", "text": "Energy", "textKa": "ენერგია" },
+            { "id": "bioSomatic", "optional": true, "note": true, "optionSet": "change2", "text": "Somatic complaints", "textKa": "სომატური ჩივილები" },
+            { "id": "bioMedication", "optional": true, "note": true, "optionSet": "change2", "text": "Medication / substances", "textKa": "მედიკამენტები / ნივთიერებები" }
+          ]
+        },
+        {
+          "title": "Psychological",
+          "titleKa": "ფსიქოლოგიური",
+          "items": [
+            { "id": "psyEmotional", "optional": true, "note": true, "optionSet": "change2", "text": "Emotional state", "textKa": "ემოციური ფონი" },
+            { "id": "psyCognitive", "optional": true, "note": true, "optionSet": "change2", "text": "Cognitive load", "textKa": "კოგნიტური დატვირთვა" },
+            { "id": "psyStress", "optional": true, "note": true, "optionSet": "change2", "text": "Sensitivity to stress", "textKa": "სტრესისადმი მგრძნობელობა" },
+            { "id": "psySelfEsteem", "optional": true, "note": true, "optionSet": "change2", "text": "Self-esteem", "textKa": "თვითშეფასება" },
+            { "id": "psyMotivation", "optional": true, "note": true, "optionSet": "change2", "text": "Motivation", "textKa": "მოტივაცია" }
+          ]
+        },
+        {
+          "title": "Social",
+          "titleKa": "სოციალური",
+          "items": [
+            { "id": "socFamily", "optional": true, "note": true, "optionSet": "change2", "text": "Family / close relationships", "textKa": "ოჯახური / ახლო ურთიერთობები" },
+            { "id": "socSupport", "optional": true, "note": true, "optionSet": "change2", "text": "Support network", "textKa": "მხარდაჭერის ქსელი" },
+            { "id": "socWork", "optional": true, "note": true, "optionSet": "change2", "text": "Work / study environment", "textKa": "სამუშაო / სასწავლო გარემო" },
+            { "id": "socStressors", "optional": true, "note": true, "optionSet": "change2", "text": "Social stressors", "textKa": "სოციალური სტრესორები" },
+            { "id": "formulation", "type": "text", "long": true, "optional": true, "text": "Formulation: which factors cause, intensify, or maintain the complaint", "textKa": "ფორმულირება: რომელი ფაქტორები იწვევს, აძლიერებს ან ინარჩუნებს ჩივილს" }
+          ]
+        },
+        {
+          "title": "5. Symptom checklist (based on DSM-5)",
+          "titleKa": "5. სიმპტომური ჩექლისტი (DSM-5-ზე დაფუძნებული)",
+          "intro": "Mark only the symptoms the client has had recently. The checklist is for screening and does not replace a full diagnostic assessment.",
+          "introKa": "მონიშნეთ მხოლოდ ის სიმპტომები, რომლებიც კლიენტს ბოლო პერიოდში აღენიშნება. ჩექლისტი სკრინინგულია და არ ცვლის სრულ დიაგნოსტიკურ შეფასებას.",
+          "items": [
+            { "id": "sym_depressive", "type": "multi", "optional": true, "text": "Depressive episode", "textKa": "დეპრესიული ეპიზოდი", "hint": "≥5 symptoms for ≥2 weeks, including the 1st or 2nd", "hintKa": "≥5 სიმპტომი ≥2 კვირის განმავლობაში; მათ შორის 1 ან 2", "options": [
+              { "value": 1, "label": "Depressed mood most of the day", "labelKa": "დეპრესიული განწყობა დღის უმეტეს ნაწილში" },
+              { "value": 2, "label": "Reduced interest / sense of pleasure", "labelKa": "ინტერესის / სიამოვნების გრძნობის შემცირება" },
+              { "value": 3, "label": "Significant change in appetite or weight", "labelKa": "მადის ან წონის მნიშვნელოვანი ცვლილება" },
+              { "value": 4, "label": "Insomnia or excessive sleepiness", "labelKa": "უძილობა ან გადაჭარბებული ძილიანობა" },
+              { "value": 5, "label": "Psychomotor slowing / agitation", "labelKa": "ფსიქომოტორული შენელება / აგზნება" },
+              { "value": 6, "label": "Fatigue / loss of energy", "labelKa": "დაღლილობა / ენერგიის დაკარგვა" },
+              { "value": 7, "label": "Feelings of worthlessness or excessive guilt", "labelKa": "უღირსობის ან ჭარბი დანაშაულის განცდა" },
+              { "value": 8, "label": "Difficulty concentrating / making decisions", "labelKa": "კონცენტრაციის / გადაწყვეტილების მიღების სირთულე" },
+              { "value": 9, "label": "Thoughts of death or suicide", "labelKa": "სიკვდილზე ან სუიციდზე ფიქრები" }
+            ] },
+            { "id": "sym_anxiety", "type": "multi", "optional": true, "text": "Generalized anxiety", "textKa": "გენერალიზებული შფოთვა", "hint": "Excessive anxiety ≥6 months; ≥3 symptoms", "hintKa": "ჭარბი შფოთვა ≥6 თვე; ≥3 სიმპტომი", "options": [
+              { "value": 1, "label": "Excessive anxiety / worry about many matters", "labelKa": "ჭარბი შფოთვა / საზრუნავი მრავალ საკითხზე" },
+              { "value": 2, "label": "Difficulty controlling the anxiety", "labelKa": "შფოთვის კონტროლის სირთულე" },
+              { "value": 3, "label": "Restlessness / tension", "labelKa": "მოუსვენრობა / დაძაბულობა" },
+              { "value": 4, "label": "Tires quickly", "labelKa": "სწრაფი დაღლა" },
+              { "value": 5, "label": "Difficulty concentrating", "labelKa": "კონცენტრაციის სირთულე" },
+              { "value": 6, "label": "Irritability", "labelKa": "გაღიზიანებადობა" },
+              { "value": 7, "label": "Muscle tension", "labelKa": "კუნთოვანი დაძაბულობა" },
+              { "value": 8, "label": "Sleep disturbance", "labelKa": "ძილის დარღვევა" }
+            ] },
+            { "id": "sym_panic", "type": "multi", "optional": true, "text": "Panic attacks", "textKa": "პანიკური შეტევები", "hint": "Sudden attack that peaks within minutes; ≥4 symptoms", "hintKa": "მოულოდნელი შეტევა, პიკი რამდენიმე წუთში; ≥4 სიმპტომი", "options": [
+              { "value": 1, "label": "Racing heartbeat", "labelKa": "გულისცემის აჩქარება" },
+              { "value": 2, "label": "Sweating", "labelKa": "ოფლიანობა" },
+              { "value": 3, "label": "Trembling", "labelKa": "ცახცახი" },
+              { "value": 4, "label": "Shortness of breath / feeling of choking", "labelKa": "სუნთქვის უკმარისობა / ხრჩობის განცდა" },
+              { "value": 5, "label": "Chest pain / discomfort", "labelKa": "გულმკერდის ტკივილი / დისკომფორტი" },
+              { "value": 6, "label": "Nausea / abdominal discomfort", "labelKa": "გულისრევა / მუცლის დისკომფორტი" },
+              { "value": 7, "label": "Dizziness / feeling unsteady", "labelKa": "თავბრუსხვევა / არამყარობის განცდა" },
+              { "value": 8, "label": "Chills or hot flush", "labelKa": "ჟრუანტელი ან სიცხის ტალღა" },
+              { "value": 9, "label": "Numbness / tingling sensation", "labelKa": "დაბუჟება / ჩხვლეტის შეგრძნება" },
+              { "value": 10, "label": "Derealization / depersonalization", "labelKa": "დერეალიზაცია / დეპერსონალიზაცია" },
+              { "value": 11, "label": "Fear of losing control or dying", "labelKa": "კონტროლის დაკარგვის ან სიკვდილის შიში" },
+              { "value": 12, "label": "Fear of repeated attacks / avoidance", "labelKa": "განმეორებითი შეტევების შიში / თავის არიდება" }
+            ] },
+            { "id": "sym_trauma", "type": "multi", "optional": true, "text": "Trauma-related symptoms", "textKa": "ტრავმასთან დაკავშირებული სიმპტომები", "hint": "Experienced a traumatic event; symptoms >1 month", "hintKa": "ტრავმული მოვლენის გადატანა; სიმპტომები >1 თვე", "options": [
+              { "value": 1, "label": "Directly experienced or witnessed the event", "labelKa": "მოვლენის უშუალო გადატანა ან მოწმეობა" },
+              { "value": 2, "label": "Intrusive memories / nightmares / flashbacks", "labelKa": "ინტრუზიული მოგონებები / კოშმარები / ფლეშბექები" },
+              { "value": 3, "label": "Avoiding reminders of the trauma", "labelKa": "ტრავმის შემახსენებლების არიდება" },
+              { "value": 4, "label": "Partial amnesia for the event", "labelKa": "მოვლენის ნაწილობრივი ამნეზია" },
+              { "value": 5, "label": "Negative beliefs / feelings of guilt", "labelKa": "ნეგატიური რწმენები / დანაშაულის განცდა" },
+              { "value": 6, "label": "Emotional numbness / blunted affect", "labelKa": "ემოციური სიდუხჭირე / აფექტური დაბლაგვება" },
+              { "value": 7, "label": "Estrangement from others", "labelKa": "გაუცხოება სხვებისგან" },
+              { "value": 8, "label": "Emotional reactivity / sharp rise in irritability", "labelKa": "ემოციური რეაქტიულობა / გაღიზიანებადობის მკვეთრი მატება" },
+              { "value": 9, "label": "Increased vigilance / heightened startle response", "labelKa": "გაზრდილი სიფხიზლე / შეკრთომის გაძლიერებული რეაქცია" },
+              { "value": 10, "label": "Problem with sleep and concentration", "labelKa": "ძილისა და კონცენტრაციის პრობლემა" }
+            ] },
+            { "id": "sym_social", "type": "multi", "optional": true, "text": "Social anxiety / phobias", "textKa": "სოციალური შფოთვა / ფობიები", "hint": "Duration ≥6 months", "hintKa": "ხანგრძლივობა ≥6 თვე", "options": [
+              { "value": 1, "label": "Fear of social situations (fear of judgment / humiliation)", "labelKa": "შიში სოციალური სიტუაციებისა (შეფასების / დამცირების შიში)" },
+              { "value": 2, "label": "Fear of a specific object or situation", "labelKa": "სპეციფიკური ობიექტის ან სიტუაციის შიში" },
+              { "value": 3, "label": "Avoids it or endures it with strong distress", "labelKa": "თავის არიდება ან ძლიერი დისტრესით ატანა" },
+              { "value": 4, "label": "Fear is out of proportion to the real danger", "labelKa": "შიში არაპროპორციულია რეალური საფრთხისა" },
+              { "value": 5, "label": "Impaired functioning", "labelKa": "ფუნქციონირების დარღვევა" }
+            ] },
+            { "id": "sym_obsessions", "type": "multi", "optional": true, "text": "Obsessions and compulsions", "textKa": "აკვიატებები და კომპულსიები", "hint": ">1 hour a day or significant distress", "hintKa": ">1 საათი დღეში ან მნიშვნელოვანი დისტრესი", "options": [
+              { "value": 1, "label": "Obsessive thoughts / images / impulses", "labelKa": "აკვიატებული ფიქრები / სურათები / იმპულსები" },
+              { "value": 2, "label": "Checking compulsion", "labelKa": "გადამოწმების კომპულსია" },
+              { "value": 3, "label": "Washing / cleaning", "labelKa": "დაბანა / წმენდა" },
+              { "value": 4, "label": "Counting / repeating / arranging", "labelKa": "დათვლა / გამეორება / დალაგება" },
+              { "value": 5, "label": "Mental rituals", "labelKa": "გონებრივი რიტუალები" },
+              { "value": 6, "label": "Actions to reduce anxiety", "labelKa": "ქმედებები შფოთვის შესამცირებლად" }
+            ] },
+            { "id": "sym_inattention", "type": "multi", "optional": true, "text": "Attention and hyperactivity symptoms (ADHD): inattention", "textKa": "ყურადღებისა და ჰიპერაქტიულობის სიმპტომები (ADHD): უყურადღებობა", "hint": "≥6 symptoms in one group (≥5 at age 17+); onset before age 12; ≥2 settings", "hintKa": "≥6 სიმპტომი ერთ-ერთ ჯგუფში (17+ წლის ასაკში ≥5); დაწყება 12 წლამდე; ≥2 გარემოში", "options": [
+              { "value": 1, "label": "Difficulty sustaining attention", "labelKa": "ყურადღების შენარჩუნების სირთულე" },
+              { "value": 2, "label": "Missing details / careless mistakes", "labelKa": "დეტალების გამოტოვება / უყურადღებო შეცდომები" },
+              { "value": 3, "label": "Seems not to listen when spoken to", "labelKa": "თითქოს არ უსმენს მიმართვისას" },
+              { "value": 4, "label": "Difficulty finishing tasks", "labelKa": "დავალებების დასრულების სირთულე" },
+              { "value": 5, "label": "Difficulties with organization", "labelKa": "ორგანიზების სირთულეები" },
+              { "value": 6, "label": "Avoids tasks that need mental effort", "labelKa": "გონებრივი დატვირთვის მომთხოვნი საქმეების არიდება" },
+              { "value": 7, "label": "Often loses things", "labelKa": "ნივთების ხშირი დაკარგვა" },
+              { "value": 8, "label": "Easily distracted by outside stimuli", "labelKa": "გარეშე გამღიზიანებლებით ადვილად ფანტვა" },
+              { "value": 9, "label": "Forgetful in daily tasks", "labelKa": "ყოველდღიურ საქმეებში გულმავიწყობა" },
+              { "value": 10, "label": "Shows in different settings", "labelKa": "ვლინდება სხვადასხვა გარემოში" }
+            ] },
+            { "id": "sym_hyperactivity", "type": "multi", "optional": true, "text": "Attention and hyperactivity symptoms (ADHD): hyperactivity / impulsivity", "textKa": "ყურადღებისა და ჰიპერაქტიულობის სიმპტომები (ADHD): ჰიპერაქტიულობა / იმპულსურობა", "hint": "≥6 symptoms in one group (≥5 at age 17+); onset before age 12; ≥2 settings", "hintKa": "≥6 სიმპტომი ერთ-ერთ ჯგუფში (17+ წლის ასაკში ≥5); დაწყება 12 წლამდე; ≥2 გარემოში", "options": [
+              { "value": 1, "label": "Fidgets with hands or feet / cannot sit still", "labelKa": "ხელ-ფეხის ფართხალი / ერთ ადგილზე ვერ ჯდომა" },
+              { "value": 2, "label": "Gets up where sitting is expected", "labelKa": "ადგომა იქ, სადაც მოსალოდნელია ჯდომა" },
+              { "value": 3, "label": "Restlessness / tension", "labelKa": "მოუსვენრობა / დაძაბულობა" },
+              { "value": 4, "label": "Difficulty being quiet", "labelKa": "წყნარად ყოფნის სირთულე" },
+              { "value": 5, "label": "Constantly in motion", "labelKa": "მუდმივად მოძრაობაშია" },
+              { "value": 6, "label": "Talks excessively", "labelKa": "ზედმეტი ლაპარაკი" },
+              { "value": 7, "label": "Answers before the question is finished", "labelKa": "კითხვის დასრულებამდე პასუხის გაცემა" },
+              { "value": 8, "label": "Difficulty waiting for a turn", "labelKa": "რიგის ლოდინის სირთულე" },
+              { "value": 9, "label": "Interrupts / intrudes on others", "labelKa": "სხვების შეწყვეტა / ჩარევა" },
+              { "value": 10, "label": "Onset before age 12; impaired functioning", "labelKa": "დაწყება 12 წლამდე; ფუნქციონირების დარღვევა" }
+            ] },
+            { "id": "sym_mania", "type": "multi", "optional": true, "text": "Manic / hypomanic episode", "textKa": "მანიაკალური / ჰიპომანიური ეპიზოდი", "hint": "Mania ≥1 week; hypomania ≥4 days; ≥3 symptoms", "hintKa": "მანია ≥1 კვირა; ჰიპომანია ≥4 დღე; ≥3 სიმპტომი", "options": [
+              { "value": 1, "label": "Elevated, expansive, or irritable mood", "labelKa": "ამაღლებული, ექსპანსიური ან გაღიზიანებული განწყობა" },
+              { "value": 2, "label": "Increased energy / goal-directed activity", "labelKa": "მომატებული ენერგია / მიზანმიმართული აქტივობა" },
+              { "value": 3, "label": "Inflated self-esteem / grandiosity", "labelKa": "გაბერილი თვითშეფასება / გრანდიოზულობა" },
+              { "value": 4, "label": "Reduced need for sleep", "labelKa": "შემცირებული ძილის მოთხოვნილება" },
+              { "value": 5, "label": "Rapid speech / need to talk", "labelKa": "აჩქარებული მეტყველება / ლაპარაკის მოთხოვნილება" },
+              { "value": 6, "label": "Racing thoughts", "labelKa": "აზრების სწრაფი მონაცვლეობა" },
+              { "value": 7, "label": "Distractibility", "labelKa": "ყურადღების გაფანტვა" },
+              { "value": 8, "label": "Increased activity / quick decisions", "labelKa": "მომატებული აქტივობა / სწრაფი გადაწყვეტილებები" },
+              { "value": 9, "label": "Impulsive, reckless behavior", "labelKa": "იმპულსური, დაუფიქრებელი ქცევა" }
+            ] },
+            { "id": "sym_substance", "type": "multi", "optional": true, "text": "Substance use", "textKa": "ნივთიერებათა მოხმარება", "hint": "≥2 symptoms within 12 months", "hintKa": "≥2 სიმპტომი 12 თვის განმავლობაში", "options": [
+              { "value": 1, "label": "Use in larger amounts / for longer than planned", "labelKa": "გამოყენება დაგეგმილზე მეტი რაოდენობით / ხანგრძლივად" },
+              { "value": 2, "label": "Unsuccessful attempts to stop or cut down", "labelKa": "შეწყვეტის ან შემცირების წარუმატებელი მცდელობები" },
+              { "value": 3, "label": "Strong desire / craving", "labelKa": "ძლიერი სურვილი / მოთხოვნილება" },
+              { "value": 4, "label": "Failure to meet obligations", "labelKa": "მოვალეობების შესრულების დარღვევა" },
+              { "value": 5, "label": "Use in risky situations", "labelKa": "გამოყენება სარისკო სიტუაციებში" },
+              { "value": 6, "label": "Tolerance", "labelKa": "ტოლერანტობა" },
+              { "value": 7, "label": "Withdrawal symptoms", "labelKa": "აბსტინენციის სიმპტომები" }
+            ] },
+            { "id": "sym_psychotic", "type": "multi", "optional": true, "text": "Psychotic spectrum", "textKa": "ფსიქოზური სპექტრი", "hint": "Write the duration and insight in the note", "hintKa": "ხანგრძლივობა და ინსაიტი ჩაიწერეთ შენიშვნებში", "note": true, "options": [
+              { "value": 1, "label": "Delusional ideas (persecution, influence, grandiose)", "labelKa": "ბოდვითი იდეები (დევნა, გავლენა, გრანდიოზული)" },
+              { "value": 2, "label": "Hallucinations (auditory / visual / other)", "labelKa": "ჰალუცინაციები (სმენითი / ხედვითი / სხვა)" },
+              { "value": 3, "label": "Disorganized speech / thinking", "labelKa": "დეზორგანიზებული მეტყველება / აზროვნება" },
+              { "value": 4, "label": "Disorganized or catatonic behavior", "labelKa": "დეზორგანიზებული ან კატატონური ქცევა" },
+              { "value": 5, "label": "Negative symptoms (loss of motivation, emotional impoverishment)", "labelKa": "ნეგატიური სიმპტომები (მოტივაციის დაკარგვა, ემოციური გაღარიბება)" }
+            ] },
+            { "id": "sym_eating", "type": "multi", "optional": true, "text": "Eating behavior", "textKa": "კვებითი ქცევა", "options": [
+              { "value": 1, "label": "Strict food restriction / strong effort to lose weight", "labelKa": "საკვების მკაცრი შეზღუდვა / წონის დაკლების ძლიერი მცდელობა" },
+              { "value": 2, "label": "Intense fear of gaining weight", "labelKa": "წონის მომატების ინტენსიური შიში" },
+              { "value": 3, "label": "Distorted perception of body weight / shape", "labelKa": "სხეულის წონის / ფორმის აღქმის დარღვევა" },
+              { "value": 4, "label": "Binge-eating episodes with a feeling of losing control", "labelKa": "გადაჭამის ეპიზოდები კონტროლის დაკარგვის განცდით" },
+              { "value": 5, "label": "Compensatory behavior (vomiting, laxatives, excessive exercise)", "labelKa": "კომპენსატორული ქცევა (ღებინება, საფაღარათო, გადაჭარბებული ვარჯიში)" },
+              { "value": 6, "label": "Feelings of shame / guilt about eating", "labelKa": "სირცხვილის / დანაშაულის განცდა ჭამასთან დაკავშირებით" }
+            ] },
+            { "id": "sym_sleep", "type": "multi", "optional": true, "text": "Sleep disturbance", "textKa": "ძილის დარღვევა", "hint": "≥3 nights a week, ≥3 months", "hintKa": "კვირაში ≥3 ღამე, ≥3 თვე", "options": [
+              { "value": 1, "label": "Difficulty falling asleep", "labelKa": "დაძინების გაძნელება" },
+              { "value": 2, "label": "Frequent waking at night", "labelKa": "ღამით ხშირი გაღვიძება" },
+              { "value": 3, "label": "Waking early and unable to fall asleep again", "labelKa": "ადრე გაღვიძება და ვეღარ დაძინება" },
+              { "value": 4, "label": "Sleep does not feel restful", "labelKa": "ძილი არ იძლევა დასვენების განცდას" },
+              { "value": 5, "label": "Daytime sleepiness / fatigue", "labelKa": "დღისით ძილიანობა / დაღლილობა" },
+              { "value": 6, "label": "Disrupted sleep and daily routine", "labelKa": "ძილისა და დღის რუტინის დარღვევა" }
+            ] },
+            { "id": "sym_neurocognitive", "type": "multi", "optional": true, "text": "Neurocognitive changes", "textKa": "ნეიროკოგნიტური ცვლილებები", "options": [
+              { "value": 1, "label": "Memory difficulties (remembering new information)", "labelKa": "მეხსიერების სირთულეები (ახალი ინფორმაციის დამახსოვრება)" },
+              { "value": 2, "label": "Difficulty finding words / speaking", "labelKa": "სიტყვების მოძებნის / მეტყველების სირთულე" },
+              { "value": 3, "label": "Confusion / difficulty with orientation", "labelKa": "დაბნეულობა / ორიენტაციის სირთულე" },
+              { "value": 4, "label": "Reduced independence in daily tasks", "labelKa": "დამოუკიდებლობის შემცირება ყოველდღიურ საქმეებში" }
+            ] }
+          ]
+        },
+        {
+          "title": "6. Treatment history",
+          "titleKa": "6. მკურნალობის ისტორია",
+          "intro": "Write the details in the note: year, treatment, medication; for supplements, the name, dose, and duration.",
+          "introKa": "შენიშვნაში ჩაწერეთ დეტალები: წელი, მკურნალობა, მედიკამენტი; დანამატის დასახელება, დოზა, ხანგრძლივობა.",
+          "items": [
+            { "id": "txConsultation", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Past psychological / psychiatric consultation", "textKa": "წარსულში ფსიქოლოგიური / ფსიქიატრიული კონსულტაცია" },
+            { "id": "txHospital", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Hospitalization (psychiatric / surgical)", "textKa": "ჰოსპიტალიზაცია (ფსიქიატრიული / ქირურგიული)" },
+            { "id": "txChronic", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Chronic somatic illness / injury", "textKa": "ქრონიკული სომატური დაავადებები / ტრავმა" },
+            { "id": "txMedication", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Current medication", "textKa": "მიმდინარე მედიკამენტოზური მკურნალობა" },
+            { "id": "txSubstances", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Psychoactive substances / alcohol / tobacco", "textKa": "ფსიქოაქტიური ნივთიერებები / ალკოჰოლი / თამბაქო" },
+            { "id": "txSupplements", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Supplements (vitamins, minerals, omega-3, herbal, and other)", "textKa": "დანამატები (ვიტამინები, მინერალები, ომეგა-3, მცენარეული და სხვა)" }
+          ]
+        },
+        {
+          "title": "7. Family and developmental history",
+          "titleKa": "7. ოჯახური ანამნეზი და განვითარების ისტორია",
+          "items": [
+            { "id": "familyDisorders", "type": "text", "long": true, "optional": true, "text": "Family history of mental / neurological disorders", "textKa": "ოჯახში ფსიქიკური / ნევროლოგიური დარღვევების ისტორია" },
+            { "id": "familyRisk", "type": "text", "long": true, "optional": true, "text": "Cases of suicide, addiction, or violence in the family", "textKa": "სუიციდის, დამოკიდებულების ან ძალადობის შემთხვევები ოჯახში" },
+            { "id": "childhood", "type": "text", "long": true, "optional": true, "text": "Childhood and early development (traumas, loss)", "textKa": "ბავშვობა და ადრეული განვითარება (ტრავმები, დანაკარგი)" }
+          ]
+        },
+        {
+          "title": "8. Mental status examination",
+          "titleKa": "8. ფსიქიკური სტატუსის შეფასება",
+          "items": [
+            { "id": "msAppearance", "type": "multi", "optional": true, "text": "Appearance and behavior", "textKa": "გარეგნობა და ქცევა", "options": [
+              { "value": 1, "label": "Well-groomed", "labelKa": "მოწესრიგებული" },
+              { "value": 2, "label": "Unkempt / neglected", "labelKa": "მოუწესრიგებელი / უგულებელყოფილი" },
+              { "value": 3, "label": "Tense / agitated", "labelKa": "დაძაბული / აგზნებული" },
+              { "value": 4, "label": "Psychomotor slowing", "labelKa": "ფსიქომოტორული შენელება" },
+              { "value": 5, "label": "Adequate contact", "labelKa": "ადეკვატური კონტაქტი" }
+            ] },
+            { "id": "msSpeech", "type": "multi", "optional": true, "text": "Speech", "textKa": "მეტყველება", "options": [
+              { "value": 1, "label": "Normal rate / tone", "labelKa": "ნორმალური ტემპი / ტონი" },
+              { "value": 2, "label": "Rapid", "labelKa": "აჩქარებული" },
+              { "value": 3, "label": "Slowed", "labelKa": "შენელებული" },
+              { "value": 4, "label": "Quiet voice", "labelKa": "ჩუმი ხმა" },
+              { "value": 5, "label": "Disorganized", "labelKa": "დეზორგანიზებული" }
+            ] },
+            { "id": "msMood", "type": "multi", "optional": true, "text": "Mood and affect", "textKa": "განწყობა და აფექტი", "options": [
+              { "value": 1, "label": "Euthymic", "labelKa": "ეუთიმური" },
+              { "value": 2, "label": "Depressed / low", "labelKa": "დეპრესიული / დაქვეითებული" },
+              { "value": 3, "label": "Anxious", "labelKa": "შფოთვითი" },
+              { "value": 4, "label": "Labile", "labelKa": "ლაბილური" },
+              { "value": 5, "label": "Flat / blunted", "labelKa": "გაბრტყელებული / დაბლაგვებული" }
+            ] },
+            { "id": "msThinking", "type": "multi", "optional": true, "text": "Thinking", "textKa": "აზროვნება", "options": [
+              { "value": 1, "label": "Coherent / logical", "labelKa": "თანმიმდევრული / ლოგიკური" },
+              { "value": 2, "label": "Obsessive thoughts", "labelKa": "აკვიატებული ფიქრები" },
+              { "value": 3, "label": "Delusional ideas / paranoia", "labelKa": "ბოდვითი იდეები / პარანოია" },
+              { "value": 4, "label": "Poverty of ideas", "labelKa": "იდეების სიმცირე" }
+            ] },
+            { "id": "msPerception", "type": "multi", "optional": true, "text": "Perception", "textKa": "აღქმა", "options": [
+              { "value": 1, "label": "No disturbance", "labelKa": "დარღვევის გარეშე" },
+              { "value": 2, "label": "Hallucinations (auditory / visual)", "labelKa": "ჰალუცინაციები (სმენითი / ხედვითი)" },
+              { "value": 3, "label": "Depersonalization / derealization", "labelKa": "დეპერსონალიზაცია / დერეალიზაცია" }
+            ] },
+            { "id": "msCognition", "type": "multi", "optional": true, "text": "Cognition and insight", "textKa": "კოგნიცია და ინსაიტი", "options": [
+              { "value": 1, "label": "Oriented (time, place, person)", "labelKa": "ორიენტირებულია (დრო, სივრცე, პიროვნება)" },
+              { "value": 2, "label": "Attention / memory intact", "labelKa": "ყურადღება / მეხსიერება ინტაქტურია" },
+              { "value": 3, "label": "Full insight", "labelKa": "სრული ინსაიტი" },
+              { "value": 4, "label": "Partial / absent insight", "labelKa": "ნაწილობრივი / არარსებული ინსაიტი" }
+            ] }
+          ]
+        },
+        {
+          "title": "9. Risk assessment",
+          "titleKa": "9. რისკების შეფასება",
+          "items": [
+            { "id": "riskSuicidal", "text": "Suicidal ideation / intent", "textKa": "სუიციდური იდეაცია / ზრახვა", "options": [
+              { "value": 0, "label": "None reported", "labelKa": "არ აღენიშნება" },
+              { "value": 1, "label": "Passive ideation", "labelKa": "პასიური იდეაცია" },
+              { "value": 2, "label": "Active intent / plan", "labelKa": "აქტიური ზრახვა / გეგმა" }
+            ] },
+            { "id": "riskHomicidal", "text": "Homicidal / aggression risk", "textKa": "ჰომიციდური / აგრესიული რისკი", "options": [
+              { "value": 0, "label": "Low / none", "labelKa": "დაბალი / არ არის" },
+              { "value": 1, "label": "Medium", "labelKa": "საშუალო" },
+              { "value": 2, "label": "High", "labelKa": "მაღალი" }
+            ] },
+            { "id": "safetyPlan", "type": "text", "long": true, "optional": true, "text": "Safety plan / comment", "textKa": "უსაფრთხოების გეგმა / კომენტარი" }
+          ]
+        },
+        {
+          "title": "10. Clinical summary",
+          "titleKa": "10. კლინიკური შეჯამება",
+          "items": [
+            { "id": "summary", "type": "text", "long": true, "optional": true, "text": "Specialist's brief clinical summary", "textKa": "სპეციალისტის მოკლე კლინიკური შეჯამება" }
+          ]
+        },
+        {
+          "title": "11. Recommendations and action plan",
+          "titleKa": "11. რეკომენდაციები და სამოქმედო გეგმა",
+          "items": [
+            { "id": "recTherapy", "type": "multi", "optional": true, "text": "Therapy format", "textKa": "თერაპიული ფორმატი", "options": [
+              { "value": 1, "label": "Individual psychotherapy", "labelKa": "ინდივიდუალური ფსიქოთერაპია" }
+            ] },
+            { "id": "recNeurotech", "type": "multi", "optional": true, "text": "Neurotechnology and biofeedback methods", "textKa": "ნეიროტექნოლოგიური და ბიოფიდბექ მეთოდები", "options": [
+              { "value": 1, "label": "Neurofeedback", "labelKa": "ნეიროფიდბექი" },
+              { "value": 2, "label": "QEEG", "labelKa": "QEEG" },
+              { "value": 3, "label": "HRV biofeedback", "labelKa": "HRV ბიოფიდბექი" },
+              { "value": 4, "label": "StressReset protocol", "labelKa": "StressReset პროტოკოლი" }
+            ] },
+            { "id": "recAssessment", "type": "multi", "optional": true, "text": "Assessment and diagnostics", "textKa": "შეფასება და დიაგნოსტიკა", "options": [
+              { "value": 1, "label": "Psychodiagnostic testing", "labelKa": "ფსიქოდიაგნოსტიკური ტესტირება" },
+              { "value": 2, "label": "Neuropsychological assessment", "labelKa": "ნეიროფსიქოლოგიური შეფასება" },
+              { "value": 3, "label": "Laboratory / medical examination", "labelKa": "ლაბორატორიული / სამედიცინო გამოკვლევა" }
+            ] },
+            { "id": "recSpecialists", "type": "multi", "optional": true, "text": "Other specialists", "textKa": "სხვა სპეციალისტები", "options": [
+              { "value": 1, "label": "Psychiatrist consultation", "labelKa": "ფსიქიატრის კონსულტაცია" },
+              { "value": 2, "label": "Neurologist consultation", "labelKa": "ნევროლოგის კონსულტაცია" },
+              { "value": 3, "label": "Family doctor consultation", "labelKa": "ოჯახის ექიმთან კონსულტაცია" }
+            ] },
+            { "id": "nextVisit", "type": "text", "optional": true, "text": "Date of the next visit", "textKa": "შემდეგი ვიზიტის თარიღი" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview-sport",
+      "code": "Sport Interview",
+      "name": "Sport Psychological Assessment: Clinical Interview Form",
+      "nameKa": "სპორტული ფსიქოლოგიური შეფასება - კლინიკური ინტერვიუს ფორმა",
+      "description": "Structured interview for athletes, based on the IOC SMHAT-1, clinician-completed.",
+      "cutoffLabel": "Interview form with risk ratings",
+      "ageNote": "Ages 16+",
+      "ageNoteKa": "16+ წ.",
+      "clinicianAdministered": true,
+      "instructions": "Clinician: this form is based on the IOC Sport Mental Health Assessment Tool (SMHAT-1), which is intended for elite athletes (16+). The assessment should be carried out by a sports medicine physician or a licensed / registered mental health professional. The burnout, motivation, and reaction speed blocks (4.1-4.3) are not part of SMHAT-1. They were added to enrich the interview.\nOnly the two main risk ratings are required. Leave blank what you did not assess. The date, specialist, and client details come from the previous page.",
+      "instructionsKa": "სპეციალისტისთვის: ფორმა ეფუძნება IOC-ის სპორტული ფსიქიკური ჯანმრთელობის შეფასების ინსტრუმენტს (SMHAT-1), რომელიც განკუთვნილია ელიტარული სპორტსმენებისთვის (16+ წ.). კლინიკური შეფასება უნდა ჩაატაროს სპორტის ექიმმა ან ლიცენზირებულმა/რეგისტრირებულმა ფსიქიკური ჯანმრთელობის სპეციალისტმა. გადაწვის, რეაქციის სისწრაფისა და მოტივაციის ბლოკები (4.1–4.3) SMHAT-1-ის ნაწილი არ არის – ისინი დამატებულია კლინიკური ინტერვიუს გასამდიდრებლად.\nსავალდებულოა მხოლოდ რისკის ორი ძირითადი შეფასება. რაც არ შეაფასეთ, დატოვეთ ცარიელი. თარიღი, სპეციალისტი და კლიენტის მონაცემები წინა გვერდიდან აიღება.",
+      "sections": [
+        {
+          "title": "1. Identifying information and sport profile",
+          "titleKa": "1. საიდენტიფიკაციო მონაცემები და სპორტული პროფილი",
+          "items": [
+            { "id": "sportType", "type": "text", "optional": true, "text": "Sport / discipline", "textKa": "სპორტის სახეობა / დისციპლინა" },
+            { "id": "sportLevel", "optional": true, "text": "Level", "textKa": "დონე", "options": [
+              { "value": 1, "label": "Professional", "labelKa": "პროფესიონალი" },
+              { "value": 2, "label": "Amateur", "labelKa": "მოყვარული" }
+            ] },
+            { "id": "sportFormat", "optional": true, "text": "Format", "textKa": "ფორმატი", "options": [
+              { "value": 1, "label": "Team", "labelKa": "გუნდური" },
+              { "value": 2, "label": "Individual", "labelKa": "ინდივიდუალური" }
+            ] },
+            { "id": "sportRole", "type": "text", "optional": true, "text": "Role / position, team", "textKa": "როლი / პოზიცია, გუნდი" },
+            { "id": "sportYears", "type": "text", "optional": true, "text": "Sport experience (years)", "textKa": "სპორტული სტაჟი (წელი)" },
+            { "id": "sportHours", "type": "text", "optional": true, "text": "Training load (hours per week)", "textKa": "ვარჯიშის დატვირთვა (სთ/კვირა)" },
+            { "id": "sportCoach", "type": "text", "optional": true, "text": "Coach / club", "textKa": "მწვრთნელი / კლუბი" },
+            { "id": "sportNextEvent", "type": "text", "optional": true, "text": "Next important competition (date)", "textKa": "უახლოესი მნიშვნელოვანი შეჯიბრი (თარიღი)" },
+            { "id": "sportSeason", "type": "multi", "optional": true, "text": "Stage of the season", "textKa": "სეზონის ეტაპი", "options": [
+              { "value": 1, "label": "Pre-competition", "labelKa": "წინასაასპარეზო" },
+              { "value": 2, "label": "Mid-season", "labelKa": "სეზონის შუა" },
+              { "value": 3, "label": "End of season", "labelKa": "სეზონის ბოლო" },
+              { "value": 4, "label": "Off-season", "labelKa": "სეზონგარეშე" },
+              { "value": 5, "label": "After injury", "labelKa": "დაზიანების შემდგომი" },
+              { "value": 6, "label": "Leaving sport", "labelKa": "სპორტიდან გასვლა" }
+            ] },
+            { "id": "referral", "type": "multi", "optional": true, "text": "Source of referral", "textKa": "მიმართვის წყარო", "options": [
+              { "value": 1, "label": "Self", "labelKa": "თვითონ" },
+              { "value": 2, "label": "Coach", "labelKa": "მწვრთნელი" },
+              { "value": 3, "label": "Team doctor", "labelKa": "გუნდის ექიმი" },
+              { "value": 4, "label": "Family", "labelKa": "ოჯახი" },
+              { "value": 5, "label": "Other", "labelKa": "სხვა" }
+            ] },
+            { "id": "occupation", "type": "text", "optional": true, "text": "Other occupation (study / work)", "textKa": "სხვა საქმიანობა (სწავლა / სამუშაო)" },
+            { "id": "basis", "type": "multi", "optional": true, "text": "Basis for the assessment (situations recommended by SMHAT-1)", "textKa": "შეფასების საფუძველი (SMHAT-1-ის რეკომენდებული სიტუაციები)", "options": [
+              { "value": 1, "label": "Planned screening", "labelKa": "დაგეგმილი სკრინინგი" },
+              { "value": 2, "label": "Injury", "labelKa": "ტრავმა" },
+              { "value": 3, "label": "Illness", "labelKa": "ავადმყოფობა" },
+              { "value": 4, "label": "Surgery", "labelKa": "ოპერაცია" },
+              { "value": 5, "label": "Unexplained drop in results", "labelKa": "შედეგების აუხსნელი ვარდნა" },
+              { "value": 6, "label": "After a major competition", "labelKa": "მსხვილი შეჯიბრის შემდეგ" },
+              { "value": 7, "label": "End of the competitive cycle", "labelKa": "საასპარეზო ციკლის დასასრული" },
+              { "value": 8, "label": "Suspected harassment / abuse", "labelKa": "ეჭვი შევიწროებაზე/ძალადობაზე" },
+              { "value": 9, "label": "Serious life event", "labelKa": "მძიმე ცხოვრებისეული მოვლენა" },
+              { "value": 10, "label": "Leaving sport", "labelKa": "სპორტიდან გასვლა" }
+            ] }
+          ]
+        },
+        {
+          "title": "2. Main complaint and reason for referral",
+          "titleKa": "2. ძირითადი ჩივილი და მიმართვის მიზეზი",
+          "items": [
+            { "id": "complaint", "type": "text", "long": true, "optional": true, "text": "In the athlete's words: what is the main problem, and what led to the referral?", "textKa": "სპორტსმენის სიტყვებით: რა არის ძირითადი პრობლემა და რამ განაპირობა მიმართვა?" }
+          ]
+        },
+        {
+          "title": "3. Difficulties, onset, and course",
+          "titleKa": "3. სირთულეები, დაწყება და დინამიკა",
+          "items": [
+            { "id": "onset", "type": "text", "long": true, "optional": true, "text": "Onset and development of the complaint", "textKa": "ჩივილის დაწყება და განვითარება", "hint": "When it began · in what circumstances / how (injury, failure, change of coach, increased load) · first signs · what caused or intensified it · when it worsened", "hintKa": "როდის დაიწყო · რა ვითარებაში / როგორ (ტრავმა, წარუმატებლობა, მწვრთნელის ცვლა, დატვირთვის ზრდა) · პირველი ნიშნები · რა გამოიწვია ან გააძლიერა · როდის გამწვავდა" },
+            { "id": "current", "type": "text", "long": true, "optional": true, "text": "Current difficulties", "textKa": "მიმდინარე სირთულეები", "hint": "What is troubling now, how often and how intensely, and in which situations it shows", "hintKa": "რა აწუხებს ახლა, რა სიხშირით და ინტენსივობით, რა სიტუაციებში ვლინდება" },
+            { "id": "course", "type": "multi", "optional": true, "text": "Course", "textKa": "დინამიკა", "options": [
+              { "value": 1, "label": "Constant", "labelKa": "მუდმივი" },
+              { "value": 2, "label": "Episodic", "labelKa": "ეპიზოდური" },
+              { "value": 3, "label": "Worsening", "labelKa": "გაუარესება" },
+              { "value": 4, "label": "Improving", "labelKa": "გაუმჯობესება" }
+            ] },
+            { "id": "duration", "type": "text", "optional": true, "text": "Total duration", "textKa": "საერთო ხანგრძლივობა" },
+            { "id": "calendar", "type": "multi", "optional": true, "text": "Link with the sport calendar: gets worse", "textKa": "კავშირი სპორტულ კალენდართან – უარესდება", "options": [
+              { "value": 1, "label": "During training", "labelKa": "ვარჯიშისას" },
+              { "value": 2, "label": "Before competition", "labelKa": "შეჯიბრის წინ" },
+              { "value": 3, "label": "During competition", "labelKa": "შეჯიბრისას" },
+              { "value": 4, "label": "After competition", "labelKa": "შეჯიბრის შემდეგ" },
+              { "value": 5, "label": "During rest", "labelKa": "დასვენებისას" },
+              { "value": 6, "label": "During injury", "labelKa": "დაზიანების დროს" },
+              { "value": 7, "label": "During travel / training camps", "labelKa": "ტრანსპორტირება/შეკრებების დროს" }
+            ] },
+            { "id": "worse", "type": "text", "long": true, "optional": true, "text": "What makes it worse", "textKa": "რა აუარესებს" },
+            { "id": "better", "type": "text", "long": true, "optional": true, "text": "What eases it", "textKa": "რა ამსუბუქებს" }
+          ]
+        },
+        {
+          "title": "Subjective distress scale",
+          "titleKa": "სუბიექტური დისტრესის სკალა",
+          "intro": "0 = no distress; 10 = extreme distress",
+          "introKa": "0 – დისტრესი არ არის; 10 – უკიდურესი დისტრესი",
+          "items": [
+            { "id": "distressNow", "optional": true, "optionSet": "scale11", "text": "Now, during the interview", "textKa": "ახლა, ინტერვიუს დროს" },
+            { "id": "distressDaily", "optional": true, "optionSet": "scale11", "text": "Daily life", "textKa": "ყოველდღიური ცხოვრება" },
+            { "id": "distressTraining", "optional": true, "optionSet": "scale11", "text": "Training", "textKa": "ვარჯიში" },
+            { "id": "distressBefore", "optional": true, "optionSet": "scale11", "text": "Before competition", "textKa": "შეჯიბრის წინ" },
+            { "id": "distressDuring", "optional": true, "optionSet": "scale11", "text": "During competition", "textKa": "შეჯიბრის დროს" },
+            { "id": "distressAfter", "optional": true, "optionSet": "scale11", "text": "After competition / after failure", "textKa": "შეჯიბრის შემდეგ / წარუმატებლობის შემდეგ" }
+          ]
+        },
+        {
+          "title": "What specifically it interferes with, and how",
+          "titleKa": "კონკრეტულად რაში / როგორ უშლის ხელს",
+          "intro": "0 = does not interfere; 10 = interferes completely. Describe what and how in the note.",
+          "introKa": "0 – არ უშლის; 10 – სრულად უშლის ხელს. შენიშვნაში ჩაწერეთ, კონკრეტულად რაში / როგორ.",
+          "items": [
+            { "id": "impactTraining", "optional": true, "note": true, "optionSet": "scale11", "text": "Training, technique, tolerating the load", "textKa": "ვარჯიში, ტექნიკა, დატვირთვის ატანა" },
+            { "id": "impactCompetition", "optional": true, "note": true, "optionSet": "scale11", "text": "Competition, results", "textKa": "შეჯიბრი, შედეგი" },
+            { "id": "impactRecovery", "optional": true, "note": true, "optionSet": "scale11", "text": "Recovery (sleep, eating, rest)", "textKa": "აღდგენა (ძილი, კვება, დასვენება)" },
+            { "id": "impactTeam", "optional": true, "note": true, "optionSet": "scale11", "text": "Team, coach, social functioning", "textKa": "გუნდი, მწვრთნელი, სოციალური ფუნქციონირება" },
+            { "id": "impactStudy", "optional": true, "note": true, "optionSet": "scale11", "text": "Study / work", "textKa": "სწავლა / სამუშაო" },
+            { "id": "impactPersonal", "optional": true, "note": true, "optionSet": "scale11", "text": "Personal life, family", "textKa": "პირადი ცხოვრება, ოჯახი" }
+          ]
+        },
+        {
+          "title": "4. Sport-related factors. 4.1 Burnout",
+          "titleKa": "4. სპორტთან დაკავშირებული ფაქტორები. 4.1 გადაწვა (Burnout)",
+          "intro": "Over the last 3-6 months. Recommended instruments: Athlete Burnout Questionnaire (ABQ), RESTQ-Sport.",
+          "introKa": "ბოლო 3–6 თვის განმავლობაში. რეკომენდებული ინსტრუმენტები: სპორტსმენთა გადაწვის კითხვარი (ABQ), RESTQ-Sport.",
+          "items": [
+            { "id": "burnExhaustion", "optional": true, "note": true, "optionSet": "degree3", "text": "Emotional and physical exhaustion (\"empty\" after training)", "textKa": "ემოციური და ფიზიკური ამოწურვა (ვარჯიშის შემდეგ „ცარიელი“ ვარ)" },
+            { "id": "burnFatigue", "optional": true, "note": true, "optionSet": "degree3", "text": "Chronic fatigue that rest does not relieve", "textKa": "ქრონიკული დაღლა, რომელიც დასვენებით არ ქრება" },
+            { "id": "burnAccomplishment", "optional": true, "note": true, "optionSet": "degree3", "text": "Reduced sense of accomplishment (\"what I do is not enough for me\")", "textKa": "მიღწევის განცდის შემცირება („რასაც ვაკეთებ, არ მყოფნის“)" },
+            { "id": "burnDevaluation", "optional": true, "note": true, "optionSet": "degree3", "text": "Devaluation of sport, cynicism, loss of interest", "textKa": "სპორტის გაუფასურება, ცინიზმი, ინტერესის დაკარგვა" },
+            { "id": "burnObligation", "optional": true, "note": true, "optionSet": "degree3", "text": "Going to training has become an \"obligation\", avoidance", "textKa": "ვარჯიშზე წასვლა „ვალდებულებად“ იქცა, თავის არიდება" },
+            { "id": "burnResults", "optional": true, "note": true, "optionSet": "degree3", "text": "Falling results despite effort", "textKa": "შედეგების ვარდნა მიუხედავად ძალისხმევისა" },
+            { "id": "burnIllness", "optional": true, "note": true, "optionSet": "degree3", "text": "Frequent illness, injuries, prolonged muscle pain", "textKa": "ხშირი ავადობა, დაზიანებები, კუნთების ხანგრძლივი ტკივილი" },
+            { "id": "burnSleepMood", "optional": true, "note": true, "optionSet": "degree3", "text": "Sleep and mood worsen as the load increases", "textKa": "ძილისა და განწყობის გაუარესება დატვირთვის ზრდასთან ერთად" },
+            { "id": "burnQuitting", "optional": true, "note": true, "optionSet": "degree3", "text": "Thoughts of leaving sport", "textKa": "სპორტის დატოვებაზე ფიქრები" },
+            { "id": "loadChange", "type": "text", "optional": true, "text": "Load and recovery: change in load over the last 3 months", "textKa": "დატვირთვა და აღდგენა: დატვირთვის ცვლილება ბოლო 3 თვეში" },
+            { "id": "restDays", "type": "text", "optional": true, "text": "Rest days per week", "textKa": "დასვენების დღეები/კვირა" },
+            { "id": "lastBreak", "type": "text", "optional": true, "text": "Last vacation / break", "textKa": "უკანასკნელი შვებულება/პაუზა" },
+            { "id": "morningPulse", "type": "text", "optional": true, "text": "Morning pulse / HRV (if measured)", "textKa": "დილის პულსი / HRV (თუ იზომება)" },
+            { "id": "burnDifferential", "type": "multi", "optional": true, "text": "Differentiation", "textKa": "დიფერენციაცია", "options": [
+              { "value": 1, "label": "Burnout", "labelKa": "გადაწვა" },
+              { "value": 2, "label": "Depression", "labelKa": "დეპრესია" },
+              { "value": 3, "label": "Overtraining syndrome", "labelKa": "გადაწვრთნის სინდრომი" },
+              { "value": 4, "label": "Energy deficiency (RED-S)", "labelKa": "ენერგიის დეფიციტი (RED-S)" },
+              { "value": 5, "label": "Anemia / iron deficiency / thyroid / other somatic cause", "labelKa": "ანემია / რკინის დეფიციტი / ფარისებრი ჯირკვალი / სხვა სომატური მიზეზი" },
+              { "value": 6, "label": "Sleep deficit", "labelKa": "ძილის დეფიციტი" }
+            ] }
+          ]
+        },
+        {
+          "title": "4.2 Motivation",
+          "titleKa": "4.2 მოტივაცია",
+          "intro": "Recommended instrument: Sport Motivation Scale (SMS-II).",
+          "introKa": "რეკომენდებული ინსტრუმენტი: სპორტული მოტივაციის სკალა (SMS-II).",
+          "items": [
+            { "id": "motivationNow", "optional": true, "optionSet": "scale11", "text": "Motivation (0-10): now", "textKa": "მოტივაცია (0–10): ახლა" },
+            { "id": "motivation6m", "optional": true, "optionSet": "scale11", "text": "Motivation (0-10): 6 months ago", "textKa": "მოტივაცია (0–10): 6 თვის წინ" },
+            { "id": "motivationBefore", "optional": true, "optionSet": "scale11", "text": "Motivation (0-10): before the injury / crisis", "textKa": "მოტივაცია (0–10): დაზიანებამდე / კრიზისამდე" },
+            { "id": "motivationWhy", "type": "multi", "optional": true, "text": "Why the athlete continues the sport", "textKa": "რატომ აგრძელებს სპორტს", "options": [
+              { "value": 1, "label": "Enjoyment, interest", "labelKa": "სიამოვნება, ინტერესი" },
+              { "value": 2, "label": "Personal growth, goals", "labelKa": "პიროვნული ზრდა, მიზნები" },
+              { "value": 3, "label": "Awards, stipend, money", "labelKa": "ჯილდო, სტიპენდია, ფული" },
+              { "value": 4, "label": "Expectations of family / coach", "labelKa": "ოჯახის / მწვრთნელის მოლოდინი" },
+              { "value": 5, "label": "To avoid shame or guilt", "labelKa": "სირცხვილის ან დანაშაულის თავიდან აცილება" },
+              { "value": 6, "label": "\"I do not know why I continue\"", "labelKa": "„არ ვიცი, რატომ ვაგრძელებ“" }
+            ] },
+            { "id": "goals", "type": "multi", "optional": true, "text": "Goals", "textKa": "მიზნები", "options": [
+              { "value": 1, "label": "Clear", "labelKa": "ცხადი" },
+              { "value": 2, "label": "Vague", "labelKa": "ბუნდოვანი" },
+              { "value": 3, "label": "Unrealistic", "labelKa": "არარეალისტური" },
+              { "value": 4, "label": "None", "labelKa": "არ აქვს" }
+            ] },
+            { "id": "identity", "type": "multi", "optional": true, "text": "Athletic identity (\"who am I without sport?\")", "textKa": "ატლეტური იდენტობა („სპორტის გარეშე ვინ ვარ?“)", "options": [
+              { "value": 1, "label": "Self-esteem depends entirely on sport", "labelKa": "თვითშეფასება მთლიანად სპორტზეა დამოკიდებული" },
+              { "value": 2, "label": "Has other important roles", "labelKa": "აქვს სხვა მნიშვნელოვანი როლები" }
+            ] },
+            { "id": "needAutonomy", "optional": true, "note": true, "optionSet": "scale11", "text": "Basic need (0-10): autonomy (\"I decide, training is my choice\")", "textKa": "ფუნდამენტური საჭიროება (0–10): ავტონომია („მე ვწყვეტ, ვარჯიში ჩემი არჩევანია“)" },
+            { "id": "needCompetence", "optional": true, "note": true, "optionSet": "scale11", "text": "Basic need (0-10): competence (\"I am developing, I see progress\")", "textKa": "ფუნდამენტური საჭიროება (0–10): კომპეტენტურობა („ვვითარდები, ვხედავ პროგრესს“)" },
+            { "id": "needBelonging", "optional": true, "note": true, "optionSet": "scale11", "text": "Basic need (0-10): belonging (\"connection with the team and coach\")", "textKa": "ფუნდამენტური საჭიროება (0–10): კუთვნილება („გუნდთან, მწვრთნელთან კავშირი“)" },
+            { "id": "motivationDifferential", "type": "multi", "optional": true, "text": "Differentiation", "textKa": "დიფერენციაცია", "options": [
+              { "value": 1, "label": "Reduced motivation linked to sport", "labelKa": "სპორტთან დაკავშირებული მოტივაციის კლება" },
+              { "value": 2, "label": "General anhedonia (a sign of depression)", "labelKa": "ზოგადი ანჰედონია (დეპრესიის ნიშანი)" }
+            ] },
+            { "id": "anhedonia", "optional": true, "optionSet": "yesNoForm", "text": "Is interest also lost in other areas?", "textKa": "ინტერესი სხვა სფეროშიც დაკარგულია?" }
+          ]
+        },
+        {
+          "title": "4.3 Reaction speed and cognitive-sensorimotor functions",
+          "titleKa": "4.3 რეაქციის სისწრაფე და კოგნიტურ-სენსომოტორული ფუნქციები",
+          "items": [
+            { "id": "reactionComplaints", "type": "multi", "optional": true, "text": "Subjective complaints", "textKa": "სუბიექტური ჩივილები", "options": [
+              { "value": 1, "label": "Slowed reaction", "labelKa": "რეაქციის შენელება" },
+              { "value": 2, "label": "Slow / hesitant decisions", "labelKa": "გადაწყვეტილების ნელა / ყოყმანით მიღება" },
+              { "value": 3, "label": "Brief lapses of attention", "labelKa": "ყურადღების მოკლე გამორთვები" },
+              { "value": 4, "label": "Anticipation errors (\"I realize too late\")", "labelKa": "ანტიციპაციის შეცდომები („გვიან ვხვდები“)" },
+              { "value": 5, "label": "Lapses in coordination or technique", "labelKa": "კოორდინაციის ან ტექნიკის აცდენები" },
+              { "value": 6, "label": "\"Choking\" under pressure", "labelKa": "„ჩაგდება“ ზეწოლის ქვეშ" },
+              { "value": 7, "label": "More errors when tired", "labelKa": "შეცდომების მომატება დაღლისას" },
+              { "value": 8, "label": "Worse after injury / lack of sleep", "labelKa": "გაუარესება დაზიანების / ძილის უკმარისობის შემდეგ" }
+            ] },
+            { "id": "reactionOnset", "type": "text", "optional": true, "text": "Onset: when it was noticed", "textKa": "დაწყება: როდის შეამჩნია" },
+            { "id": "reactionWhere", "optional": true, "text": "Where it was noticed", "textKa": "სად შეამჩნია", "options": [
+              { "value": 1, "label": "In training", "labelKa": "ვარჯიშზე" },
+              { "value": 2, "label": "In competition", "labelKa": "შეჯიბრზე" },
+              { "value": 3, "label": "Both", "labelKa": "ორივეგან" }
+            ] },
+            { "id": "reactionLink", "type": "text", "optional": true, "text": "Link with sleep deficit / load / mood", "textKa": "კავშირი ძილის დეფიციტთან / დატვირთვასთან / განწყობასთან" },
+            { "id": "concussion", "optional": true, "optionSet": "yesNoForm", "text": "Head injury / concussion", "textKa": "თავის ტრავმა / შერყევა" },
+            { "id": "concussionCount", "type": "text", "optional": true, "text": "Head injury / concussion: how many", "textKa": "თავის ტრავმა / შერყევა: რაოდენობა" },
+            { "id": "concussionLast", "type": "text", "optional": true, "text": "Head injury / concussion: date of the last one", "textKa": "თავის ტრავმა / შერყევა: უკანასკნელი თარიღი" },
+            { "id": "concussionRecovered", "optional": true, "optionSet": "yesNoForm", "text": "Head injury / concussion: full recovery", "textKa": "თავის ტრავმა / შერყევა: სრული აღდგენა" },
+            { "id": "concussionSymptoms", "type": "multi", "optional": true, "text": "Persistent symptoms", "textKa": "პერსისტული სიმპტომები", "options": [
+              { "value": 1, "label": "Headache", "labelKa": "თავის ტკივილი" },
+              { "value": 2, "label": "Dizziness", "labelKa": "თავბრუსხვევა" },
+              { "value": 3, "label": "Sensitivity to light", "labelKa": "სინათლისადმი მგრძნობელობა" },
+              { "value": 4, "label": "Concentration problem", "labelKa": "კონცენტრაციის პრობლემა" }
+            ] },
+            { "id": "reactionFactors", "type": "multi", "optional": true, "text": "Contributing factors", "textKa": "გავლენის მქონე ფაქტორები", "options": [
+              { "value": 1, "label": "Medication", "labelKa": "მედიკამენტები" },
+              { "value": 2, "label": "Caffeine / energy drinks", "labelKa": "კოფეინი / ენერგეტიკები" },
+              { "value": 3, "label": "Alcohol", "labelKa": "ალკოჰოლი" },
+              { "value": 4, "label": "Sleep deficit", "labelKa": "ძილის დეფიციტი" },
+              { "value": 5, "label": "Anxiety", "labelKa": "შფოთვა" },
+              { "value": 6, "label": "Depression", "labelKa": "დეპრესია" }
+            ] }
+          ]
+        },
+        {
+          "title": "4.4 Psychological factors in sport (0-10)",
+          "titleKa": "4.4 ფსიქოლოგიური ფაქტორები სპორტში (0–10)",
+          "intro": "Recommended instrument: a competitive anxiety scale for sport (e.g. SAS-2).",
+          "introKa": "რეკომენდებული ინსტრუმენტი: შეჯიბრებითი შფოთვის სკალა სპორტისთვის (მაგ. SAS-2).",
+          "items": [
+            { "id": "psyCompAnxiety", "optional": true, "note": true, "optionSet": "scale11", "text": "Competitive anxiety (somatic / cognitive)", "textKa": "შეჯიბრებითი შფოთვა (სომატური / კოგნიტური)" },
+            { "id": "psyFear", "optional": true, "note": true, "optionSet": "scale11", "text": "Fear of the result, fear of failure", "textKa": "შედეგის შიში, წარუმატებლობის შიში" },
+            { "id": "psyPerfectionism", "optional": true, "note": true, "optionSet": "scale11", "text": "Perfectionism, self-criticism", "textKa": "პერფექციონიზმი, თვითკრიტიკა" },
+            { "id": "psyConfidence", "optional": true, "note": true, "optionSet": "scale11", "text": "Self-confidence", "textKa": "თავდაჯერებულობა" },
+            { "id": "psyFocus", "optional": true, "note": true, "optionSet": "scale11", "text": "Concentration in training / competition", "textKa": "კონცენტრაცია ვარჯიშზე / შეჯიბრზე" },
+            { "id": "psyRegulation", "optional": true, "note": true, "optionSet": "scale11", "text": "Emotion regulation (irritation, anger, aggression)", "textKa": "ემოციური რეგულაცია (გაღიზიანება, ბრაზი, აგრესია)" },
+            { "id": "psyRebound", "optional": true, "note": true, "optionSet": "scale11", "text": "Recovery after failure", "textKa": "აღდგენა წარუმატებლობის შემდეგ" }
+          ]
+        },
+        {
+          "title": "4.5 Trauma, injury, and recovery",
+          "titleKa": "4.5 ტრავმა, დაზიანება და აღდგენა",
+          "items": [
+            { "id": "injuryMarks", "type": "multi", "optional": true, "text": "Mark what applies", "textKa": "მონიშნეთ შესაბამისი", "options": [
+              { "value": 1, "label": "Current injury", "labelKa": "მიმდინარე დაზიანება" },
+              { "value": 2, "label": "Fear of re-injury / returning to sport", "labelKa": "ხელახალი დაზიანების / სპორტში დაბრუნების შიში" },
+              { "value": 3, "label": "Surgery", "labelKa": "ოპერაცია" },
+              { "value": 4, "label": "Frequent injuries", "labelKa": "ხშირი ტრავმები" },
+              { "value": 5, "label": "Concussion (see 4.3)", "labelKa": "შერყევა (იხ. 4.3)" }
+            ] },
+            { "id": "injuryDetails", "type": "text", "optional": true, "text": "Current injury (location, duration)", "textKa": "მიმდინარე დაზიანება (ლოკაცია, ხანგრძლივობა)" },
+            { "id": "injuryPain", "optional": true, "optionSet": "scale11", "text": "Pain (0-10)", "textKa": "ტკივილი (0–10)" },
+            { "id": "injuryRehab", "type": "text", "optional": true, "text": "Stage of rehabilitation", "textKa": "რეაბილიტაციის ეტაპი" },
+            { "id": "reds", "type": "multi", "optional": true, "text": "Signs of energy deficiency (RED-S)", "textKa": "ენერგიის დეფიციტის (RED-S) ნიშნები", "options": [
+              { "value": 1, "label": "Menstrual cycle disturbance", "labelKa": "ციკლის დარღვევა" },
+              { "value": 2, "label": "Weight category pressure / weight control", "labelKa": "წონის კატეგორიის ზეწოლა / წონის კონტროლი" },
+              { "value": 3, "label": "Stress fractures", "labelKa": "სტრეს-ფრაქტურები" },
+              { "value": 4, "label": "Frequent illness", "labelKa": "ხშირი ავადობა" },
+              { "value": 5, "label": "Food restriction while under load", "labelKa": "საკვების შეზღუდვა დატვირთვის ფონზე" }
+            ] }
+          ]
+        },
+        {
+          "title": "4.6 Sport environment and social factors (stress, 0-10)",
+          "titleKa": "4.6 სპორტული გარემო და სოციალური ფაქტორები (სტრესი, 0–10)",
+          "items": [
+            { "id": "envCoach", "optional": true, "note": true, "optionSet": "scale11", "text": "Relationship with the coach", "textKa": "ურთიერთობა მწვრთნელთან" },
+            { "id": "envTeam", "optional": true, "note": true, "optionSet": "scale11", "text": "Team climate, conflicts", "textKa": "გუნდური კლიმატი, კონფლიქტები" },
+            { "id": "envSelection", "optional": true, "note": true, "optionSet": "scale11", "text": "Pressure of selection / being in reserve", "textKa": "შერჩევის / რეზერვში ყოფნის წნეხი" },
+            { "id": "envMedia", "optional": true, "note": true, "optionSet": "scale11", "text": "Media, social networks, fan expectations", "textKa": "მედია, სოციალური ქსელები, გულშემატკივართა მოლოდინი" },
+            { "id": "envFamily", "optional": true, "note": true, "optionSet": "scale11", "text": "Expectations and involvement of family / parents", "textKa": "ოჯახის / მშობლების მოლოდინი და ჩარევა" },
+            { "id": "envFinance", "optional": true, "note": true, "optionSet": "scale11", "text": "Financial insecurity, sponsors, contract", "textKa": "ფინანსური დაუცველობა, სპონსორები, კონტრაქტი" },
+            { "id": "envTravel", "optional": true, "note": true, "optionSet": "scale11", "text": "Travel, time zones, dual career (study + sport)", "textKa": "მგზავრობა, დროის სარტყლები, ორმაგი კარიერა (სწავლა + სპორტი)" },
+            { "id": "envDoping", "optional": true, "note": true, "optionSet": "scale11", "text": "Stress of anti-doping control", "textKa": "ანტიდოპინგ კონტროლის სტრესი" },
+            { "id": "abuse", "type": "multi", "optional": true, "text": "Harassment / abuse, past or present, in sport or outside it", "textKa": "შევიწროება / ძალადობა – წარსულში ან ახლა, სპორტში ან მის გარეთ", "hint": "This must be clarified in the interview.", "hintKa": "ინტერვიუში სავალდებულოა დაზუსტება.", "options": [
+              { "value": 1, "label": "No", "labelKa": "არა" },
+              { "value": 2, "label": "Psychological", "labelKa": "ფსიქოლოგიური" },
+              { "value": 3, "label": "Physical", "labelKa": "ფიზიკური" },
+              { "value": 4, "label": "Sexual", "labelKa": "სექსუალური" },
+              { "value": 5, "label": "Bullying / humiliation", "labelKa": "ბულინგი / დამცირება" },
+              { "value": 6, "label": "Neglect", "labelKa": "უგულებელყოფა" }
+            ] },
+            { "id": "abuseDetails", "type": "text", "long": true, "optional": true, "text": "Details and safety matters", "textKa": "დეტალები და უსაფრთხოების საკითხები" }
+          ]
+        },
+        {
+          "title": "4.7 Leaving sport and career transition",
+          "titleKa": "4.7 სპორტიდან გასვლა და კარიერული გადასვლა",
+          "items": [
+            { "id": "transition", "optional": true, "text": "Leaving sport", "textKa": "სპორტიდან გასვლა", "options": [
+              { "value": 1, "label": "Planned", "labelKa": "დაგეგმილი" },
+              { "value": 2, "label": "Forced (injury, selection, age)", "labelKa": "იძულებითი (დაზიანება, შერჩევა, ასაკი)" },
+              { "value": 3, "label": "Not applicable", "labelKa": "არ ეხება" }
+            ] },
+            { "id": "transitionDetails", "type": "text", "long": true, "optional": true, "text": "Fears about \"life after sport\", an alternative plan, and support", "textKa": "შიშები „სპორტის შემდეგ ცხოვრებაზე“, ალტერნატიული გეგმა და მხარდაჭერა" }
+          ]
+        },
+        {
+          "title": "5. Bio-psycho-social factors: biological",
+          "titleKa": "5. ბიო-ფსიქო-სოციალური ფაქტორები: ბიოლოგიური",
+          "intro": "For each factor, mark whether there is a change or a problem, and write the specific detail briefly in the note (what, since when, how much).",
+          "introKa": "თითოეული ფაქტორისთვის მონიშნეთ, არის თუ არა ცვლილება ან პრობლემა, და შენიშვნაში მოკლედ ჩაწერეთ კონკრეტული დეტალი (რა, როდიდან, რამდენად).",
+          "items": [
+            { "id": "bioHealth", "optional": true, "note": true, "optionSet": "change2", "text": "General state of health", "textKa": "ზოგადი ჯანმრთელობის მდგომარეობა" },
+            { "id": "bioSleep", "optional": true, "note": true, "optionSet": "change2", "text": "Sleep (hours, quality, sleep before competition, jet lag)", "textKa": "ძილი (საათები, ხარისხი, შეჯიბრის წინა ძილი, ჯეტლაგი)" },
+            { "id": "bioAppetite", "optional": true, "note": true, "optionSet": "change2", "text": "Appetite / eating / weight (weight category)", "textKa": "მადა / კვება / წონა (წონის კატეგორია)" },
+            { "id": "bioEnergy", "optional": true, "note": true, "optionSet": "change2", "text": "Energy, fatigue, recovery", "textKa": "ენერგია, დაღლა, აღდგენა" },
+            { "id": "bioSomatic", "optional": true, "note": true, "optionSet": "change2", "text": "Somatic complaints, pain", "textKa": "სომატური ჩივილები, ტკივილი" },
+            { "id": "bioMedication", "optional": true, "note": true, "optionSet": "change2", "text": "Medication / supplements / substances (considering anti-doping rules)", "textKa": "მედიკამენტები / დანამატები / ნივთიერებები (ანტიდოპინგის წესების გათვალისწინებით)" }
+          ]
+        },
+        {
+          "title": "Psychological",
+          "titleKa": "ფსიქოლოგიური",
+          "items": [
+            { "id": "psyEmotional", "optional": true, "note": true, "optionSet": "change2", "text": "Emotional state", "textKa": "ემოციური ფონი" },
+            { "id": "psyCognitive", "optional": true, "note": true, "optionSet": "change2", "text": "Cognitive load, attention", "textKa": "კოგნიტური დატვირთვა, ყურადღება" },
+            { "id": "psyStress", "optional": true, "note": true, "optionSet": "change2", "text": "Sensitivity to stress", "textKa": "სტრესისადმი მგრძნობელობა" },
+            { "id": "psySelfEsteem", "optional": true, "note": true, "optionSet": "change2", "text": "Self-esteem, athletic identity", "textKa": "თვითშეფასება, ატლეტური იდენტობა" },
+            { "id": "psyMotivation", "optional": true, "note": true, "optionSet": "change2", "text": "Motivation", "textKa": "მოტივაცია" }
+          ]
+        },
+        {
+          "title": "Social",
+          "titleKa": "სოციალური",
+          "items": [
+            { "id": "socFamily", "optional": true, "note": true, "optionSet": "change2", "text": "Family / close relationships", "textKa": "ოჯახური / ახლო ურთიერთობები" },
+            { "id": "socSupport", "optional": true, "note": true, "optionSet": "change2", "text": "Support network", "textKa": "მხარდაჭერის ქსელი" },
+            { "id": "socTeam", "optional": true, "note": true, "optionSet": "change2", "text": "Team / coach / study environment", "textKa": "გუნდი / მწვრთნელი / სასწავლო გარემო" },
+            { "id": "socStressors", "optional": true, "note": true, "optionSet": "change2", "text": "Social stressors", "textKa": "სოციალური სტრესორები" },
+            { "id": "formulation", "type": "text", "long": true, "optional": true, "text": "Formulation: which factors cause, intensify, or maintain the complaint", "textKa": "ფორმულირება: რომელი ფაქტორები იწვევს, აძლიერებს ან ინარჩუნებს ჩივილს", "hint": "Predisposing · precipitating · maintaining · protective", "hintKa": "წინასწარგანმსაზღვრელი · გამომწვევი · შემანარჩუნებელი · დამცავი" }
+          ]
+        },
+        {
+          "title": "6. Symptom checklist (based on DSM-5)",
+          "titleKa": "6. სიმპტომური ჩექლისტი (DSM-5-ზე დაფუძნებული)",
+          "intro": "Mark only the symptoms the athlete has had recently. The checklist is for screening and does not replace a full diagnostic assessment. In sport, keep in mind that a high level of physical activity can look like hypomania / ADHD, and functional \"sport\" eating can look like an eating disorder.",
+          "introKa": "მონიშნეთ მხოლოდ ის სიმპტომები, რომლებიც სპორტსმენს ბოლო პერიოდში აღენიშნება. ჩექლისტი სკრინინგულია და არ ცვლის სრულ დიაგნოსტიკურ შეფასებას. სპორტულ კონტექსტში გაითვალისწინეთ: სპორტული ფიზიკური აქტივობის მაღალი დონე შეიძლება ჰგავდეს ჰიპომანიას / ADHD-ს, ხოლო ფუნქციური „სპორტული“ კვება – კვებით აშლილობას.",
+          "items": [
+            { "id": "sym_depressive", "type": "multi", "optional": true, "text": "Depressive episode", "textKa": "დეპრესიული ეპიზოდი", "hint": "≥5 symptoms for ≥2 weeks, including the 1st or 2nd", "hintKa": "≥5 სიმპტომი ≥2 კვირის განმავლობაში; მათ შორის 1 ან 2", "options": [
+              { "value": 1, "label": "Depressed mood most of the day", "labelKa": "დეპრესიული განწყობა დღის უმეტეს ნაწილში" },
+              { "value": 2, "label": "Reduced interest / pleasure", "labelKa": "ინტერესის / სიამოვნების შემცირება" },
+              { "value": 3, "label": "Significant change in appetite or weight", "labelKa": "მადის ან წონის მნიშვნელოვანი ცვლილება" },
+              { "value": 4, "label": "Insomnia or excessive sleepiness", "labelKa": "უძილობა ან გადაჭარბებული ძილიანობა" },
+              { "value": 5, "label": "Psychomotor slowing / agitation", "labelKa": "ფსიქომოტორული შენელება / აგზნება" },
+              { "value": 6, "label": "Fatigue / loss of energy", "labelKa": "დაღლილობა / ენერგიის დაკარგვა" },
+              { "value": 7, "label": "Feelings of worthlessness or excessive guilt", "labelKa": "უღირსობის ან ჭარბი დანაშაულის განცდა" },
+              { "value": 8, "label": "Difficulty with concentration / decisions", "labelKa": "კონცენტრაციის / გადაწყვეტილების სირთულე" },
+              { "value": 9, "label": "Thoughts of death or suicide", "labelKa": "სიკვდილზე ან სუიციდზე ფიქრები" }
+            ] },
+            { "id": "sym_anxiety", "type": "multi", "optional": true, "text": "Generalized anxiety", "textKa": "გენერალიზებული შფოთვა", "hint": "Excessive anxiety ≥6 months; ≥3 symptoms", "hintKa": "ჭარბი შფოთვა ≥6 თვე; ≥3 სიმპტომი", "options": [
+              { "value": 1, "label": "Excessive anxiety about many matters", "labelKa": "ჭარბი შფოთვა მრავალ საკითხზე" },
+              { "value": 2, "label": "Difficulty controlling the anxiety", "labelKa": "შფოთვის კონტროლის სირთულე" },
+              { "value": 3, "label": "Restlessness / tension", "labelKa": "მოუსვენრობა / დაძაბულობა" },
+              { "value": 4, "label": "Tires quickly", "labelKa": "სწრაფი დაღლა" },
+              { "value": 5, "label": "Difficulty concentrating", "labelKa": "კონცენტრაციის სირთულე" },
+              { "value": 6, "label": "Irritability", "labelKa": "გაღიზიანებადობა" },
+              { "value": 7, "label": "Muscle tension", "labelKa": "კუნთოვანი დაძაბულობა" },
+              { "value": 8, "label": "Sleep disturbance", "labelKa": "ძილის დარღვევა" }
+            ] },
+            { "id": "sym_panic", "type": "multi", "optional": true, "text": "Panic attacks", "textKa": "პანიკური შეტევები", "hint": "Sudden attack that peaks within minutes; ≥4 symptoms", "hintKa": "მოულოდნელი შეტევა, პიკი რამდენიმე წუთში; ≥4 სიმპტომი", "options": [
+              { "value": 1, "label": "Racing heartbeat", "labelKa": "გულისცემის აჩქარება" },
+              { "value": 2, "label": "Sweating", "labelKa": "ოფლიანობა" },
+              { "value": 3, "label": "Trembling", "labelKa": "ცახცახი" },
+              { "value": 4, "label": "Shortness of breath / feeling of choking", "labelKa": "სუნთქვის უკმარისობა / ხრჩობის განცდა" },
+              { "value": 5, "label": "Chest pain / discomfort", "labelKa": "გულმკერდის ტკივილი / დისკომფორტი" },
+              { "value": 6, "label": "Nausea / abdominal discomfort", "labelKa": "გულისრევა / მუცლის დისკომფორტი" },
+              { "value": 7, "label": "Dizziness / unsteadiness", "labelKa": "თავბრუსხვევა / არამყარობა" },
+              { "value": 8, "label": "Chills or hot flush", "labelKa": "ჟრუანტელი ან სიცხის ტალღა" },
+              { "value": 9, "label": "Numbness / tingling", "labelKa": "დაბუჟება / ჩხვლეტა" },
+              { "value": 10, "label": "Derealization / depersonalization", "labelKa": "დერეალიზაცია / დეპერსონალიზაცია" },
+              { "value": 11, "label": "Fear of losing control or dying", "labelKa": "კონტროლის დაკარგვის ან სიკვდილის შიში" },
+              { "value": 12, "label": "Fear of a repeat / avoidance (including at competition)", "labelKa": "განმეორების შიში / თავის არიდება (მათ შორის შეჯიბრზე)" }
+            ] },
+            { "id": "sym_trauma", "type": "multi", "optional": true, "text": "Trauma-related symptoms", "textKa": "ტრავმასთან დაკავშირებული სიმპტომები", "hint": "Traumatic event (in sport or outside it); symptoms >1 month", "hintKa": "ტრავმული მოვლენა (სპორტში ან მის გარეთ); სიმპტომები >1 თვე", "options": [
+              { "value": 1, "label": "Directly experienced or witnessed the event", "labelKa": "მოვლენის უშუალო გადატანა ან მოწმეობა" },
+              { "value": 2, "label": "Intrusive memories / nightmares / flashbacks", "labelKa": "ინტრუზიული მოგონებები / კოშმარები / ფლეშბექები" },
+              { "value": 3, "label": "Avoiding reminders", "labelKa": "შემახსენებლების არიდება" },
+              { "value": 4, "label": "Partial amnesia for the event", "labelKa": "მოვლენის ნაწილობრივი ამნეზია" },
+              { "value": 5, "label": "Negative beliefs / feelings of guilt", "labelKa": "ნეგატიური რწმენები / დანაშაულის განცდა" },
+              { "value": 6, "label": "Emotional blunting", "labelKa": "ემოციური დაბლაგვება" },
+              { "value": 7, "label": "Estrangement from others", "labelKa": "გაუცხოება სხვებისგან" },
+              { "value": 8, "label": "Sharp rise in irritability", "labelKa": "გაღიზიანებადობის მკვეთრი მატება" },
+              { "value": 9, "label": "Increased vigilance / startling", "labelKa": "გაზრდილი სიფხიზლე / შეკრთომა" },
+              { "value": 10, "label": "Problem with sleep and concentration", "labelKa": "ძილისა და კონცენტრაციის პრობლემა" }
+            ] },
+            { "id": "sym_social", "type": "multi", "optional": true, "text": "Social anxiety / phobias", "textKa": "სოციალური შფოთვა / ფობიები", "hint": "Duration ≥6 months", "hintKa": "ხანგრძლივობა ≥6 თვე", "options": [
+              { "value": 1, "label": "Fear of social situations (fear of judgment / humiliation)", "labelKa": "შიში სოციალური სიტუაციებისა (შეფასების / დამცირების შიში)" },
+              { "value": 2, "label": "Fear of a specific object or situation", "labelKa": "სპეციფიკური ობიექტის ან სიტუაციის შიში" },
+              { "value": 3, "label": "Avoids it or endures it with strong distress", "labelKa": "თავის არიდება ან ძლიერი დისტრესით ატანა" },
+              { "value": 4, "label": "Fear is out of proportion to the danger", "labelKa": "შიში არაპროპორციულია საფრთხისა" },
+              { "value": 5, "label": "Impaired functioning", "labelKa": "ფუნქციონირების დარღვევა" }
+            ] },
+            { "id": "sym_obsessions", "type": "multi", "optional": true, "text": "Obsessions and compulsions", "textKa": "აკვიატებები და კომპულსიები", "hint": ">1 hour a day or significant distress", "hintKa": ">1 საათი დღეში ან მნიშვნელოვანი დისტრესი", "options": [
+              { "value": 1, "label": "Obsessive thoughts / images / impulses", "labelKa": "აკვიატებული ფიქრები / სურათები / იმპულსები" },
+              { "value": 2, "label": "Checking compulsion", "labelKa": "გადამოწმების კომპულსია" },
+              { "value": 3, "label": "Washing / cleaning", "labelKa": "დაბანა / წმენდა" },
+              { "value": 4, "label": "Counting / repeating / arranging", "labelKa": "დათვლა / გამეორება / დალაგება" },
+              { "value": 5, "label": "Mental rituals", "labelKa": "გონებრივი რიტუალები" },
+              { "value": 6, "label": "Excessive sport rituals that limit functioning", "labelKa": "გადაჭარბებული სპორტული რიტუალები, რომლებიც ზღუდავს ფუნქციონირებას" }
+            ] },
+            { "id": "sym_adhd", "type": "multi", "optional": true, "text": "Attention and hyperactivity symptoms (ADHD)", "textKa": "ყურადღებისა და ჰიპერაქტიულობის სიმპტომები (ADHD)", "hint": "≥6 symptoms in one group (≥5 at age 17+); onset before age 12; ≥2 settings", "hintKa": "≥6 სიმპტომი ერთ-ერთ ჯგუფში (17+ წლის ასაკში ≥5); დაწყება 12 წლამდე; ≥2 გარემოში", "options": [
+              { "value": 1, "label": "Difficulty sustaining attention", "labelKa": "ყურადღების შენარჩუნების სირთულე" },
+              { "value": 2, "label": "Missing details", "labelKa": "დეტალების გამოტოვება" },
+              { "value": 3, "label": "Seems not to listen", "labelKa": "თითქოს არ უსმენს" },
+              { "value": 4, "label": "Difficulty finishing tasks", "labelKa": "დავალებების დასრულების სირთულე" },
+              { "value": 5, "label": "Difficulties with organization", "labelKa": "ორგანიზების სირთულეები" },
+              { "value": 6, "label": "Avoids mental effort", "labelKa": "გონებრივი დატვირთვის არიდება" },
+              { "value": 7, "label": "Often loses things", "labelKa": "ნივთების ხშირი დაკარგვა" },
+              { "value": 8, "label": "Easily distracted", "labelKa": "ადვილად ფანტვა" },
+              { "value": 9, "label": "Forgetfulness", "labelKa": "გულმავიწყობა" },
+              { "value": 10, "label": "Fidgets with hands or feet / cannot sit still", "labelKa": "ხელ-ფეხის ფართხალი / ერთ ადგილზე ვერ ჯდომა" },
+              { "value": 11, "label": "Restlessness", "labelKa": "მოუსვენრობა" },
+              { "value": 12, "label": "Talks excessively", "labelKa": "ზედმეტი ლაპარაკი" },
+              { "value": 13, "label": "Difficulty waiting for a turn", "labelKa": "რიგის ლოდინის სირთულე" },
+              { "value": 14, "label": "Interrupts / intrudes on others", "labelKa": "სხვების შეწყვეტა / ჩარევა" },
+              { "value": 15, "label": "Onset before age 12; impaired functioning", "labelKa": "დაწყება 12 წლამდე; ფუნქციონირების დარღვევა" }
+            ] },
+            { "id": "sym_mania", "type": "multi", "optional": true, "text": "Manic / hypomanic episode", "textKa": "მანიაკალური / ჰიპომანიური ეპიზოდი", "hint": "Mania ≥1 week; hypomania ≥4 days; ≥3 symptoms", "hintKa": "მანია ≥1 კვირა; ჰიპომანია ≥4 დღე; ≥3 სიმპტომი", "options": [
+              { "value": 1, "label": "Elevated, expansive, or irritable mood", "labelKa": "ამაღლებული, ექსპანსიური ან გაღიზიანებული განწყობა" },
+              { "value": 2, "label": "Increased energy / goal-directed activity", "labelKa": "მომატებული ენერგია / მიზანმიმართული აქტივობა" },
+              { "value": 3, "label": "Inflated self-esteem / grandiosity", "labelKa": "გაბერილი თვითშეფასება / გრანდიოზულობა" },
+              { "value": 4, "label": "Reduced need for sleep", "labelKa": "შემცირებული ძილის მოთხოვნილება" },
+              { "value": 5, "label": "Rapid speech", "labelKa": "აჩქარებული მეტყველება" },
+              { "value": 6, "label": "Racing thoughts", "labelKa": "აზრების სწრაფი მონაცვლეობა" },
+              { "value": 7, "label": "Distractibility", "labelKa": "ყურადღების გაფანტვა" },
+              { "value": 8, "label": "Quick decisions", "labelKa": "სწრაფი გადაწყვეტილებები" },
+              { "value": 9, "label": "Impulsive, risky behavior", "labelKa": "იმპულსური, სარისკო ქცევა" }
+            ] },
+            { "id": "sym_substance", "type": "multi", "optional": true, "text": "Substance use", "textKa": "ნივთიერებათა მოხმარება", "hint": "≥2 symptoms within 12 months", "hintKa": "≥2 სიმპტომი 12 თვის განმავლობაში", "options": [
+              { "value": 1, "label": "Use in larger amounts / for longer than planned", "labelKa": "გამოყენება დაგეგმილზე მეტი რაოდენობით / ხანგრძლივად" },
+              { "value": 2, "label": "Unsuccessful attempts to stop", "labelKa": "შეწყვეტის წარუმატებელი მცდელობები" },
+              { "value": 3, "label": "Strong desire", "labelKa": "ძლიერი სურვილი" },
+              { "value": 4, "label": "Neglect of obligations", "labelKa": "მოვალეობების დარღვევა" },
+              { "value": 5, "label": "Use in risky situations", "labelKa": "გამოყენება სარისკო სიტუაციებში" },
+              { "value": 6, "label": "Tolerance", "labelKa": "ტოლერანტობა" },
+              { "value": 7, "label": "Withdrawal symptoms", "labelKa": "აბსტინენციის სიმპტომები" },
+              { "value": 8, "label": "Misuse of painkillers / stimulants", "labelKa": "ტკივილგამაყუჩებლების / სტიმულატორების არამიზნობრივი გამოყენება" }
+            ] },
+            { "id": "sym_psychotic", "type": "multi", "optional": true, "text": "Psychotic spectrum", "textKa": "ფსიქოზური სპექტრი", "hint": "Write the duration and insight in the note", "hintKa": "ხანგრძლივობა და ინსაიტი ჩაიწერეთ შენიშვნებში", "note": true, "options": [
+              { "value": 1, "label": "Delusional ideas (persecution, influence, grandiose)", "labelKa": "ბოდვითი იდეები (დევნა, გავლენა, გრანდიოზული)" },
+              { "value": 2, "label": "Hallucinations (auditory / visual / other)", "labelKa": "ჰალუცინაციები (სმენითი / ხედვითი / სხვა)" },
+              { "value": 3, "label": "Disorganized speech / thinking", "labelKa": "დეზორგანიზებული მეტყველება / აზროვნება" },
+              { "value": 4, "label": "Disorganized or catatonic behavior", "labelKa": "დეზორგანიზებული ან კატატონური ქცევა" },
+              { "value": 5, "label": "Negative symptoms (loss of motivation, impoverishment)", "labelKa": "ნეგატიური სიმპტომები (მოტივაციის დაკარგვა, გაღარიბება)" }
+            ] },
+            { "id": "sym_eating", "type": "multi", "optional": true, "text": "Eating behavior", "textKa": "კვებითი ქცევა", "options": [
+              { "value": 1, "label": "Strict food restriction / strong effort to lose weight", "labelKa": "საკვების მკაცრი შეზღუდვა / წონის დაკლების ძლიერი მცდელობა" },
+              { "value": 2, "label": "Intense fear of gaining weight", "labelKa": "წონის მომატების ინტენსიური შიში" },
+              { "value": 3, "label": "Distorted perception of body weight / shape", "labelKa": "სხეულის წონის / ფორმის აღქმის დარღვევა" },
+              { "value": 4, "label": "Binge-eating episodes with loss of control", "labelKa": "გადაჭამის ეპიზოდები კონტროლის დაკარგვით" },
+              { "value": 5, "label": "Compensatory behavior (vomiting, laxatives, excessive exercise)", "labelKa": "კომპენსატორული ქცევა (ღებინება, საფაღარათო, გადაჭარბებული ვარჯიში)" },
+              { "value": 6, "label": "Feelings of shame / guilt about eating", "labelKa": "სირცხვილის / დანაშაულის განცდა ჭამასთან დაკავშირებით" }
+            ] },
+            { "id": "sym_sleep", "type": "multi", "optional": true, "text": "Sleep disturbance", "textKa": "ძილის დარღვევა", "hint": "≥3 nights a week, ≥3 months", "hintKa": "კვირაში ≥3 ღამე, ≥3 თვე", "options": [
+              { "value": 1, "label": "Difficulty falling asleep", "labelKa": "დაძინების გაძნელება" },
+              { "value": 2, "label": "Frequent waking at night", "labelKa": "ღამით ხშირი გაღვიძება" },
+              { "value": 3, "label": "Waking early and unable to fall asleep again", "labelKa": "ადრე გაღვიძება და ვეღარ დაძინება" },
+              { "value": 4, "label": "Sleep does not feel restful", "labelKa": "ძილი არ იძლევა დასვენების განცდას" },
+              { "value": 5, "label": "Daytime sleepiness / fatigue", "labelKa": "დღისით ძილიანობა / დაღლილობა" },
+              { "value": 6, "label": "Disrupted sleep and daily routine (training camps, travel)", "labelKa": "ძილისა და დღის რუტინის დარღვევა (შეკრებები, მგზავრობა)" }
+            ] },
+            { "id": "sym_neurocognitive", "type": "multi", "optional": true, "text": "Neurocognitive changes", "textKa": "ნეიროკოგნიტური ცვლილებები", "options": [
+              { "value": 1, "label": "Memory difficulties", "labelKa": "მეხსიერების სირთულეები" },
+              { "value": 2, "label": "Difficulty finding words / speaking", "labelKa": "სიტყვების მოძებნის / მეტყველების სირთულე" },
+              { "value": 3, "label": "Confusion / difficulty with orientation", "labelKa": "დაბნეულობა / ორიენტაციის სირთულე" },
+              { "value": 4, "label": "Reduced independence in daily tasks", "labelKa": "დამოუკიდებლობის შემცირება ყოველდღიურ საქმეებში" }
+            ] }
+          ]
+        },
+        {
+          "title": "7. Treatment history",
+          "titleKa": "7. მკურნალობის ისტორია",
+          "intro": "Write the details in the note: year, treatment, medication, supplement, dose, duration.",
+          "introKa": "შენიშვნაში ჩაწერეთ დეტალები: წელი, მკურნალობა, მედიკამენტი, დანამატი, დოზა, ხანგრძლივობა.",
+          "items": [
+            { "id": "txConsultation", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Past psychological / psychiatric consultation", "textKa": "წარსულში ფსიქოლოგიური / ფსიქიატრიული კონსულტაცია" },
+            { "id": "txSportPsych", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Earlier work with a sport psychologist", "textKa": "ადრინდელი მუშაობა სპორტულ ფსიქოლოგთან" },
+            { "id": "txHospital", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Hospitalization (psychiatric / surgical)", "textKa": "ჰოსპიტალიზაცია (ფსიქიატრიული / ქირურგიული)" },
+            { "id": "txChronic", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Chronic illness / sport injuries / concussions", "textKa": "ქრონიკული დაავადებები / სპორტული ტრავმები / შერყევები" },
+            { "id": "txMedication", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Current medication (TUE / anti-doping status)", "textKa": "მიმდინარე მედიკამენტოზური მკურნალობა (TUE / ანტიდოპინგ სტატუსი)" },
+            { "id": "txSubstances", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Psychoactive substances / alcohol / tobacco / energy drinks", "textKa": "ფსიქოაქტიური ნივთიერებები / ალკოჰოლი / თამბაქო / ენერგეტიკები" },
+            { "id": "txSupplements", "optional": true, "note": true, "optionSet": "yesNoForm", "text": "Supplements (vitamins, minerals, omega-3, protein, creatine, herbal, and other)", "textKa": "დანამატები (ვიტამინები, მინერალები, ომეგა-3, პროტეინი, კრეატინი, მცენარეული და სხვა)" }
+          ]
+        },
+        {
+          "title": "8. Family, developmental, and sport history",
+          "titleKa": "8. ოჯახური ანამნეზი, განვითარება და სპორტული ისტორია",
+          "items": [
+            { "id": "familyDisorders", "type": "text", "long": true, "optional": true, "text": "Family history of mental / neurological disorders", "textKa": "ოჯახში ფსიქიკური / ნევროლოგიური დარღვევების ისტორია" },
+            { "id": "familyRisk", "type": "text", "long": true, "optional": true, "text": "Cases of suicide, addiction, or violence in the family", "textKa": "სუიციდის, დამოკიდებულების ან ძალადობის შემთხვევები ოჯახში" },
+            { "id": "childhood", "type": "text", "long": true, "optional": true, "text": "Childhood and early development (traumas, loss)", "textKa": "ბავშვობა და ადრეული განვითარება (ტრავმები, დანაკარგი)" },
+            { "id": "sportStartAge", "type": "text", "optional": true, "text": "Age of entering sport", "textKa": "სპორტში მოსვლის ასაკი" },
+            { "id": "earlySpecialization", "optional": true, "optionSet": "yesNoForm", "text": "Early specialization", "textKa": "ადრეული სპეციალიზაცია" },
+            { "id": "childPressure", "optional": true, "optionSet": "yesNoForm", "text": "Pressure from parents / coach in childhood", "textKa": "მშობლების / მწვრთნელის წნეხი ბავშვობაში" },
+            { "id": "sportHistory", "type": "text", "long": true, "optional": true, "text": "Significant achievements, failures, breaks", "textKa": "მნიშვნელოვანი მიღწევები, წარუმატებლობები, შესვენებები" }
+          ]
+        },
+        {
+          "title": "9. Mental status examination",
+          "titleKa": "9. ფსიქიკური სტატუსის შეფასება",
+          "items": [
+            { "id": "msAppearance", "type": "multi", "optional": true, "text": "Appearance and behavior", "textKa": "გარეგნობა და ქცევა", "options": [
+              { "value": 1, "label": "Well-groomed", "labelKa": "მოწესრიგებული" },
+              { "value": 2, "label": "Unkempt / neglected", "labelKa": "მოუწესრიგებელი / უგულებელყოფილი" },
+              { "value": 3, "label": "Tense / agitated", "labelKa": "დაძაბული / აგზნებული" },
+              { "value": 4, "label": "Psychomotor slowing", "labelKa": "ფსიქომოტორული შენელება" },
+              { "value": 5, "label": "Adequate contact", "labelKa": "ადეკვატური კონტაქტი" }
+            ] },
+            { "id": "msSpeech", "type": "multi", "optional": true, "text": "Speech", "textKa": "მეტყველება", "options": [
+              { "value": 1, "label": "Normal rate / tone", "labelKa": "ნორმალური ტემპი / ტონი" },
+              { "value": 2, "label": "Rapid", "labelKa": "აჩქარებული" },
+              { "value": 3, "label": "Slowed", "labelKa": "შენელებული" },
+              { "value": 4, "label": "Quiet voice", "labelKa": "ჩუმი ხმა" },
+              { "value": 5, "label": "Disorganized", "labelKa": "დეზორგანიზებული" }
+            ] },
+            { "id": "msMood", "type": "multi", "optional": true, "text": "Mood and affect", "textKa": "განწყობა და აფექტი", "options": [
+              { "value": 1, "label": "Euthymic", "labelKa": "ეუთიმური" },
+              { "value": 2, "label": "Depressed / low", "labelKa": "დეპრესიული / დაქვეითებული" },
+              { "value": 3, "label": "Anxious", "labelKa": "შფოთვითი" },
+              { "value": 4, "label": "Labile", "labelKa": "ლაბილური" },
+              { "value": 5, "label": "Flat / blunted", "labelKa": "გაბრტყელებული / დაბლაგვებული" }
+            ] },
+            { "id": "msThinking", "type": "multi", "optional": true, "text": "Thinking", "textKa": "აზროვნება", "options": [
+              { "value": 1, "label": "Coherent / logical", "labelKa": "თანმიმდევრული / ლოგიკური" },
+              { "value": 2, "label": "Obsessive thoughts", "labelKa": "აკვიატებული ფიქრები" },
+              { "value": 3, "label": "Delusional ideas / paranoia", "labelKa": "ბოდვითი იდეები / პარანოია" },
+              { "value": 4, "label": "Poverty of ideas", "labelKa": "იდეების სიმცირე" }
+            ] },
+            { "id": "msPerception", "type": "multi", "optional": true, "text": "Perception", "textKa": "აღქმა", "options": [
+              { "value": 1, "label": "No disturbance", "labelKa": "დარღვევის გარეშე" },
+              { "value": 2, "label": "Hallucinations (auditory / visual)", "labelKa": "ჰალუცინაციები (სმენითი / ხედვითი)" },
+              { "value": 3, "label": "Depersonalization / derealization", "labelKa": "დეპერსონალიზაცია / დერეალიზაცია" }
+            ] },
+            { "id": "msCognition", "type": "multi", "optional": true, "text": "Cognition and insight", "textKa": "კოგნიცია და ინსაიტი", "options": [
+              { "value": 1, "label": "Oriented (time, place, person)", "labelKa": "ორიენტირებულია (დრო, სივრცე, პიროვნება)" },
+              { "value": 2, "label": "Attention / memory intact", "labelKa": "ყურადღება / მეხსიერება ინტაქტურია" },
+              { "value": 3, "label": "Slowed reaction / processing", "labelKa": "რეაქციის / დამუშავების შენელება" },
+              { "value": 4, "label": "Full insight", "labelKa": "სრული ინსაიტი" },
+              { "value": 5, "label": "Partial / absent insight", "labelKa": "ნაწილობრივი / არარსებული ინსაიტი" }
+            ] }
+          ]
+        },
+        {
+          "title": "10. Risk assessment",
+          "titleKa": "10. რისკების შეფასება",
+          "intro": "If there is any sign of suicidal thoughts or self-harm, make the athlete safe without delay.",
+          "introKa": "სუიციდური ფიქრების ან თვითდაზიანების ნებისმიერი ნიშნის შემთხვევაში – დაუყოვნებლივ უზრუნველყავით სპორტსმენის უსაფრთხოება.",
+          "items": [
+            { "id": "riskSuicidal", "text": "Suicidal ideation / intent", "textKa": "სუიციდური იდეაცია / ზრახვა", "options": [
+              { "value": 0, "label": "None reported", "labelKa": "არ აღენიშნება" },
+              { "value": 1, "label": "Passive ideation", "labelKa": "პასიური იდეაცია" },
+              { "value": 2, "label": "Active intent / plan", "labelKa": "აქტიური ზრახვა / გეგმა" }
+            ] },
+            { "id": "riskHomicidal", "text": "Homicidal / aggression risk", "textKa": "ჰომიციდური / აგრესიული რისკი", "options": [
+              { "value": 0, "label": "Low / none", "labelKa": "დაბალი / არ არის" },
+              { "value": 1, "label": "Medium", "labelKa": "საშუალო" },
+              { "value": 2, "label": "High", "labelKa": "მაღალი" }
+            ] },
+            { "id": "riskSelfHarm", "optional": true, "optionSet": "yesNoForm", "text": "Self-harm, risky behavior outside sport", "textKa": "თვითდაზიანება, სარისკო ქცევა სპორტს გარეთ" },
+            { "id": "riskContext", "optional": true, "optionSet": "yesNoForm", "text": "Risk heightened by injury / non-selection / leaving sport", "textKa": "რისკის გამწვავება დაზიანების / შერჩევაში ჩავარდნის / სპორტიდან გასვლის ფონზე" },
+            { "id": "safetyPlan", "type": "text", "long": true, "optional": true, "text": "Safety plan / comment", "textKa": "უსაფრთხოების გეგმა / კომენტარი" }
+          ]
+        },
+        {
+          "title": "11. Clinical assessment",
+          "titleKa": "11. კლინიკური შეფასება",
+          "intro": "Write down the athlete's most important problems and mark what applies to each.",
+          "introKa": "ჩაწერეთ სპორტსმენის ყველაზე მნიშვნელოვანი პრობლემები და მონიშნეთ შესაბამისი გრაფები.",
+          "items": [
+            { "id": "problem1", "type": "text", "optional": true, "text": "Problem 1", "textKa": "პრობლემა 1" },
+            { "id": "problem1Marks", "type": "multi", "optional": true, "text": "Problem 1: mark what applies", "textKa": "პრობლემა 1: მონიშნეთ შესაბამისი გრაფები", "options": [
+              { "value": 1, "label": "Severity", "labelKa": "სიმძიმე" },
+              { "value": 2, "label": "Complexity (comorbidity, sport / non-sport stressors)", "labelKa": "სირთულე (კომორბიდულობა, სპორტული / არასპორტული სტრესორები)" },
+              { "value": 3, "label": "Diagnostic uncertainty", "labelKa": "დიაგნოსტიკური გაურკვევლობა" },
+              { "value": 4, "label": "No response to treatment", "labelKa": "მკურნალობაზე პასუხის არქონა" }
+            ] },
+            { "id": "problem2", "type": "text", "optional": true, "text": "Problem 2", "textKa": "პრობლემა 2" },
+            { "id": "problem2Marks", "type": "multi", "optional": true, "text": "Problem 2: mark what applies", "textKa": "პრობლემა 2: მონიშნეთ შესაბამისი გრაფები", "options": [
+              { "value": 1, "label": "Severity", "labelKa": "სიმძიმე" },
+              { "value": 2, "label": "Complexity (comorbidity, sport / non-sport stressors)", "labelKa": "სირთულე (კომორბიდულობა, სპორტული / არასპორტული სტრესორები)" },
+              { "value": 3, "label": "Diagnostic uncertainty", "labelKa": "დიაგნოსტიკური გაურკვევლობა" },
+              { "value": 4, "label": "No response to treatment", "labelKa": "მკურნალობაზე პასუხის არქონა" }
+            ] },
+            { "id": "problem3", "type": "text", "optional": true, "text": "Problem 3", "textKa": "პრობლემა 3" },
+            { "id": "problem3Marks", "type": "multi", "optional": true, "text": "Problem 3: mark what applies", "textKa": "პრობლემა 3: მონიშნეთ შესაბამისი გრაფები", "options": [
+              { "value": 1, "label": "Severity", "labelKa": "სიმძიმე" },
+              { "value": 2, "label": "Complexity (comorbidity, sport / non-sport stressors)", "labelKa": "სირთულე (კომორბიდულობა, სპორტული / არასპორტული სტრესორები)" },
+              { "value": 3, "label": "Diagnostic uncertainty", "labelKa": "დიაგნოსტიკური გაურკვევლობა" },
+              { "value": 4, "label": "No response to treatment", "labelKa": "მკურნალობაზე პასუხის არქონა" }
+            ] },
+            { "id": "disposition", "optional": true, "text": "Disposition", "textKa": "შემდგომი დახმარება", "options": [
+              { "value": 1, "label": "Not severe, complex, uncertain, or treatment-resistant: care by a sports / primary care physician under the IOC consensus guideline", "labelKa": "არც მძიმეა, არც რთული, არც გაურკვეველი, არც რეზისტენტული → დახმარებას უზრუნველყოფს სპორტის / პირველადი ზრუნვის ექიმი IOC-ის კონსენსუსის გაიდლაინის მიხედვით" },
+              { "value": 2, "label": "Severe, complex, diagnostically uncertain, or treatment-resistant: refer to a mental health specialist (clinical psychologist, psychiatrist)", "labelKa": "მძიმე, რთული, დიაგნოსტიკურად გაურკვეველი ან მკურნალობაზე რეზისტენტული → მიმართვა ფსიქიკური ჯანმრთელობის სპეციალისტთან (კლინიკური ფსიქოლოგი, ფსიქიატრი)" }
+            ] }
+          ]
+        },
+        {
+          "title": "12. Clinical summary",
+          "titleKa": "12. კლინიკური შეჯამება",
+          "items": [
+            { "id": "summary", "type": "text", "long": true, "optional": true, "text": "Specialist's brief clinical summary and formulation", "textKa": "სპეციალისტის მოკლე კლინიკური შეჯამება და ფორმულირება", "hint": "Burnout · motivation · reaction speed · distress · risk · protective factors", "hintKa": "გადაწვა · მოტივაცია · რეაქციის სისწრაფე · დისტრესი · რისკი · დამცავი ფაქტორები" }
+          ]
+        },
+        {
+          "title": "13. Recommendations and action plan",
+          "titleKa": "13. რეკომენდაციები და სამოქმედო გეგმა",
+          "items": [
+            { "id": "recTherapy", "type": "multi", "optional": true, "text": "Therapy format", "textKa": "თერაპიული ფორმატი", "options": [
+              { "value": 1, "label": "Individual psychotherapy", "labelKa": "ინდივიდუალური ფსიქოთერაპია" },
+              { "value": 2, "label": "Mental skills training", "labelKa": "მენტალური უნარების ტრენინგი" },
+              { "value": 3, "label": "Psychoeducation", "labelKa": "ფსიქოგანათლება" },
+              { "value": 4, "label": "Mindfulness / meditation", "labelKa": "მაინდფულნესი / მედიტაცია" },
+              { "value": 5, "label": "Stress management", "labelKa": "სტრესის კონტროლი" },
+              { "value": 6, "label": "Family / couple consultation", "labelKa": "ოჯახური / წყვილის კონსულტაცია" }
+            ] },
+            { "id": "recNeurotech", "type": "multi", "optional": true, "text": "Neurotechnology and biofeedback methods", "textKa": "ნეიროტექნოლოგიური და ბიოფიდბექ მეთოდები", "options": [
+              { "value": 1, "label": "Neurofeedback", "labelKa": "ნეიროფიდბექი" },
+              { "value": 2, "label": "QEEG", "labelKa": "QEEG" },
+              { "value": 3, "label": "HRV biofeedback", "labelKa": "HRV ბიოფიდბექი" },
+              { "value": 4, "label": "StressReset protocol", "labelKa": "StressReset პროტოკოლი" }
+            ] },
+            { "id": "recAssessment", "type": "multi", "optional": true, "text": "Assessment and diagnostics", "textKa": "შეფასება და დიაგნოსტიკა", "options": [
+              { "value": 1, "label": "Psychodiagnostic testing", "labelKa": "ფსიქოდიაგნოსტიკური ტესტირება" },
+              { "value": 2, "label": "Neuropsychological assessment", "labelKa": "ნეიროფსიქოლოგიური შეფასება" },
+              { "value": 3, "label": "Reaction time / attention testing", "labelKa": "რეაქციის დროის / ყურადღების ტესტირება" },
+              { "value": 4, "label": "ABQ", "labelKa": "ABQ" },
+              { "value": 5, "label": "RESTQ-Sport", "labelKa": "RESTQ-Sport" },
+              { "value": 6, "label": "SMS-II", "labelKa": "SMS-II" },
+              { "value": 7, "label": "Competitive anxiety scale", "labelKa": "შეჯიბრებითი შფოთვის სკალა" },
+              { "value": 8, "label": "Laboratory / medical examination (at the physician's discretion)", "labelKa": "ლაბორატორიული / სამედიცინო გამოკვლევა (ექიმის შეხედულებით)" }
+            ] },
+            { "id": "recSpecialists", "type": "multi", "optional": true, "text": "Other specialists", "textKa": "სხვა სპეციალისტები", "options": [
+              { "value": 1, "label": "Psychiatrist", "labelKa": "ფსიქიატრი" },
+              { "value": 2, "label": "Neurologist (including after concussion)", "labelKa": "ნევროლოგი (მათ შორის შერყევის შემთხვევაში)" },
+              { "value": 3, "label": "Sports physician", "labelKa": "სპორტის ექიმი" },
+              { "value": 4, "label": "Family doctor", "labelKa": "ოჯახის ექიმი" },
+              { "value": 5, "label": "Nutritionist", "labelKa": "ნუტრიციოლოგი" },
+              { "value": 6, "label": "Physiotherapist", "labelKa": "ფიზიოთერაპევტი" }
+            ] },
+            { "id": "recEnvironment", "type": "multi", "optional": true, "text": "Sport environment (with the athlete's consent)", "textKa": "სპორტული გარემო (სპორტსმენის თანხმობით)", "options": [
+              { "value": 1, "label": "Adjust the load / recovery plan", "labelKa": "დატვირთვის / აღდგენის გეგმის კორექცია" },
+              { "value": 2, "label": "Communicate with the coach or team doctor", "labelKa": "კომუნიკაცია მწვრთნელთან ან გუნდის ექიმთან" },
+              { "value": 3, "label": "Review the competition calendar", "labelKa": "შეჯიბრის კალენდრის გადახედვა" }
+            ] },
+            { "id": "recMonitoring", "type": "multi", "optional": true, "text": "Monitoring", "textKa": "მონიტორინგი", "options": [
+              { "value": 1, "label": "Repeat assessment of burnout, motivation, and distress", "labelKa": "გადაწვის, მოტივაციისა და დისტრესის განმეორებითი შეფასება" },
+              { "value": 2, "label": "Repeat reaction time measurement", "labelKa": "რეაქციის დროის განმეორებითი გაზომვა" }
+            ] },
+            { "id": "nextVisit", "type": "text", "optional": true, "text": "Date of the next visit", "textKa": "შემდეგი ვიზიტის თარიღი" }
+          ]
+        }
+      ]
+    }
+  ]
+}
