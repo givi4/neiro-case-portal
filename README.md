@@ -21,7 +21,7 @@ The console prints the addresses to use, for example `https://192.168.1.20:8443`
 **1. Set the PINs.** A therapist with no PIN chooses one the first time they enter, so anyone on the network could claim an unused profile. Set each PIN on the host first, or have each therapist enter straight away:
 
 ```bash
-npm run pin -- set "Davit Eradze" 1234
+npm run pin -- set "Name" 1234
 ```
 
 **2. Allow the portal through Windows Firewall.** Run this once from an Administrator PowerShell window. It opens the port to the local subnet only, on Private networks only:
