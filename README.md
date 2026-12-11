@@ -108,7 +108,7 @@ npm run pin -- list
 ```
 
 ```bash
-npm run pin -- clear "Davit Eradze"
+npm run pin -- clear "Name"
 ```
 
 `clear` lets the therapist choose a new PIN on their next entry.
