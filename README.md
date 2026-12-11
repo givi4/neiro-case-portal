@@ -14,7 +14,7 @@ npm install
 npm start
 ```
 
-The console prints the addresses to use, for example `https://192.168.1.20:8443`.
+The console prints the addresses to use.
 
 ## Before sharing it on the network
 
